@@ -165,28 +165,28 @@
     <g transform="translate(18, 88)">
       <text x="0" y="0" class="comp-hero-label">Problems Solved</text>
       <g transform="translate(0, 30)">
-        <text x="0" y="0" class="comp-stat-num" fill="#ffa116">181</text>
+        <text x="0" y="0" class="comp-stat-num" fill="#ffa116">201</text>
       </g>
       
       <!-- Ranking Badge -->
       <g transform="translate(100, 8)">
         <rect x="0" y="0" width="118" height="20" rx="10" fill="#21262d" stroke="#30363d" stroke-width="0.8" />
-        <text x="59" y="14" text-anchor="middle" class="comp-badge-text">Rank #989,539</text>
+        <text x="59" y="14" text-anchor="middle" class="comp-badge-text">Rank #989,920</text>
       </g>
     </g>
 
     <!-- Solved Distribution Progress Bar -->
     <g transform="translate(18, 142)">
       <rect x="0" y="0" width="216" height="5" rx="2.5" fill="#21262d" />
-      <rect x="0" y="0" width="163" height="5" rx="2.5" fill="#00b8a3" />
-      <rect x="163" y="0" width="48" height="5" rx="2.5" fill="#ffc01e" />
-      <rect x="211" y="0" width="5" height="5" rx="2.5" fill="#ff375f" />
+      <rect x="0" y="0" width="168" height="5" rx="2.5" fill="#00b8a3" />
+      <rect x="168" y="0" width="44" height="5" rx="2.5" fill="#ffc01e" />
+      <rect x="212" y="0" width="4" height="5" rx="2.5" fill="#ff375f" />
     </g>
 
     <!-- Sub Stats: Easy / Med / Hard -->
     <g transform="translate(18, 172)">
       <text x="0" y="0" class="stat-label">Easy</text>
-      <text x="0" y="18" class="stat-val" fill="#00b8a3">137</text>
+      <text x="0" y="18" class="stat-val" fill="#00b8a3">157</text>
 
       <text x="75" y="0" class="stat-label">Medium</text>
       <text x="75" y="18" class="stat-val" fill="#ffc01e">41</text>
