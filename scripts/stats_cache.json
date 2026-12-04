@@ -33,42 +33,328 @@
         "number": 3282,
         "title": "[Site] Fix broken handbook link in bug report template (#3280)",
         "url": "https://github.com/meshery/meshery.io/pull/3282",
-        "merged_at": "2026-11-26T10:07:08Z"
+        "state": "merged",
+        "merged_at": "2026-11-26T10:07:08Z",
+        "date": "2026-11-26T10:07:08Z"
       },
       {
         "repo": "anshurajbisoyi98-ctrl/hospitalmanagemntproject",
         "number": 30,
         "title": "feat: borrowing and return interface (#13) by KiranSinha872",
         "url": "https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/30",
-        "merged_at": "2026-10-11T18:12:21Z"
+        "state": "merged",
+        "merged_at": "2026-10-11T18:12:21Z",
+        "date": "2026-10-11T18:12:21Z"
       },
       {
         "repo": "anshurajbisoyi98-ctrl/hospitalmanagemntproject",
         "number": 25,
         "title": "feat: librarian book-management forms (#11) by KiranSinha872",
         "url": "https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/25",
-        "merged_at": "2026-10-11T17:59:37Z"
+        "state": "merged",
+        "merged_at": "2026-10-11T17:59:37Z",
+        "date": "2026-10-11T17:59:37Z"
       },
       {
         "repo": "anshurajbisoyi98-ctrl/hospitalmanagemntproject",
         "number": 23,
         "title": "feat: book catalog and detail pages (#7) by KiranSinha872",
         "url": "https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/23",
-        "merged_at": "2026-10-11T17:21:58Z"
+        "state": "merged",
+        "merged_at": "2026-10-11T17:21:58Z",
+        "date": "2026-10-11T17:21:58Z"
       },
       {
         "repo": "anshurajbisoyi98-ctrl/hospitalmanagemntproject",
         "number": 18,
         "title": "feat: registration, login and session interface (#5) by KiranSinha872",
         "url": "https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/18",
-        "merged_at": "2026-10-11T09:11:55Z"
+        "state": "merged",
+        "merged_at": "2026-10-11T09:11:55Z",
+        "date": "2026-10-11T09:11:55Z"
       },
       {
         "repo": "freeCodeCamp/freeCodeCamp",
         "number": 70560,
         "title": "fix(curriculum): improve wording in Caesar Cipher step 23",
         "url": "https://github.com/freeCodeCamp/freeCodeCamp/pull/70560",
-        "merged_at": "2026-10-02T10:23:23Z"
+        "state": "merged",
+        "merged_at": "2026-10-02T10:23:23Z",
+        "date": "2026-10-02T10:23:23Z"
+      }
+    ],
+    "open_prs": [
+      {
+        "repo": "openmrs/openmrs-esm-patient-chart",
+        "number": 3969,
+        "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
+        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-04T14:20:54Z"
+      },
+      {
+        "repo": "meshery/schemas",
+        "number": 1406,
+        "title": "docs(content_item): drop \"can only tighten\" from rulesOfEngagement descriptions",
+        "url": "https://github.com/meshery/schemas/pull/1406",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-04T13:40:17Z"
+      },
+      {
+        "repo": "jaegertracing/jaeger-ui",
+        "number": 4875,
+        "title": "Add span-relative log timestamps toggle",
+        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-04T13:39:24Z"
+      },
+      {
+        "repo": "kubernetes-sigs/headlamp",
+        "number": 9060,
+        "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-03T09:15:27Z"
+      },
+      {
+        "repo": "RocketChat/Rocket.Chat",
+        "number": 42295,
+        "title": "fix: validate import file types",
+        "url": "https://github.com/RocketChat/Rocket.Chat/pull/42295",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-02T10:40:04Z"
+      },
+      {
+        "repo": "vikas0799/hypercode",
+        "number": 44,
+        "title": "Branch2kiran",
+        "url": "https://github.com/vikas0799/hypercode/pull/44",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-09-22T10:22:00Z"
+      }
+    ],
+    "all_prs": [
+      {
+        "repo": "openmrs/openmrs-esm-patient-chart",
+        "number": 3969,
+        "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
+        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-04T14:20:54Z"
+      },
+      {
+        "repo": "meshery/schemas",
+        "number": 1406,
+        "title": "docs(content_item): drop \"can only tighten\" from rulesOfEngagement descriptions",
+        "url": "https://github.com/meshery/schemas/pull/1406",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-04T13:40:17Z"
+      },
+      {
+        "repo": "jaegertracing/jaeger-ui",
+        "number": 4875,
+        "title": "Add span-relative log timestamps toggle",
+        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-04T13:39:24Z"
+      },
+      {
+        "repo": "kubernetes-sigs/headlamp",
+        "number": 9060,
+        "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-03T09:15:27Z"
+      },
+      {
+        "repo": "RocketChat/Rocket.Chat",
+        "number": 42295,
+        "title": "fix: validate import file types",
+        "url": "https://github.com/RocketChat/Rocket.Chat/pull/42295",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-02T10:40:04Z"
+      },
+      {
+        "repo": "meshery/meshery.io",
+        "number": 3282,
+        "title": "[Site] Fix broken handbook link in bug report template (#3280)",
+        "url": "https://github.com/meshery/meshery.io/pull/3282",
+        "state": "merged",
+        "merged_at": "2026-11-26T10:07:08Z",
+        "date": "2026-11-26T10:07:08Z"
+      },
+      {
+        "repo": "anshurajbisoyi98-ctrl/hospitalmanagemntproject",
+        "number": 30,
+        "title": "feat: borrowing and return interface (#13) by KiranSinha872",
+        "url": "https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/30",
+        "state": "merged",
+        "merged_at": "2026-10-11T18:12:21Z",
+        "date": "2026-10-11T18:12:21Z"
+      },
+      {
+        "repo": "anshurajbisoyi98-ctrl/hospitalmanagemntproject",
+        "number": 25,
+        "title": "feat: librarian book-management forms (#11) by KiranSinha872",
+        "url": "https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/25",
+        "state": "merged",
+        "merged_at": "2026-10-11T17:59:37Z",
+        "date": "2026-10-11T17:59:37Z"
+      },
+      {
+        "repo": "anshurajbisoyi98-ctrl/hospitalmanagemntproject",
+        "number": 23,
+        "title": "feat: book catalog and detail pages (#7) by KiranSinha872",
+        "url": "https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/23",
+        "state": "merged",
+        "merged_at": "2026-10-11T17:21:58Z",
+        "date": "2026-10-11T17:21:58Z"
+      },
+      {
+        "repo": "anshurajbisoyi98-ctrl/hospitalmanagemntproject",
+        "number": 18,
+        "title": "feat: registration, login and session interface (#5) by KiranSinha872",
+        "url": "https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/18",
+        "state": "merged",
+        "merged_at": "2026-10-11T09:11:55Z",
+        "date": "2026-10-11T09:11:55Z"
+      },
+      {
+        "repo": "vikas0799/staynest",
+        "number": 248,
+        "title": "[Roll 43] fix: prevent double booking of the same dates (#1)",
+        "url": "https://github.com/vikas0799/staynest/pull/248",
+        "state": "closed",
+        "merged_at": "",
+        "date": "2026-10-05T08:42:55Z"
+      },
+      {
+        "repo": "vikas0799/staynest",
+        "number": 217,
+        "title": "[Roll 43] fix: soft delete listings and block deletion with upcoming bookings (#16)",
+        "url": "https://github.com/vikas0799/staynest/pull/217",
+        "state": "closed",
+        "merged_at": "",
+        "date": "2026-10-05T08:42:47Z"
+      },
+      {
+        "repo": "vikas0799/staynest",
+        "number": 216,
+        "title": "[Roll 43] docs: add screenshots section to README (#7)",
+        "url": "https://github.com/vikas0799/staynest/pull/216",
+        "state": "closed",
+        "merged_at": "",
+        "date": "2026-10-05T08:42:38Z"
+      },
+      {
+        "repo": "vikas0799/staynest",
+        "number": 145,
+        "title": "[Roll 43] feat: set up GitHub Actions CI for server and client (#20)",
+        "url": "https://github.com/vikas0799/staynest/pull/145",
+        "state": "closed",
+        "merged_at": "",
+        "date": "2026-10-05T08:42:30Z"
+      },
+      {
+        "repo": "vikas0799/staynest",
+        "number": 144,
+        "title": "[Roll 43] fix: escape user input before building RegExp in listing search (#3)",
+        "url": "https://github.com/vikas0799/staynest/pull/144",
+        "state": "closed",
+        "merged_at": "",
+        "date": "2026-10-05T08:42:21Z"
+      },
+      {
+        "repo": "vikas0799/staynest",
+        "number": 143,
+        "title": "[Roll 43] style: make the app mobile responsive below 768px (#5)",
+        "url": "https://github.com/vikas0799/staynest/pull/143",
+        "state": "closed",
+        "merged_at": "",
+        "date": "2026-10-05T08:42:13Z"
+      },
+      {
+        "repo": "vikas0799/staynest",
+        "number": 140,
+        "title": "[Roll 43] feat: add client-side validation to listing form (#8)",
+        "url": "https://github.com/vikas0799/staynest/pull/140",
+        "state": "closed",
+        "merged_at": "",
+        "date": "2026-10-05T08:42:04Z"
+      },
+      {
+        "repo": "vikas0799/staynest",
+        "number": 123,
+        "title": "[Roll 43] feat: skeleton cards while listings load (#6)",
+        "url": "https://github.com/vikas0799/staynest/pull/123",
+        "state": "closed",
+        "merged_at": "",
+        "date": "2026-10-05T08:41:56Z"
+      },
+      {
+        "repo": "vikas0799/staynest",
+        "number": 79,
+        "title": "[Roll 43] fix: block past check-in dates (#2)",
+        "url": "https://github.com/vikas0799/staynest/pull/79",
+        "state": "closed",
+        "merged_at": "",
+        "date": "2026-10-05T08:41:48Z"
+      },
+      {
+        "repo": "vikas0799/staynest",
+        "number": 78,
+        "title": "[Roll 43] fix: confirm before cancelling a trip (#4)",
+        "url": "https://github.com/vikas0799/staynest/pull/78",
+        "state": "closed",
+        "merged_at": "",
+        "date": "2026-10-05T08:41:40Z"
+      },
+      {
+        "repo": "freeCodeCamp/freeCodeCamp",
+        "number": 70581,
+        "title": "fix(curriculum): improve adverb placement in Caesar Cipher step 14",
+        "url": "https://github.com/freeCodeCamp/freeCodeCamp/pull/70581",
+        "state": "closed",
+        "merged_at": "",
+        "date": "2026-10-02T17:32:57Z"
+      },
+      {
+        "repo": "freeCodeCamp/freeCodeCamp",
+        "number": 70560,
+        "title": "fix(curriculum): improve wording in Caesar Cipher step 23",
+        "url": "https://github.com/freeCodeCamp/freeCodeCamp/pull/70560",
+        "state": "merged",
+        "merged_at": "2026-10-02T10:23:23Z",
+        "date": "2026-10-02T10:23:23Z"
+      },
+      {
+        "repo": "oppia/oppia",
+        "number": 27537,
+        "title": "Fix #20392: Add language selector to exploration preview",
+        "url": "https://github.com/oppia/oppia/pull/27537",
+        "state": "closed",
+        "merged_at": "",
+        "date": "2026-10-02T06:26:27Z"
+      },
+      {
+        "repo": "vikas0799/hypercode",
+        "number": 44,
+        "title": "Branch2kiran",
+        "url": "https://github.com/vikas0799/hypercode/pull/44",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-09-22T10:22:00Z"
       }
     ]
   }

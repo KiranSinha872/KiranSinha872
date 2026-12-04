@@ -14,16 +14,19 @@ import os
 import sys
 import json
 import re
+import html
 import urllib.request
 import urllib.parse
 import subprocess
-from datetime import datetime
+from datetime import datetime, timezone
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_DIR = os.path.dirname(SCRIPT_DIR)
 CACHE_FILE = os.path.join(SCRIPT_DIR, "stats_cache.json")
 SVG_FILE = os.path.join(REPO_DIR, "assets", "competitive.svg")
 README_FILE = os.path.join(REPO_DIR, "README.md")
+DOCS_DIR = os.path.join(REPO_DIR, "docs")
+PAGES_BASE_URL = "https://kiransinha872.github.io"
 PR_START_MARKER = "<!-- OPEN_SOURCE_PRS_START -->"
 PR_END_MARKER = "<!-- OPEN_SOURCE_PRS_END -->"
 
@@ -57,7 +60,9 @@ DEFAULT_STATS = {
         "total_raised": 0,
         "merged_count": 0,
         "open_count": 0,
-        "merged_prs": []
+        "merged_prs": [],
+        "open_prs": [],
+        "all_prs": []
     }
 }
 
@@ -471,34 +476,44 @@ def _github_search_issues(query, per_page=1):
     with urllib.request.urlopen(req, timeout=15) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
+def _normalize_pr_item(item):
+    repo = item["repository_url"].split("repos/")[-1]
+    merged_at = (item.get("pull_request") or {}).get("merged_at") or ""
+    state = "merged" if merged_at else item.get("state", "closed")
+    date_iso = merged_at or item.get("updated_at") or item.get("created_at") or ""
+    return {
+        "repo": repo,
+        "number": item["number"],
+        "title": " ".join(item["title"].split()),
+        "url": item["html_url"],
+        "state": state,
+        "merged_at": merged_at,
+        "date": date_iso,
+    }
+
 def fetch_github_prs(username="KiranSinha872"):
-    """Fetch external PR counts (raised, merged, open) and merged PR list."""
+    """Fetch external PR counts and lists (all raised, merged, open)."""
     base_query = f"author:{username} type:pr -user:{username}"
-    total_data = _github_search_issues(base_query, per_page=1)
-    open_data = _github_search_issues(f"{base_query} is:open", per_page=1)
+    total_data = _github_search_issues(base_query, per_page=100)
+    open_data = _github_search_issues(f"{base_query} is:open", per_page=100)
     merged_data = _github_search_issues(f"{base_query} is:merged", per_page=100)
 
-    merged_prs = []
-    for item in merged_data.get("items", []):
-        repo = item["repository_url"].split("repos/")[-1]
-        merged_at = (item.get("pull_request") or {}).get("merged_at") or item.get("closed_at") or ""
-        merged_prs.append({
-            "repo": repo,
-            "number": item["number"],
-            "title": " ".join(item["title"].split()),
-            "url": item["html_url"],
-            "merged_at": merged_at,
-        })
+    all_prs = [_normalize_pr_item(i) for i in total_data.get("items", [])]
+    open_prs = [_normalize_pr_item(i) for i in open_data.get("items", [])]
+    merged_prs = [_normalize_pr_item(i) for i in merged_data.get("items", [])]
 
-    # Sort newest merged first when timestamps are present
-    merged_prs.sort(key=lambda pr: pr.get("merged_at", ""), reverse=True)
+    all_prs.sort(key=lambda pr: pr.get("date", ""), reverse=True)
+    open_prs.sort(key=lambda pr: pr.get("date", ""), reverse=True)
+    merged_prs.sort(key=lambda pr: pr.get("merged_at") or pr.get("date", ""), reverse=True)
 
     return {
         "username": username,
-        "total_raised": total_data.get("total_count", 0),
+        "total_raised": total_data.get("total_count", len(all_prs)),
         "merged_count": merged_data.get("total_count", len(merged_prs)),
-        "open_count": open_data.get("total_count", 0),
+        "open_count": open_data.get("total_count", len(open_prs)),
         "merged_prs": merged_prs,
+        "open_prs": open_prs,
+        "all_prs": all_prs,
     }
 
 def _format_pr_date(iso_ts):
@@ -510,8 +525,8 @@ def _format_pr_date(iso_ts):
     except ValueError:
         return iso_ts[:10]
 
-def format_prs_markdown(pr_stats):
-    """Render compact summary badges and merged PR list for README.md."""
+def format_prs_markdown(pr_stats, max_readme_merged=6):
+    """Render clickable summary badges and recently merged PRs for README.md."""
     raised = pr_stats.get("total_raised", 0)
     merged = pr_stats.get("merged_count", 0)
     opened = pr_stats.get("open_count", 0)
@@ -519,25 +534,163 @@ def format_prs_markdown(pr_stats):
 
     lines = [
         "<p>",
-        f'  <img src="https://img.shields.io/badge/PRs%20Raised-{raised}-2563eb?style=flat-square" alt="PRs Raised: {raised}">',
-        f'  <img src="https://img.shields.io/badge/Merged-{merged}-6e40c9?style=flat-square&logo=git&logoColor=white" alt="Merged: {merged}">',
-        f'  <img src="https://img.shields.io/badge/Open-{opened}-16a34a?style=flat-square" alt="Open: {opened}">',
+        f'  <a href="{PAGES_BASE_URL}/"><img src="https://img.shields.io/badge/PRs%20Raised-{raised}-2563eb?style=flat-square" alt="PRs Raised: {raised}"></a>',
+        f'  <a href="{PAGES_BASE_URL}/merged.html"><img src="https://img.shields.io/badge/Merged-{merged}-6e40c9?style=flat-square&logo=git&logoColor=white" alt="Merged: {merged}"></a>',
+        f'  <a href="{PAGES_BASE_URL}/open.html"><img src="https://img.shields.io/badge/Open-{opened}-16a34a?style=flat-square" alt="Open: {opened}"></a>',
         "</p>",
+        "",
+        "**Recently merged PRs**",
         "",
     ]
 
     if not merged_prs:
         lines.append("_No merged external pull requests yet._")
     else:
-        for pr in merged_prs:
+        for pr in merged_prs[:max_readme_merged]:
             title = pr["title"].replace("<", "&lt;").replace(">", "&gt;")
-            date_str = _format_pr_date(pr.get("merged_at", ""))
+            date_str = _format_pr_date(pr.get("merged_at") or pr.get("date", ""))
             date_suffix = f" *({date_str})*" if date_str else ""
             lines.append(
                 f'- [**{pr["repo"]}#{pr["number"]}**]({pr["url"]}) — {title}{date_suffix}'
             )
+        if merged > max_readme_merged:
+            lines.append(f"\n_See all [{merged} merged PRs]({PAGES_BASE_URL}/merged.html)._")
 
     return "\n".join(lines)
+
+_PAGE_CSS = """
+  :root {
+    --bg: #ffffff; --card: #f8fafc; --border: #e2e8f0;
+    --text: #0f172a; --muted: #64748b; --link: #2563eb;
+    --merged-bg: #f3e8ff; --merged-fg: #6b21a8;
+    --open-bg: #dcfce7; --open-fg: #166534;
+    --closed-bg: #f1f5f9; --closed-fg: #475569;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1117; --card: #161b22; --border: #30363d;
+      --text: #e6edf3; --muted: #8b949e; --link: #58a6ff;
+      --merged-bg: #2e1065; --merged-fg: #d8b4fe;
+      --open-bg: #052e16; --open-fg: #86efac;
+      --closed-bg: #21262d; --closed-fg: #8b949e;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 32px 16px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.5;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 20px; }
+  h1 { font-size: 1.5rem; margin: 0; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+  .tab {
+    padding: 6px 14px; border-radius: 999px; border: 1px solid var(--border);
+    background: var(--card); color: var(--text); font-size: 0.9rem; font-weight: 500;
+  }
+  .tab.active { background: var(--link); color: #fff; border-color: var(--link); }
+  .list { display: flex; flex-direction: column; gap: 10px; }
+  .item {
+    display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;
+    padding: 14px 16px; border: 1px solid var(--border); border-radius: 10px; background: var(--card);
+  }
+  .item-main { min-width: 0; }
+  .repo { font-size: 0.85rem; color: var(--muted); }
+  .title { font-weight: 600; display: block; margin-top: 2px; }
+  .meta { display: flex; align-items: center; gap: 8px; flex-shrink: 0; font-size: 0.82rem; color: var(--muted); }
+  .badge { padding: 2px 8px; border-radius: 999px; font-weight: 600; font-size: 0.75rem; text-transform: capitalize; }
+  .badge-merged { background: var(--merged-bg); color: var(--merged-fg); }
+  .badge-open { background: var(--open-bg); color: var(--open-fg); }
+  .badge-closed { background: var(--closed-bg); color: var(--closed-fg); }
+  footer { margin-top: 24px; font-size: 0.82rem; color: var(--muted); }
+"""
+
+def _render_pr_page(page_title, active_tab, prs, pr_stats, updated_str):
+    raised = pr_stats.get("total_raised", 0)
+    merged = pr_stats.get("merged_count", 0)
+    opened = pr_stats.get("open_count", 0)
+    username = html.escape(pr_stats.get("username", "KiranSinha872"))
+
+    tabs = [
+        ("index.html", f"All PRs Raised ({raised})", "raised"),
+        ("merged.html", f"Merged PRs ({merged})", "merged"),
+        ("open.html", f"Open PRs ({opened})", "open"),
+    ]
+    nav_html = "\n".join(
+        f'<a class="tab{" active" if key == active_tab else ""}" href="{href}">{html.escape(label)}</a>'
+        for href, label, key in tabs
+    )
+
+    if not prs:
+        rows_html = '<p style="color:var(--muted)">No pull requests in this category.</p>'
+    else:
+        rows = []
+        for pr in prs:
+            state = pr.get("state", "closed")
+            if state not in ("merged", "open", "closed"):
+                state = "closed"
+            repo = html.escape(f"{pr['repo']}#{pr['number']}")
+            title = html.escape(pr["title"])
+            url = html.escape(pr["url"], quote=True)
+            date_str = html.escape(_format_pr_date(pr.get("merged_at") or pr.get("date", "")))
+            rows.append(
+                f'<div class="item">'
+                f'<div class="item-main">'
+                f'<a class="repo" href="{url}" target="_blank" rel="noopener">{repo}</a>'
+                f'<a class="title" href="{url}" target="_blank" rel="noopener">{title}</a>'
+                f'</div>'
+                f'<div class="meta">'
+                f'<span>{date_str}</span>'
+                f'<span class="badge badge-{state}">{state}</span>'
+                f'</div>'
+                f'</div>'
+            )
+        rows_html = "\n".join(rows)
+
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{html.escape(page_title)} · {username}</title>
+  <style>{_PAGE_CSS}</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>{html.escape(page_title)}</h1>
+      <a href="https://github.com/{username}">← Back to @{username}</a>
+    </header>
+    <nav class="tabs">
+      {nav_html}
+    </nav>
+    <main class="list">
+      {rows_html}
+    </main>
+    <footer>Auto-updated from GitHub · Last synced {html.escape(updated_str)}</footer>
+  </div>
+</body>
+</html>
+"""
+
+def generate_pr_pages(pr_stats, docs_dir=DOCS_DIR):
+    """Write static GitHub Pages HTML files for raised, merged, and open PRs."""
+    os.makedirs(docs_dir, exist_ok=True)
+    updated_str = datetime.now(timezone.utc).strftime("%-d %b %Y %H:%M UTC")
+    pages = {
+        "index.html": ("All Pull Requests Raised", "raised", pr_stats.get("all_prs", [])),
+        "merged.html": ("Merged Pull Requests", "merged", pr_stats.get("merged_prs", [])),
+        "open.html": ("Open Pull Requests", "open", pr_stats.get("open_prs", [])),
+    }
+    for filename, (title, tab, items) in pages.items():
+        out_path = os.path.join(docs_dir, filename)
+        with open(out_path, "w", encoding="utf-8") as f:
+            f.write(_render_pr_page(title, tab, items, pr_stats, updated_str))
+    with open(os.path.join(docs_dir, ".nojekyll"), "w", encoding="utf-8") as f:
+        f.write("")
 
 def update_readme_prs(pr_stats, readme_path=README_FILE):
     """Replace the OPEN_SOURCE_PRS block in README.md with fresh PR stats."""
@@ -633,11 +786,16 @@ def main():
     print(f"      ✓ Wrote {SVG_FILE}")
 
     # Update README.md Open Source PRs section
-    print("\n[6/6] Updating README.md Open Source PRs section...")
+    print("\n[6/7] Updating README.md Open Source PRs section...")
     if update_readme_prs(current_stats["github_prs"]):
         print(f"      ✓ Updated {README_FILE}")
     else:
         print("      • README.md already up to date (or markers missing).")
+
+    # Generate GitHub Pages HTML files in docs/
+    print("\n[7/7] Generating GitHub Pages PR views in docs/...")
+    generate_pr_pages(current_stats["github_prs"])
+    print(f"      ✓ Wrote {DOCS_DIR}/{{index,merged,open}}.html")
 
     print("\n" + "=" * 60)
     print(" SUMMARY OF FETCHED STATS ")

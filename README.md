@@ -124,10 +124,12 @@ Currently seeking a **Software Development or Web Development internship** to ap
 
 <!-- OPEN_SOURCE_PRS_START -->
 <p>
-  <img src="https://img.shields.io/badge/PRs%20Raised-24-2563eb?style=flat-square" alt="PRs Raised: 24">
-  <img src="https://img.shields.io/badge/Merged-6-6e40c9?style=flat-square&logo=git&logoColor=white" alt="Merged: 6">
-  <img src="https://img.shields.io/badge/Open-6-16a34a?style=flat-square" alt="Open: 6">
+  <a href="https://kiransinha872.github.io/"><img src="https://img.shields.io/badge/PRs%20Raised-24-2563eb?style=flat-square" alt="PRs Raised: 24"></a>
+  <a href="https://kiransinha872.github.io/merged.html"><img src="https://img.shields.io/badge/Merged-6-6e40c9?style=flat-square&logo=git&logoColor=white" alt="Merged: 6"></a>
+  <a href="https://kiransinha872.github.io/open.html"><img src="https://img.shields.io/badge/Open-6-16a34a?style=flat-square" alt="Open: 6"></a>
 </p>
+
+**Recently merged PRs**
 
 - [**meshery/meshery.io#3282**](https://github.com/meshery/meshery.io/pull/3282) — [Site] Fix broken handbook link in bug report template (#3280) *(26 Nov 2026)*
 - [**anshurajbisoyi98-ctrl/hospitalmanagemntproject#30**](https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/30) — feat: borrowing and return interface (#13) by KiranSinha872 *(11 Oct 2026)*
