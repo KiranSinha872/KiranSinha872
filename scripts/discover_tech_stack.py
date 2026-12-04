@@ -13,6 +13,7 @@ import base64
 import json
 import os
 import re
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -209,7 +210,12 @@ def _download_svg(url, dest):
 def scan_repo_for_tech(username, repo_name, default_branch="main", existing_names=None):
     """Return list of (catalog_spec, evidence_str) verified in repo_name."""
     existing_names = {n.lower() for n in (existing_names or set())}
-    tree = _gh_api(f"repos/{username}/{repo_name}/git/trees/{default_branch}?recursive=1")
+    try:
+        tree = _gh_api(f"repos/{username}/{repo_name}/git/trees/{default_branch}?recursive=1")
+    except urllib.error.HTTPError as e:
+        if e.code in (404, 409):
+            return []
+        raise
     blobs = [
         t["path"] for t in tree.get("tree", [])
         if t.get("type") == "blob" and "node_modules/" not in t["path"] and ".venv/" not in t["path"]
@@ -350,6 +356,8 @@ def main():
 
         added = 0
         for r in repos:
+            if r.get("size", 1) == 0:
+                continue
             for spec, evidence in scan_repo_for_tech(args.username, r["name"], r.get("default_branch", "main"), existing):
                 if spec["name"].lower() in existing:
                     continue
