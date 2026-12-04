@@ -148,98 +148,53 @@ Currently seeking a **Software Development or Web Development internship** to ap
 
 ## Tech stack
 
-**Programming languages**
-
-<p>
-  <a href="https://isocpp.org/" title="C++"><img src="assets/logos/cpp.svg" width="40" height="40" alt="C++"></a>&nbsp;&nbsp;
-  <a href="https://python.org" title="Python"><img src="assets/logos/python.svg" width="40" height="40" alt="Python"></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="assets/logos/javascript.svg" width="40" height="40" alt="JavaScript"></a>
-</p>
-
-**Web technologies**
-
-<p>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="assets/logos/html.svg" width="40" height="40" alt="HTML5"></a>&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img src="assets/logos/css.svg" width="40" height="40" alt="CSS3"></a>&nbsp;&nbsp;
-  <a href="https://tailwindcss.com" title="Tailwind CSS"><img src="assets/logos/tailwind.svg" width="40" height="40" alt="Tailwind CSS"></a>
-</p>
-
-**Frameworks &amp; libraries**
-
-<p>
-  <a href="https://react.dev" title="React"><img src="assets/logos/react.svg" width="40" height="40" alt="React"></a>&nbsp;&nbsp;
-  <a href="https://nextjs.org" title="Next.js">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/logos/nextjs-light.svg">
-      <img src="assets/logos/nextjs-dark.svg" width="40" height="40" alt="Next.js">
-    </picture>
-  </a>&nbsp;&nbsp;
-  <a href="https://nodejs.org" title="Node.js"><img src="assets/logos/nodejs.svg" width="40" height="40" alt="Node.js"></a>&nbsp;&nbsp;
-  <a href="https://expressjs.com" title="Express.js">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/logos/express-light.svg">
-      <img src="assets/logos/express-dark.svg" width="40" height="40" alt="Express.js">
-    </picture>
-  </a>&nbsp;&nbsp;
-  <a href="https://fastapi.tiangolo.com" title="FastAPI"><img src="assets/logos/fastapi.svg" width="40" height="40" alt="FastAPI"></a>
-</p>
-
-**APIs &amp; real-time**
-
-<p>
-  <a href="https://socket.io" title="Socket.IO">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/logos/socketio-light.svg">
-      <img src="assets/logos/socketio-dark.svg" width="40" height="40" alt="Socket.IO">
-    </picture>
-  </a>&nbsp;&nbsp;
-  <a href="https://webrtc.org" title="WebRTC">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/logos/webrtc-light.svg">
-      <img src="assets/logos/webrtc-dark.svg" width="40" height="40" alt="WebRTC">
-    </picture>
-  </a>
-</p>
-
-**Databases**
-
-<p>
-  <a href="https://www.postgresql.org" title="PostgreSQL (Supabase)"><img src="assets/logos/postgresql.svg" width="40" height="40" alt="PostgreSQL"></a>&nbsp;&nbsp;
-  <a href="https://supabase.com" title="Supabase"><img src="assets/logos/supabase.svg" width="40" height="40" alt="Supabase"></a>&nbsp;&nbsp;
-  <a href="https://www.mongodb.com" title="MongoDB"><img src="assets/logos/mongodb.svg" width="40" height="40" alt="MongoDB"></a>&nbsp;&nbsp;
-  <a href="https://www.sqlite.org" title="SQLite"><img src="assets/logos/sqlite.svg" width="40" height="40" alt="SQLite"></a>
-</p>
-
-**AI &amp; generative AI**
-
-<p>
-  <a href="https://python.langchain.com" title="LangChain"><img src="assets/logos/langchain.svg" width="40" height="40" alt="LangChain"></a>&nbsp;&nbsp;
-  <a href="https://www.trychroma.com" title="ChromaDB"><img src="assets/logos/chromadb.svg" width="40" height="40" alt="ChromaDB"></a>
-</p>
-
-<p>
-  <code>RAG</code>&nbsp;
-  <code>LLMs</code>&nbsp;
-  <code>Prompt Engineering</code>
-</p>
-
-**AI tools**&nbsp;&nbsp;<code>ChatGPT</code>&nbsp;<code>Claude</code>&nbsp;<code>Gemini</code>
-
-**Developer tools**
-
-<p>
-  <a href="https://git-scm.com" title="Git"><img src="assets/logos/git.svg" width="40" height="40" alt="Git"></a>&nbsp;&nbsp;
-  <a href="https://github.com/KiranSinha872" title="GitHub">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/logos/github-light.svg">
-      <img src="assets/logos/github-dark.svg" width="40" height="40" alt="GitHub">
-    </picture>
-  </a>&nbsp;&nbsp;
-  <a href="https://www.postman.com" title="Postman"><img src="assets/logos/postman.svg" width="40" height="40" alt="Postman"></a>&nbsp;&nbsp;
-  <a href="https://code.visualstudio.com" title="VS Code"><img src="assets/logos/vscode.svg" width="40" height="40" alt="VS Code"></a>
-</p>
-
-**CS fundamentals**&nbsp;&nbsp;<code>SDLC</code>&nbsp;<code>DBMS</code>&nbsp;<code>OOP</code>&nbsp;<code>Computer Networks</code>&nbsp;<code>System Design</code>
+<!-- TECH_STACK_START -->
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>Programming Languages</strong><br><br>
+      <p><a href="https://isocpp.org/" title="C++"><img src="assets/logos/cpp.svg" width="32" height="32" alt="C++"></a>&nbsp;&nbsp;<a href="https://python.org" title="Python"><img src="assets/logos/python.svg" width="32" height="32" alt="Python"></a>&nbsp;&nbsp;<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="assets/logos/javascript.svg" width="32" height="32" alt="JavaScript"></a>&nbsp;&nbsp;<a href="https://www.typescriptlang.org" title="TypeScript"><img src="assets/logos/typescript.svg" width="32" height="32" alt="TypeScript"></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <strong>Frontend Development</strong><br><br>
+      <p><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="assets/logos/html.svg" width="32" height="32" alt="HTML5"></a>&nbsp;&nbsp;<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img src="assets/logos/css.svg" width="32" height="32" alt="CSS3"></a>&nbsp;&nbsp;<a href="https://tailwindcss.com" title="Tailwind CSS"><img src="assets/logos/tailwind.svg" width="32" height="32" alt="Tailwind CSS"></a>&nbsp;&nbsp;<a href="https://react.dev" title="React"><img src="assets/logos/react.svg" width="32" height="32" alt="React"></a>&nbsp;&nbsp;<a href="https://nextjs.org" title="Next.js"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/nextjs-light.svg"><img src="assets/logos/nextjs-dark.svg" width="32" height="32" alt="Next.js"></picture></a>&nbsp;&nbsp;<a href="https://ejs.co" title="EJS"><img src="assets/logos/ejs.svg" width="32" height="32" alt="EJS"></a>&nbsp;&nbsp;<a href="https://reactrouter.com" title="React Router"><img src="assets/logos/reactrouter.svg" width="32" height="32" alt="React Router"></a>&nbsp;&nbsp;<a href="https://www.framer.com/motion/" title="Framer Motion"><img src="assets/logos/framer.svg" width="32" height="32" alt="Framer Motion"></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <strong>Backend Development</strong><br><br>
+      <p><a href="https://nodejs.org" title="Node.js"><img src="assets/logos/nodejs.svg" width="32" height="32" alt="Node.js"></a>&nbsp;&nbsp;<a href="https://expressjs.com" title="Express.js"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/express-light.svg"><img src="assets/logos/express-dark.svg" width="32" height="32" alt="Express.js"></picture></a>&nbsp;&nbsp;<a href="https://fastapi.tiangolo.com" title="FastAPI"><img src="assets/logos/fastapi.svg" width="32" height="32" alt="FastAPI"></a>&nbsp;&nbsp;<a href="https://jwt.io" title="JWT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/jwt-light.svg"><img src="assets/logos/jwt-dark.svg" width="32" height="32" alt="JWT"></picture></a>&nbsp;&nbsp;<a href="https://docs.pydantic.dev" title="Pydantic"><img src="assets/logos/pydantic.svg" width="32" height="32" alt="Pydantic"></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>Databases & Storage</strong><br><br>
+      <p><a href="https://www.postgresql.org" title="PostgreSQL"><img src="assets/logos/postgresql.svg" width="32" height="32" alt="PostgreSQL"></a>&nbsp;&nbsp;<a href="https://supabase.com" title="Supabase"><img src="assets/logos/supabase.svg" width="32" height="32" alt="Supabase"></a>&nbsp;&nbsp;<a href="https://www.mongodb.com" title="MongoDB"><img src="assets/logos/mongodb.svg" width="32" height="32" alt="MongoDB"></a>&nbsp;&nbsp;<a href="https://mongoosejs.com" title="Mongoose"><img src="assets/logos/mongoose.svg" width="32" height="32" alt="Mongoose"></a>&nbsp;&nbsp;<a href="https://www.sqlite.org" title="SQLite"><img src="assets/logos/sqlite.svg" width="32" height="32" alt="SQLite"></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <strong>APIs & Real-Time</strong><br><br>
+      <p><a href="https://socket.io" title="Socket.IO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/socketio-light.svg"><img src="assets/logos/socketio-dark.svg" width="32" height="32" alt="Socket.IO"></picture></a>&nbsp;&nbsp;<a href="https://webrtc.org" title="WebRTC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/webrtc-light.svg"><img src="assets/logos/webrtc-dark.svg" width="32" height="32" alt="WebRTC"></picture></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <strong>AI & Generative AI</strong><br><br>
+      <p><a href="https://python.langchain.com" title="LangChain"><img src="assets/logos/langchain.svg" width="32" height="32" alt="LangChain"></a>&nbsp;&nbsp;<a href="https://www.trychroma.com" title="ChromaDB"><img src="assets/logos/chromadb.svg" width="32" height="32" alt="ChromaDB"></a>&nbsp;&nbsp;<a href="https://pandas.pydata.org" title="Pandas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/pandas-light.svg"><img src="assets/logos/pandas-dark.svg" width="32" height="32" alt="Pandas"></picture></a>&nbsp;&nbsp;<a href="https://jupyter.org" title="Jupyter"><img src="assets/logos/jupyter.svg" width="32" height="32" alt="Jupyter"></a></p>
+      <p><code>RAG</code>&nbsp; <code>LLMs</code>&nbsp; <code>Prompt Engineering</code>&nbsp; <code>ChatGPT</code>&nbsp; <code>Claude</code>&nbsp; <code>Gemini</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>Developer Tools</strong><br><br>
+      <p><a href="https://git-scm.com" title="Git"><img src="assets/logos/git.svg" width="32" height="32" alt="Git"></a>&nbsp;&nbsp;<a href="https://github.com/KiranSinha872" title="GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/github-light.svg"><img src="assets/logos/github-dark.svg" width="32" height="32" alt="GitHub"></picture></a>&nbsp;&nbsp;<a href="https://www.postman.com" title="Postman"><img src="assets/logos/postman.svg" width="32" height="32" alt="Postman"></a>&nbsp;&nbsp;<a href="https://code.visualstudio.com" title="VS Code"><img src="assets/logos/vscode.svg" width="32" height="32" alt="VS Code"></a>&nbsp;&nbsp;<a href="https://vite.dev" title="Vite"><img src="assets/logos/vite.svg" width="32" height="32" alt="Vite"></a>&nbsp;&nbsp;<a href="https://eslint.org" title="ESLint"><img src="assets/logos/eslint.svg" width="32" height="32" alt="ESLint"></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <strong>Cloud & Deployment</strong><br><br>
+      <p><a href="https://vercel.com" title="Vercel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/vercel-light.svg"><img src="assets/logos/vercel-dark.svg" width="32" height="32" alt="Vercel"></picture></a>&nbsp;&nbsp;<a href="https://github.com/features/actions" title="GitHub Actions"><img src="assets/logos/githubactions.svg" width="32" height="32" alt="GitHub Actions"></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <strong>CS Fundamentals</strong><br><br>
+      <p><code>SDLC</code>&nbsp; <code>DBMS</code>&nbsp; <code>OOP</code>&nbsp; <code>Computer Networks</code>&nbsp; <code>System Design</code></p>
+    </td>
+  </tr>
+</table>
+<!-- TECH_STACK_END -->
 
 <p align="center">
   <picture>

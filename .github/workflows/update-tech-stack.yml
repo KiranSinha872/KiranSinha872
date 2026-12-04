@@ -1,0 +1,51 @@
+name: Update Tech Stack
+
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+    inputs:
+      repo:
+        description: 'Optional single repo name to scan'
+        required: false
+  repository_dispatch:
+    types: [tech-stack-sync]
+
+permissions:
+  contents: write
+
+jobs:
+  discover-tech-stack:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Discover and verify technologies
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TARGET_REPO: ${{ github.event.client_payload.repo || inputs.repo }}
+        run: |
+          if [ -n "$TARGET_REPO" ]; then
+            python scripts/discover_tech_stack.py --repo "$TARGET_REPO"
+          else
+            python scripts/discover_tech_stack.py
+          fi
+
+      - name: Commit and push if tech stack changed
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add README.md scripts/tech_inventory.json assets/logos/
+          if git diff --staged --quiet; then
+            echo "No new verified technologies. Skipping commit."
+          else
+            git commit -m "chore(tech-stack): add newly verified technologies [skip ci]"
+            git push
+          fi
