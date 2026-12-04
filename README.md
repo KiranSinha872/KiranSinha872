@@ -124,9 +124,9 @@ Currently seeking a **Software Development or Web Development internship** to ap
 
 <!-- OPEN_SOURCE_PRS_START -->
 <p>
-  <a href="https://kiransinha872.github.io/"><img src="https://img.shields.io/badge/PRs%20Raised-24-2563eb?style=flat-square" alt="PRs Raised: 24"></a>
-  <a href="https://kiransinha872.github.io/merged.html"><img src="https://img.shields.io/badge/Merged-6-6e40c9?style=flat-square&logo=git&logoColor=white" alt="Merged: 6"></a>
-  <a href="https://kiransinha872.github.io/open.html"><img src="https://img.shields.io/badge/Open-6-16a34a?style=flat-square" alt="Open: 6"></a>
+  <a href="https://kiransinha872.github.io/KiranSinha872/"><img src="https://img.shields.io/badge/PRs%20Raised-24-2563eb?style=flat-square" alt="PRs Raised: 24"></a>
+  <a href="https://kiransinha872.github.io/KiranSinha872/merged.html"><img src="https://img.shields.io/badge/Merged-6-6e40c9?style=flat-square&logo=git&logoColor=white" alt="Merged: 6"></a>
+  <a href="https://kiransinha872.github.io/KiranSinha872/open.html"><img src="https://img.shields.io/badge/Open-6-16a34a?style=flat-square" alt="Open: 6"></a>
 </p>
 
 **Recently merged PRs**

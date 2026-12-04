@@ -26,7 +26,7 @@ CACHE_FILE = os.path.join(SCRIPT_DIR, "stats_cache.json")
 SVG_FILE = os.path.join(REPO_DIR, "assets", "competitive.svg")
 README_FILE = os.path.join(REPO_DIR, "README.md")
 DOCS_DIR = os.path.join(REPO_DIR, "docs")
-PAGES_BASE_URL = "https://kiransinha872.github.io"
+PAGES_BASE_URL = "https://kiransinha872.github.io/KiranSinha872"
 PR_START_MARKER = "<!-- OPEN_SOURCE_PRS_START -->"
 PR_END_MARKER = "<!-- OPEN_SOURCE_PRS_END -->"
 
