@@ -15,12 +15,17 @@ import sys
 import json
 import re
 import urllib.request
+import urllib.parse
 import subprocess
+from datetime import datetime
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_DIR = os.path.dirname(SCRIPT_DIR)
 CACHE_FILE = os.path.join(SCRIPT_DIR, "stats_cache.json")
 SVG_FILE = os.path.join(REPO_DIR, "assets", "competitive.svg")
+README_FILE = os.path.join(REPO_DIR, "README.md")
+PR_START_MARKER = "<!-- OPEN_SOURCE_PRS_START -->"
+PR_END_MARKER = "<!-- OPEN_SOURCE_PRS_END -->"
 
 # Default / Fallback stats if fresh fetch fails and no cache exists
 DEFAULT_STATS = {
@@ -46,6 +51,13 @@ DEFAULT_STATS = {
         "stars": "1★",
         "global_rank": "101,549",
         "country_rank": "97,869"
+    },
+    "github_prs": {
+        "username": "KiranSinha872",
+        "total_raised": 0,
+        "merged_count": 0,
+        "open_count": 0,
+        "merged_prs": []
     }
 }
 
@@ -445,20 +457,129 @@ def generate_svg(cf, lc, cc):
 """
     return svg_content
 
+def _github_search_issues(query, per_page=1):
+    """Query GitHub's search/issues API, using GITHUB_TOKEN if set."""
+    url = f"https://api.github.com/search/issues?q={urllib.parse.quote(query)}&sort=updated&order=desc&per_page={per_page}"
+    headers = {
+        "User-Agent": "KiranSinha872-Profile-Updater",
+        "Accept": "application/vnd.github+json",
+    }
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+def fetch_github_prs(username="KiranSinha872"):
+    """Fetch external PR counts (raised, merged, open) and merged PR list."""
+    base_query = f"author:{username} type:pr -user:{username}"
+    total_data = _github_search_issues(base_query, per_page=1)
+    open_data = _github_search_issues(f"{base_query} is:open", per_page=1)
+    merged_data = _github_search_issues(f"{base_query} is:merged", per_page=100)
+
+    merged_prs = []
+    for item in merged_data.get("items", []):
+        repo = item["repository_url"].split("repos/")[-1]
+        merged_at = (item.get("pull_request") or {}).get("merged_at") or item.get("closed_at") or ""
+        merged_prs.append({
+            "repo": repo,
+            "number": item["number"],
+            "title": " ".join(item["title"].split()),
+            "url": item["html_url"],
+            "merged_at": merged_at,
+        })
+
+    # Sort newest merged first when timestamps are present
+    merged_prs.sort(key=lambda pr: pr.get("merged_at", ""), reverse=True)
+
+    return {
+        "username": username,
+        "total_raised": total_data.get("total_count", 0),
+        "merged_count": merged_data.get("total_count", len(merged_prs)),
+        "open_count": open_data.get("total_count", 0),
+        "merged_prs": merged_prs,
+    }
+
+def _format_pr_date(iso_ts):
+    if not iso_ts:
+        return ""
+    try:
+        dt = datetime.fromisoformat(iso_ts.replace("Z", "+00:00"))
+        return dt.strftime("%-d %b %Y")
+    except ValueError:
+        return iso_ts[:10]
+
+def format_prs_markdown(pr_stats):
+    """Render compact summary badges and merged PR list for README.md."""
+    raised = pr_stats.get("total_raised", 0)
+    merged = pr_stats.get("merged_count", 0)
+    opened = pr_stats.get("open_count", 0)
+    merged_prs = pr_stats.get("merged_prs", [])
+
+    lines = [
+        "<p>",
+        f'  <img src="https://img.shields.io/badge/PRs%20Raised-{raised}-2563eb?style=flat-square" alt="PRs Raised: {raised}">',
+        f'  <img src="https://img.shields.io/badge/Merged-{merged}-6e40c9?style=flat-square&logo=git&logoColor=white" alt="Merged: {merged}">',
+        f'  <img src="https://img.shields.io/badge/Open-{opened}-16a34a?style=flat-square" alt="Open: {opened}">',
+        "</p>",
+        "",
+    ]
+
+    if not merged_prs:
+        lines.append("_No merged external pull requests yet._")
+    else:
+        for pr in merged_prs:
+            title = pr["title"].replace("<", "&lt;").replace(">", "&gt;")
+            date_str = _format_pr_date(pr.get("merged_at", ""))
+            date_suffix = f" *({date_str})*" if date_str else ""
+            lines.append(
+                f'- [**{pr["repo"]}#{pr["number"]}**]({pr["url"]}) — {title}{date_suffix}'
+            )
+
+    return "\n".join(lines)
+
+def update_readme_prs(pr_stats, readme_path=README_FILE):
+    """Replace the OPEN_SOURCE_PRS block in README.md with fresh PR stats."""
+    if not os.path.exists(readme_path):
+        print(f"[WARN] README not found at {readme_path}; skipping PR section update.")
+        return False
+
+    with open(readme_path, "r", encoding="utf-8") as f:
+        content = f.read()
+
+    pattern = re.compile(
+        rf"({re.escape(PR_START_MARKER)})(.*?)({re.escape(PR_END_MARKER)})",
+        re.DOTALL,
+    )
+    if not pattern.search(content):
+        print("[WARN] PR markers not found in README.md; skipping PR section update.")
+        return False
+
+    rendered = format_prs_markdown(pr_stats)
+    updated = pattern.sub(rf"\1\n{rendered}\n\3", content, count=1)
+
+    if updated != content:
+        with open(readme_path, "w", encoding="utf-8") as f:
+            f.write(updated)
+        return True
+    return False
+
 def main():
     print("=" * 60)
-    print(" Competitive Programming Stats Updater ")
+    print(" Competitive Programming & GitHub PR Stats Updater ")
     print("=" * 60)
     
     cached = load_cache()
     current_stats = {
         "codeforces": cached.get("codeforces", DEFAULT_STATS["codeforces"]),
         "leetcode": cached.get("leetcode", DEFAULT_STATS["leetcode"]),
-        "codechef": cached.get("codechef", DEFAULT_STATS["codechef"])
+        "codechef": cached.get("codechef", DEFAULT_STATS["codechef"]),
+        "github_prs": cached.get("github_prs", DEFAULT_STATS["github_prs"]),
     }
 
     # 1. Fetch Codeforces
-    print("\n[1/3] Fetching Codeforces stats (handle: sinhakiran8723)...")
+    print("\n[1/4] Fetching Codeforces stats (handle: sinhakiran8723)...")
     try:
         cf_stats = fetch_codeforces("sinhakiran8723")
         current_stats["codeforces"] = cf_stats
@@ -468,7 +589,7 @@ def main():
         print(f"        Fallback: {current_stats['codeforces']}")
 
     # 2. Fetch LeetCode
-    print("\n[2/3] Fetching LeetCode stats (handle: KiranSinha)...")
+    print("\n[2/4] Fetching LeetCode stats (handle: KiranSinha)...")
     try:
         lc_stats = fetch_leetcode("KiranSinha")
         current_stats["leetcode"] = lc_stats
@@ -478,7 +599,7 @@ def main():
         print(f"        Fallback: {current_stats['leetcode']}")
 
     # 3. Fetch CodeChef
-    print("\n[3/3] Fetching CodeChef stats (handle: bamun_sowgo)...")
+    print("\n[3/4] Fetching CodeChef stats (handle: bamun_sowgo)...")
     try:
         cc_stats = fetch_codechef("bamun_sowgo")
         current_stats["codechef"] = cc_stats
@@ -487,11 +608,20 @@ def main():
         print(f"      ✗ Warning: Failed ({e}). Using last known stats.")
         print(f"        Fallback: {current_stats['codechef']}")
 
+    # 4. Fetch GitHub Open Source PRs
+    print("\n[4/4] Fetching GitHub PR stats (user: KiranSinha872)...")
+    try:
+        pr_stats = fetch_github_prs("KiranSinha872")
+        current_stats["github_prs"] = pr_stats
+        print(f"      ✓ Success: Raised={pr_stats['total_raised']}, Merged={pr_stats['merged_count']}, Open={pr_stats['open_count']}")
+    except Exception as e:
+        print(f"      ✗ Warning: Failed ({e}). Using last known PR stats.")
+
     # Save to cache
     save_cache(current_stats)
 
     # Generate assets/competitive.svg
-    print("\n[4/4] Regenerating assets/competitive.svg...")
+    print("\n[5/6] Regenerating assets/competitive.svg...")
     os.makedirs(os.path.dirname(SVG_FILE), exist_ok=True)
     svg_code = generate_svg(
         current_stats["codeforces"],
@@ -502,12 +632,20 @@ def main():
         f.write(svg_code)
     print(f"      ✓ Wrote {SVG_FILE}")
 
+    # Update README.md Open Source PRs section
+    print("\n[6/6] Updating README.md Open Source PRs section...")
+    if update_readme_prs(current_stats["github_prs"]):
+        print(f"      ✓ Updated {README_FILE}")
+    else:
+        print("      • README.md already up to date (or markers missing).")
+
     print("\n" + "=" * 60)
     print(" SUMMARY OF FETCHED STATS ")
     print("=" * 60)
     print(f"• Codeforces : Rating {current_stats['codeforces']['rating']} (Max {current_stats['codeforces']['maxRating']}) | {current_stats['codeforces']['rank']} | {current_stats['codeforces']['contests']} contests")
     print(f"• LeetCode   : {current_stats['leetcode']['total']} Solved (Easy {current_stats['leetcode']['easy']} | Med {current_stats['leetcode']['medium']} | Hard {current_stats['leetcode']['hard']}) | Rank #{current_stats['leetcode']['ranking']}")
     print(f"• CodeChef   : Rating {current_stats['codechef']['rating']} (Max {current_stats['codechef']['highest']}) | {current_stats['codechef']['stars']} | Global #{current_stats['codechef']['global_rank']} | India #{current_stats['codechef']['country_rank']}")
+    print(f"• GitHub PRs : {current_stats['github_prs']['total_raised']} Raised | {current_stats['github_prs']['merged_count']} Merged | {current_stats['github_prs']['open_count']} Open")
     print("=" * 60)
 
 if __name__ == "__main__":

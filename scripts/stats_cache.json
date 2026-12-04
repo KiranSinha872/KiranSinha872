@@ -21,5 +21,55 @@
     "stars": "1\u2605",
     "global_rank": "80,843",
     "country_rank": "77,756"
+  },
+  "github_prs": {
+    "username": "KiranSinha872",
+    "total_raised": 24,
+    "merged_count": 6,
+    "open_count": 6,
+    "merged_prs": [
+      {
+        "repo": "meshery/meshery.io",
+        "number": 3282,
+        "title": "[Site] Fix broken handbook link in bug report template (#3280)",
+        "url": "https://github.com/meshery/meshery.io/pull/3282",
+        "merged_at": "2026-11-26T10:07:08Z"
+      },
+      {
+        "repo": "anshurajbisoyi98-ctrl/hospitalmanagemntproject",
+        "number": 30,
+        "title": "feat: borrowing and return interface (#13) by KiranSinha872",
+        "url": "https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/30",
+        "merged_at": "2026-10-11T18:12:21Z"
+      },
+      {
+        "repo": "anshurajbisoyi98-ctrl/hospitalmanagemntproject",
+        "number": 25,
+        "title": "feat: librarian book-management forms (#11) by KiranSinha872",
+        "url": "https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/25",
+        "merged_at": "2026-10-11T17:59:37Z"
+      },
+      {
+        "repo": "anshurajbisoyi98-ctrl/hospitalmanagemntproject",
+        "number": 23,
+        "title": "feat: book catalog and detail pages (#7) by KiranSinha872",
+        "url": "https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/23",
+        "merged_at": "2026-10-11T17:21:58Z"
+      },
+      {
+        "repo": "anshurajbisoyi98-ctrl/hospitalmanagemntproject",
+        "number": 18,
+        "title": "feat: registration, login and session interface (#5) by KiranSinha872",
+        "url": "https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/18",
+        "merged_at": "2026-10-11T09:11:55Z"
+      },
+      {
+        "repo": "freeCodeCamp/freeCodeCamp",
+        "number": 70560,
+        "title": "fix(curriculum): improve wording in Caesar Cipher step 23",
+        "url": "https://github.com/freeCodeCamp/freeCodeCamp/pull/70560",
+        "merged_at": "2026-10-02T10:23:23Z"
+      }
+    ]
   }
 }

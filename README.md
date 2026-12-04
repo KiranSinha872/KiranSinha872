@@ -33,47 +33,82 @@ Currently seeking a **Software Development or Web Development internship** to ap
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/KiranSinha872/AskPDF">AskPDF</a></h3>
-      <p>RAG assistant that answers questions over any PDF with strict citations and zero hallucination, backed by ChromaDB + Gemini + FastAPI.</p>
+      <h3><a href="https://github.com/KiranSinha872/ShuUp">ShuUp — Real-Time Video Chat Platform</a></h3>
+      <p>1:1 video chat platform with preference-based matchmaking and peer-to-peer streaming.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
-        <img src="https://img.shields.io/badge/ChromaDB-E94D4D?style=flat-square&logoColor=white" alt="ChromaDB">
-        <img src="https://img.shields.io/badge/Gemini-412991?style=flat-square&logo=google&logoColor=white" alt="Gemini">
+        <img src="assets/logos/nodejs.svg" width="18" height="18" alt="Node.js" valign="middle"> <code>Node.js</code>&nbsp;
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/logos/socketio-light.svg">
+          <img src="assets/logos/socketio-dark.svg" width="18" height="18" alt="Socket.IO" valign="middle">
+        </picture> <code>Socket.IO</code>&nbsp;
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/logos/webrtc-light.svg">
+          <img src="assets/logos/webrtc-dark.svg" width="18" height="18" alt="WebRTC" valign="middle">
+        </picture> <code>WebRTC</code>&nbsp;
+        <img src="assets/logos/react.svg" width="18" height="18" alt="React" valign="middle"> <code>React</code>&nbsp;
+        <img src="assets/logos/postgresql.svg" width="18" height="18" alt="PostgreSQL" valign="middle"> <code>PostgreSQL</code>&nbsp;
+        <img src="assets/logos/supabase.svg" width="18" height="18" alt="Supabase" valign="middle"> <code>Supabase</code>
       </p>
+      <ul>
+        <li>Socket.IO signaling with peer-to-peer WebRTC video, so media never passes through the server</li>
+        <li>Preference-based matchmaking engine benchmarked at p99 ~0.13 ms per join with 5,000 queued users</li>
+        <li>Safety consent gate, report &amp; block, rate limiting, and Supabase PostgreSQL with RLS</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/KiranSinha872/ShuUp">ShuUp</a></h3>
-      <p>Real-time 1-on-1 random video chat platform with preference-based matchmaking, WebRTC peer-to-peer streaming, and Socket.IO signaling.</p>
+      <h3><a href="https://github.com/KiranSinha872/AskPDF">AskPDF — PDF Q&amp;A Assistant (RAG)</a></h3>
+      <p>Grounded RAG assistant that answers questions about uploaded PDFs with strict citations and zero hallucination.</p>
       <p>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
-        <img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white" alt="WebRTC">
-        <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white" alt="Socket.io">
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js">
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+        <img src="assets/logos/python.svg" width="18" height="18" alt="Python" valign="middle"> <code>Python</code>&nbsp;
+        <img src="assets/logos/langchain.svg" width="18" height="18" alt="LangChain" valign="middle"> <code>LangChain</code>&nbsp;
+        <img src="assets/logos/gemini.svg" width="18" height="18" alt="Gemini" valign="middle"> <code>Gemini</code>&nbsp;
+        <img src="assets/logos/chromadb.svg" width="18" height="18" alt="ChromaDB" valign="middle"> <code>ChromaDB</code>&nbsp;
+        <img src="assets/logos/fastapi.svg" width="18" height="18" alt="FastAPI" valign="middle"> <code>FastAPI</code>
       </p>
+      <ul>
+        <li>RAG pipeline indexing PDFs (up to 20 MB) using LangChain, Gemini embeddings, and ChromaDB collections</li>
+        <li>Grounded answers with Pydantic structured output, quote/page checks, and strict "Not found" replies</li>
+        <li>FastAPI endpoints with drag-and-drop web UI and end-to-end test suite; deployed on Render</li>
+      </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/KiranSinha872/kiransinha-portfolio">Portfolio</a> &nbsp;<a href="https://kiransinha-portfolio.vercel.app"><img src="https://img.shields.io/badge/live-▶-22c55e?style=flat-square" alt="Live"></a></h3>
-      <p>Personal developer portfolio built with Next.js, TypeScript, Tailwind CSS, and Firebase, featuring an interactive Vanta.js hero section.</p>
+      <h3><a href="https://github.com/KiranSinha872/college-management-system">College Management System</a></h3>
+      <p>Web application for managing college student and faculty records.</p>
       <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js">
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-        <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind">
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase">
+        <img src="assets/logos/nodejs.svg" width="18" height="18" alt="Node.js" valign="middle"> <code>Node.js</code>&nbsp;
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/logos/express-light.svg">
+          <img src="assets/logos/express-dark.svg" width="18" height="18" alt="Express.js" valign="middle">
+        </picture> <code>Express.js</code>&nbsp;
+        <img src="assets/logos/mongodb.svg" width="18" height="18" alt="MongoDB" valign="middle"> <code>MongoDB</code>&nbsp;
+        <img src="assets/logos/ejs.svg" width="18" height="18" alt="EJS" valign="middle"> <code>EJS</code>
       </p>
+      <ul>
+        <li>Node.js + Express application for managing student and teacher information</li>
+        <li>Modular MVC structure separating route definitions, request controllers, and Mongoose models</li>
+        <li>Dynamic server-side page rendering using EJS templates and MongoDB persistence</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/KiranSinha872/college-management-system">College Management System</a></h3>
-      <p>Node.js + Express REST API for managing college students and teachers, with Mongoose models and MongoDB persistence.</p>
+      <h3><a href="https://github.com/KiranSinha872/kiransinha-portfolio">kiransinha-portfolio</a> &nbsp;<a href="https://kiransinha-portfolio.vercel.app"><img src="https://img.shields.io/badge/live-▶-22c55e?style=flat-square" alt="Live"></a></h3>
+      <p>Personal portfolio website showcasing projects, skills, certifications, and developer journey.</p>
       <p>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js">
-        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/logos/nextjs-light.svg">
+          <img src="assets/logos/nextjs-dark.svg" width="18" height="18" alt="Next.js" valign="middle">
+        </picture> <code>Next.js</code>&nbsp;
+        <img src="assets/logos/react.svg" width="18" height="18" alt="React" valign="middle"> <code>React</code>&nbsp;
+        <img src="assets/logos/typescript.svg" width="18" height="18" alt="TypeScript" valign="middle"> <code>TypeScript</code>&nbsp;
+        <img src="assets/logos/tailwind.svg" width="18" height="18" alt="Tailwind CSS" valign="middle"> <code>Tailwind CSS</code>&nbsp;
+        <img src="assets/logos/firebase.svg" width="18" height="18" alt="Firebase" valign="middle"> <code>Firebase</code>
       </p>
+      <ul>
+        <li>App Router frontend with interactive Vanta.js 3D birds animation and Tailwind CSS dark theme</li>
+        <li>Dedicated <code>/admin</code> CMS dashboard with Firebase Auth for real-time CRUD over projects and credentials</li>
+        <li>Production security headers, declarative Firestore/Storage rules, and dynamic Open Graph cards</li>
+      </ul>
     </td>
   </tr>
 </table>
@@ -87,21 +122,20 @@ Currently seeking a **Software Development or Web Development internship** to ap
 
 ## Open source contributions
 
-<table>
-  <tr>
-    <td>
-      <a href="https://github.com/freeCodeCamp/freeCodeCamp/pull/70560">
-        <strong>freeCodeCamp/freeCodeCamp #70560</strong>
-      </a>
-      &nbsp;·&nbsp;
-      <img src="https://img.shields.io/badge/merged-6e40c9?style=flat-square&logo=git&logoColor=white" alt="merged">
-      <br>
-      <em>fix(curriculum): improve wording in Caesar Cipher step 23</em>
-      <br>
-      <sub>Corrected unclear instruction text in the JavaScript Algorithms curriculum to reduce learner confusion. Merged 2 Oct 2026.</sub>
-    </td>
-  </tr>
-</table>
+<!-- OPEN_SOURCE_PRS_START -->
+<p>
+  <img src="https://img.shields.io/badge/PRs%20Raised-24-2563eb?style=flat-square" alt="PRs Raised: 24">
+  <img src="https://img.shields.io/badge/Merged-6-6e40c9?style=flat-square&logo=git&logoColor=white" alt="Merged: 6">
+  <img src="https://img.shields.io/badge/Open-6-16a34a?style=flat-square" alt="Open: 6">
+</p>
+
+- [**meshery/meshery.io#3282**](https://github.com/meshery/meshery.io/pull/3282) — [Site] Fix broken handbook link in bug report template (#3280) *(26 Nov 2026)*
+- [**anshurajbisoyi98-ctrl/hospitalmanagemntproject#30**](https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/30) — feat: borrowing and return interface (#13) by KiranSinha872 *(11 Oct 2026)*
+- [**anshurajbisoyi98-ctrl/hospitalmanagemntproject#25**](https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/25) — feat: librarian book-management forms (#11) by KiranSinha872 *(11 Oct 2026)*
+- [**anshurajbisoyi98-ctrl/hospitalmanagemntproject#23**](https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/23) — feat: book catalog and detail pages (#7) by KiranSinha872 *(11 Oct 2026)*
+- [**anshurajbisoyi98-ctrl/hospitalmanagemntproject#18**](https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/18) — feat: registration, login and session interface (#5) by KiranSinha872 *(11 Oct 2026)*
+- [**freeCodeCamp/freeCodeCamp#70560**](https://github.com/freeCodeCamp/freeCodeCamp/pull/70560) — fix(curriculum): improve wording in Caesar Cipher step 23 *(2 Oct 2026)*
+<!-- OPEN_SOURCE_PRS_END -->
 
 <p align="center">
   <picture>
