@@ -287,14 +287,19 @@ def _render_tech_item(tech):
     if "icon_light" in tech and "icon_dark" in tech:
         img = (
             f'<picture><source media="(prefers-color-scheme: dark)" srcset="{tech["icon_light"]}">'
-            f'<img src="{tech["icon_dark"]}" width="32" height="32" alt="{name}"></picture>'
+            f'<img src="{tech["icon_dark"]}" width="36" height="36" alt="{name}"></picture>'
         )
     else:
-        img = f'<img src="{tech["icon"]}" width="32" height="32" alt="{name}">'
-    return f'<a href="{url}" title="{name}">{img}</a>'
+        img = f'<img src="{tech["icon"]}" width="36" height="36" alt="{name}">'
+    return (
+        f'          <td align="center" valign="top" width="84">\n'
+        f'            <a href="{url}" title="{name}">{img}</a><br>\n'
+        f'            <sub><b>{name}</b></sub>\n'
+        f'          </td>'
+    )
 
 def render_tech_stack_table(inventory):
-    """Render a compact 3-column HTML table grouped by category."""
+    """Render a compact 2-column category table with logo-on-top, name-underneath cells."""
     categories = inventory["categories"]
     by_cat = {c: [] for c in categories}
     for tech in inventory["technologies"]:
@@ -305,18 +310,28 @@ def render_tech_stack_table(inventory):
         by_cat[cat].append(tech)
 
     rows = ["<table>"]
-    for i in range(0, len(categories), 3):
-        chunk = categories[i:i + 3]
+    for i in range(0, len(categories), 2):
+        chunk = categories[i:i + 2]
         rows.append("  <tr>")
         for cat in chunk:
             items = by_cat[cat]
             icons = [t for t in items if not t.get("chip")]
             chips = [t for t in items if t.get("chip")]
-            parts = [f"    <td width=\"33%\" valign=\"top\">", f"      <strong>{cat}</strong><br><br>"]
+            colspan = ' colspan="2"' if len(chunk) == 1 else ""
+            width = "100%" if len(chunk) == 1 else "50%"
+            parts = [
+                f'    <td width="{width}" valign="top"{colspan}>',
+                f'      <p align="center"><strong>{cat}</strong></p>',
+            ]
             if icons:
-                parts.append("      <p>" + "&nbsp;&nbsp;".join(_render_tech_item(t) for t in icons) + "</p>")
+                parts.append('      <table align="center">')
+                for j in range(0, len(icons), 4):
+                    parts.append("        <tr>")
+                    parts.extend(_render_tech_item(t) for t in icons[j:j + 4])
+                    parts.append("        </tr>")
+                parts.append("      </table>")
             if chips:
-                parts.append("      <p>" + "&nbsp; ".join(_render_tech_item(t) for t in chips) + "</p>")
+                parts.append('      <p align="center">' + "&nbsp; ".join(_render_tech_item(t) for t in chips) + "</p>")
             parts.append("    </td>")
             rows.extend(parts)
         rows.append("  </tr>")

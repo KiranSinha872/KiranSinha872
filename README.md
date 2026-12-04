@@ -151,46 +151,226 @@ Currently seeking a **Software Development or Web Development internship** to ap
 <!-- TECH_STACK_START -->
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <strong>Programming Languages</strong><br><br>
-      <p><a href="https://isocpp.org/" title="C++"><img src="assets/logos/cpp.svg" width="32" height="32" alt="C++"></a>&nbsp;&nbsp;<a href="https://python.org" title="Python"><img src="assets/logos/python.svg" width="32" height="32" alt="Python"></a>&nbsp;&nbsp;<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="assets/logos/javascript.svg" width="32" height="32" alt="JavaScript"></a>&nbsp;&nbsp;<a href="https://www.typescriptlang.org" title="TypeScript"><img src="assets/logos/typescript.svg" width="32" height="32" alt="TypeScript"></a></p>
+    <td width="50%" valign="top">
+      <p align="center"><strong>Programming Languages</strong></p>
+      <table align="center">
+        <tr>
+          <td align="center" valign="top" width="84">
+            <a href="https://isocpp.org/" title="C++"><img src="assets/logos/cpp.svg" width="36" height="36" alt="C++"></a><br>
+            <sub><b>C++</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://python.org" title="Python"><img src="assets/logos/python.svg" width="36" height="36" alt="Python"></a><br>
+            <sub><b>Python</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="assets/logos/javascript.svg" width="36" height="36" alt="JavaScript"></a><br>
+            <sub><b>JavaScript</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://www.typescriptlang.org" title="TypeScript"><img src="assets/logos/typescript.svg" width="36" height="36" alt="TypeScript"></a><br>
+            <sub><b>TypeScript</b></sub>
+          </td>
+        </tr>
+      </table>
     </td>
-    <td width="33%" valign="top">
-      <strong>Frontend Development</strong><br><br>
-      <p><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="assets/logos/html.svg" width="32" height="32" alt="HTML5"></a>&nbsp;&nbsp;<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img src="assets/logos/css.svg" width="32" height="32" alt="CSS3"></a>&nbsp;&nbsp;<a href="https://tailwindcss.com" title="Tailwind CSS"><img src="assets/logos/tailwind.svg" width="32" height="32" alt="Tailwind CSS"></a>&nbsp;&nbsp;<a href="https://react.dev" title="React"><img src="assets/logos/react.svg" width="32" height="32" alt="React"></a>&nbsp;&nbsp;<a href="https://nextjs.org" title="Next.js"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/nextjs-light.svg"><img src="assets/logos/nextjs-dark.svg" width="32" height="32" alt="Next.js"></picture></a>&nbsp;&nbsp;<a href="https://ejs.co" title="EJS"><img src="assets/logos/ejs.svg" width="32" height="32" alt="EJS"></a>&nbsp;&nbsp;<a href="https://reactrouter.com" title="React Router"><img src="assets/logos/reactrouter.svg" width="32" height="32" alt="React Router"></a>&nbsp;&nbsp;<a href="https://www.framer.com/motion/" title="Framer Motion"><img src="assets/logos/framer.svg" width="32" height="32" alt="Framer Motion"></a></p>
-    </td>
-    <td width="33%" valign="top">
-      <strong>Backend Development</strong><br><br>
-      <p><a href="https://nodejs.org" title="Node.js"><img src="assets/logos/nodejs.svg" width="32" height="32" alt="Node.js"></a>&nbsp;&nbsp;<a href="https://expressjs.com" title="Express.js"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/express-light.svg"><img src="assets/logos/express-dark.svg" width="32" height="32" alt="Express.js"></picture></a>&nbsp;&nbsp;<a href="https://fastapi.tiangolo.com" title="FastAPI"><img src="assets/logos/fastapi.svg" width="32" height="32" alt="FastAPI"></a>&nbsp;&nbsp;<a href="https://jwt.io" title="JWT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/jwt-light.svg"><img src="assets/logos/jwt-dark.svg" width="32" height="32" alt="JWT"></picture></a>&nbsp;&nbsp;<a href="https://docs.pydantic.dev" title="Pydantic"><img src="assets/logos/pydantic.svg" width="32" height="32" alt="Pydantic"></a></p>
+    <td width="50%" valign="top">
+      <p align="center"><strong>Frontend Development</strong></p>
+      <table align="center">
+        <tr>
+          <td align="center" valign="top" width="84">
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="assets/logos/html.svg" width="36" height="36" alt="HTML5"></a><br>
+            <sub><b>HTML5</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img src="assets/logos/css.svg" width="36" height="36" alt="CSS3"></a><br>
+            <sub><b>CSS3</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://tailwindcss.com" title="Tailwind CSS"><img src="assets/logos/tailwind.svg" width="36" height="36" alt="Tailwind CSS"></a><br>
+            <sub><b>Tailwind CSS</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://react.dev" title="React"><img src="assets/logos/react.svg" width="36" height="36" alt="React"></a><br>
+            <sub><b>React</b></sub>
+          </td>
+        </tr>
+        <tr>
+          <td align="center" valign="top" width="84">
+            <a href="https://nextjs.org" title="Next.js"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/nextjs-light.svg"><img src="assets/logos/nextjs-dark.svg" width="36" height="36" alt="Next.js"></picture></a><br>
+            <sub><b>Next.js</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://ejs.co" title="EJS"><img src="assets/logos/ejs.svg" width="36" height="36" alt="EJS"></a><br>
+            <sub><b>EJS</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://reactrouter.com" title="React Router"><img src="assets/logos/reactrouter.svg" width="36" height="36" alt="React Router"></a><br>
+            <sub><b>React Router</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://www.framer.com/motion/" title="Framer Motion"><img src="assets/logos/framer.svg" width="36" height="36" alt="Framer Motion"></a><br>
+            <sub><b>Framer Motion</b></sub>
+          </td>
+        </tr>
+      </table>
     </td>
   </tr>
   <tr>
-    <td width="33%" valign="top">
-      <strong>Databases & Storage</strong><br><br>
-      <p><a href="https://www.postgresql.org" title="PostgreSQL"><img src="assets/logos/postgresql.svg" width="32" height="32" alt="PostgreSQL"></a>&nbsp;&nbsp;<a href="https://supabase.com" title="Supabase"><img src="assets/logos/supabase.svg" width="32" height="32" alt="Supabase"></a>&nbsp;&nbsp;<a href="https://www.mongodb.com" title="MongoDB"><img src="assets/logos/mongodb.svg" width="32" height="32" alt="MongoDB"></a>&nbsp;&nbsp;<a href="https://mongoosejs.com" title="Mongoose"><img src="assets/logos/mongoose.svg" width="32" height="32" alt="Mongoose"></a>&nbsp;&nbsp;<a href="https://www.sqlite.org" title="SQLite"><img src="assets/logos/sqlite.svg" width="32" height="32" alt="SQLite"></a></p>
+    <td width="50%" valign="top">
+      <p align="center"><strong>Backend Development</strong></p>
+      <table align="center">
+        <tr>
+          <td align="center" valign="top" width="84">
+            <a href="https://nodejs.org" title="Node.js"><img src="assets/logos/nodejs.svg" width="36" height="36" alt="Node.js"></a><br>
+            <sub><b>Node.js</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://expressjs.com" title="Express.js"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/express-light.svg"><img src="assets/logos/express-dark.svg" width="36" height="36" alt="Express.js"></picture></a><br>
+            <sub><b>Express.js</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://fastapi.tiangolo.com" title="FastAPI"><img src="assets/logos/fastapi.svg" width="36" height="36" alt="FastAPI"></a><br>
+            <sub><b>FastAPI</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://jwt.io" title="JWT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/jwt-light.svg"><img src="assets/logos/jwt-dark.svg" width="36" height="36" alt="JWT"></picture></a><br>
+            <sub><b>JWT</b></sub>
+          </td>
+        </tr>
+        <tr>
+          <td align="center" valign="top" width="84">
+            <a href="https://docs.pydantic.dev" title="Pydantic"><img src="assets/logos/pydantic.svg" width="36" height="36" alt="Pydantic"></a><br>
+            <sub><b>Pydantic</b></sub>
+          </td>
+        </tr>
+      </table>
     </td>
-    <td width="33%" valign="top">
-      <strong>APIs & Real-Time</strong><br><br>
-      <p><a href="https://socket.io" title="Socket.IO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/socketio-light.svg"><img src="assets/logos/socketio-dark.svg" width="32" height="32" alt="Socket.IO"></picture></a>&nbsp;&nbsp;<a href="https://webrtc.org" title="WebRTC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/webrtc-light.svg"><img src="assets/logos/webrtc-dark.svg" width="32" height="32" alt="WebRTC"></picture></a></p>
-    </td>
-    <td width="33%" valign="top">
-      <strong>AI & Generative AI</strong><br><br>
-      <p><a href="https://python.langchain.com" title="LangChain"><img src="assets/logos/langchain.svg" width="32" height="32" alt="LangChain"></a>&nbsp;&nbsp;<a href="https://www.trychroma.com" title="ChromaDB"><img src="assets/logos/chromadb.svg" width="32" height="32" alt="ChromaDB"></a>&nbsp;&nbsp;<a href="https://pandas.pydata.org" title="Pandas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/pandas-light.svg"><img src="assets/logos/pandas-dark.svg" width="32" height="32" alt="Pandas"></picture></a>&nbsp;&nbsp;<a href="https://jupyter.org" title="Jupyter"><img src="assets/logos/jupyter.svg" width="32" height="32" alt="Jupyter"></a></p>
-      <p><code>RAG</code>&nbsp; <code>LLMs</code>&nbsp; <code>Prompt Engineering</code>&nbsp; <code>ChatGPT</code>&nbsp; <code>Claude</code>&nbsp; <code>Gemini</code></p>
+    <td width="50%" valign="top">
+      <p align="center"><strong>Databases & Storage</strong></p>
+      <table align="center">
+        <tr>
+          <td align="center" valign="top" width="84">
+            <a href="https://www.postgresql.org" title="PostgreSQL"><img src="assets/logos/postgresql.svg" width="36" height="36" alt="PostgreSQL"></a><br>
+            <sub><b>PostgreSQL</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://supabase.com" title="Supabase"><img src="assets/logos/supabase.svg" width="36" height="36" alt="Supabase"></a><br>
+            <sub><b>Supabase</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://www.mongodb.com" title="MongoDB"><img src="assets/logos/mongodb.svg" width="36" height="36" alt="MongoDB"></a><br>
+            <sub><b>MongoDB</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://mongoosejs.com" title="Mongoose"><img src="assets/logos/mongoose.svg" width="36" height="36" alt="Mongoose"></a><br>
+            <sub><b>Mongoose</b></sub>
+          </td>
+        </tr>
+        <tr>
+          <td align="center" valign="top" width="84">
+            <a href="https://www.sqlite.org" title="SQLite"><img src="assets/logos/sqlite.svg" width="36" height="36" alt="SQLite"></a><br>
+            <sub><b>SQLite</b></sub>
+          </td>
+        </tr>
+      </table>
     </td>
   </tr>
   <tr>
-    <td width="33%" valign="top">
-      <strong>Developer Tools</strong><br><br>
-      <p><a href="https://git-scm.com" title="Git"><img src="assets/logos/git.svg" width="32" height="32" alt="Git"></a>&nbsp;&nbsp;<a href="https://github.com/KiranSinha872" title="GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/github-light.svg"><img src="assets/logos/github-dark.svg" width="32" height="32" alt="GitHub"></picture></a>&nbsp;&nbsp;<a href="https://www.postman.com" title="Postman"><img src="assets/logos/postman.svg" width="32" height="32" alt="Postman"></a>&nbsp;&nbsp;<a href="https://code.visualstudio.com" title="VS Code"><img src="assets/logos/vscode.svg" width="32" height="32" alt="VS Code"></a>&nbsp;&nbsp;<a href="https://vite.dev" title="Vite"><img src="assets/logos/vite.svg" width="32" height="32" alt="Vite"></a>&nbsp;&nbsp;<a href="https://eslint.org" title="ESLint"><img src="assets/logos/eslint.svg" width="32" height="32" alt="ESLint"></a></p>
+    <td width="50%" valign="top">
+      <p align="center"><strong>APIs & Real-Time</strong></p>
+      <table align="center">
+        <tr>
+          <td align="center" valign="top" width="84">
+            <a href="https://socket.io" title="Socket.IO"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/socketio-light.svg"><img src="assets/logos/socketio-dark.svg" width="36" height="36" alt="Socket.IO"></picture></a><br>
+            <sub><b>Socket.IO</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://webrtc.org" title="WebRTC"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/webrtc-light.svg"><img src="assets/logos/webrtc-dark.svg" width="36" height="36" alt="WebRTC"></picture></a><br>
+            <sub><b>WebRTC</b></sub>
+          </td>
+        </tr>
+      </table>
     </td>
-    <td width="33%" valign="top">
-      <strong>Cloud & Deployment</strong><br><br>
-      <p><a href="https://vercel.com" title="Vercel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/vercel-light.svg"><img src="assets/logos/vercel-dark.svg" width="32" height="32" alt="Vercel"></picture></a>&nbsp;&nbsp;<a href="https://github.com/features/actions" title="GitHub Actions"><img src="assets/logos/githubactions.svg" width="32" height="32" alt="GitHub Actions"></a></p>
+    <td width="50%" valign="top">
+      <p align="center"><strong>AI & Generative AI</strong></p>
+      <table align="center">
+        <tr>
+          <td align="center" valign="top" width="84">
+            <a href="https://python.langchain.com" title="LangChain"><img src="assets/logos/langchain.svg" width="36" height="36" alt="LangChain"></a><br>
+            <sub><b>LangChain</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://www.trychroma.com" title="ChromaDB"><img src="assets/logos/chromadb.svg" width="36" height="36" alt="ChromaDB"></a><br>
+            <sub><b>ChromaDB</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://pandas.pydata.org" title="Pandas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/pandas-light.svg"><img src="assets/logos/pandas-dark.svg" width="36" height="36" alt="Pandas"></picture></a><br>
+            <sub><b>Pandas</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://jupyter.org" title="Jupyter"><img src="assets/logos/jupyter.svg" width="36" height="36" alt="Jupyter"></a><br>
+            <sub><b>Jupyter</b></sub>
+          </td>
+        </tr>
+      </table>
+      <p align="center"><code>RAG</code>&nbsp; <code>LLMs</code>&nbsp; <code>Prompt Engineering</code>&nbsp; <code>ChatGPT</code>&nbsp; <code>Claude</code>&nbsp; <code>Gemini</code></p>
     </td>
-    <td width="33%" valign="top">
-      <strong>CS Fundamentals</strong><br><br>
-      <p><code>SDLC</code>&nbsp; <code>DBMS</code>&nbsp; <code>OOP</code>&nbsp; <code>Computer Networks</code>&nbsp; <code>System Design</code></p>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><strong>Developer Tools</strong></p>
+      <table align="center">
+        <tr>
+          <td align="center" valign="top" width="84">
+            <a href="https://git-scm.com" title="Git"><img src="assets/logos/git.svg" width="36" height="36" alt="Git"></a><br>
+            <sub><b>Git</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://github.com/KiranSinha872" title="GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/github-light.svg"><img src="assets/logos/github-dark.svg" width="36" height="36" alt="GitHub"></picture></a><br>
+            <sub><b>GitHub</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://www.postman.com" title="Postman"><img src="assets/logos/postman.svg" width="36" height="36" alt="Postman"></a><br>
+            <sub><b>Postman</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://code.visualstudio.com" title="VS Code"><img src="assets/logos/vscode.svg" width="36" height="36" alt="VS Code"></a><br>
+            <sub><b>VS Code</b></sub>
+          </td>
+        </tr>
+        <tr>
+          <td align="center" valign="top" width="84">
+            <a href="https://vite.dev" title="Vite"><img src="assets/logos/vite.svg" width="36" height="36" alt="Vite"></a><br>
+            <sub><b>Vite</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://eslint.org" title="ESLint"><img src="assets/logos/eslint.svg" width="36" height="36" alt="ESLint"></a><br>
+            <sub><b>ESLint</b></sub>
+          </td>
+        </tr>
+      </table>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><strong>Cloud & Deployment</strong></p>
+      <table align="center">
+        <tr>
+          <td align="center" valign="top" width="84">
+            <a href="https://vercel.com" title="Vercel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/vercel-light.svg"><img src="assets/logos/vercel-dark.svg" width="36" height="36" alt="Vercel"></picture></a><br>
+            <sub><b>Vercel</b></sub>
+          </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://github.com/features/actions" title="GitHub Actions"><img src="assets/logos/githubactions.svg" width="36" height="36" alt="GitHub Actions"></a><br>
+            <sub><b>GitHub Actions</b></sub>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%" valign="top" colspan="2">
+      <p align="center"><strong>CS Fundamentals</strong></p>
+      <p align="center"><code>SDLC</code>&nbsp; <code>DBMS</code>&nbsp; <code>OOP</code>&nbsp; <code>Computer Networks</code>&nbsp; <code>System Design</code></p>
     </td>
   </tr>
 </table>
