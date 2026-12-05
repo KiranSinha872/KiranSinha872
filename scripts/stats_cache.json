@@ -24,9 +24,9 @@
   },
   "github_prs": {
     "username": "KiranSinha872",
-    "total_raised": 24,
+    "total_raised": 25,
     "merged_count": 6,
-    "open_count": 6,
+    "open_count": 7,
     "merged_prs": [
       {
         "repo": "meshery/meshery.io",
@@ -85,13 +85,31 @@
     ],
     "open_prs": [
       {
+        "repo": "kubernetes-sigs/headlamp",
+        "number": 9060,
+        "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-04T21:00:31Z"
+      },
+      {
+        "repo": "openmrs/openmrs-esm-patient-chart",
+        "number": 3970,
+        "title": "(fix) O3-5905: Guard coded observation coding array access in generic obs tables",
+        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3970",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-04T15:08:38Z"
+      },
+      {
         "repo": "openmrs/openmrs-esm-patient-chart",
         "number": 3969,
         "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
         "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-04T14:20:54Z"
+        "date": "2026-12-04T14:46:08Z"
       },
       {
         "repo": "meshery/schemas",
@@ -110,15 +128,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-04T13:39:24Z"
-      },
-      {
-        "repo": "kubernetes-sigs/headlamp",
-        "number": 9060,
-        "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-03T09:15:27Z"
       },
       {
         "repo": "RocketChat/Rocket.Chat",
@@ -141,13 +150,31 @@
     ],
     "all_prs": [
       {
+        "repo": "kubernetes-sigs/headlamp",
+        "number": 9060,
+        "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-04T21:00:31Z"
+      },
+      {
+        "repo": "openmrs/openmrs-esm-patient-chart",
+        "number": 3970,
+        "title": "(fix) O3-5905: Guard coded observation coding array access in generic obs tables",
+        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3970",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-04T15:08:38Z"
+      },
+      {
         "repo": "openmrs/openmrs-esm-patient-chart",
         "number": 3969,
         "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
         "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-04T14:20:54Z"
+        "date": "2026-12-04T14:46:08Z"
       },
       {
         "repo": "meshery/schemas",
@@ -166,15 +193,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-04T13:39:24Z"
-      },
-      {
-        "repo": "kubernetes-sigs/headlamp",
-        "number": 9060,
-        "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-03T09:15:27Z"
       },
       {
         "repo": "RocketChat/Rocket.Chat",
