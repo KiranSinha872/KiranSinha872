@@ -12,7 +12,7 @@
     "easy": 156,
     "medium": 42,
     "hard": 3,
-    "ranking": "885,659"
+    "ranking": "886,059"
   },
   "codechef": {
     "handle": "bamun_sowgo",
@@ -24,9 +24,9 @@
   },
   "github_prs": {
     "username": "KiranSinha872",
-    "total_raised": 25,
+    "total_raised": 26,
     "merged_count": 6,
-    "open_count": 7,
+    "open_count": 8,
     "merged_prs": [
       {
         "repo": "meshery/meshery.io",
@@ -85,13 +85,31 @@
     ],
     "open_prs": [
       {
+        "repo": "stdlib-js/stdlib",
+        "number": 17194,
+        "title": "docs: fix Python website link in configuration README",
+        "url": "https://github.com/stdlib-js/stdlib/pull/17194",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-06T04:50:26Z"
+      },
+      {
         "repo": "kubernetes-sigs/headlamp",
         "number": 9060,
         "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
         "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-04T21:00:31Z"
+        "date": "2026-12-06T04:00:52Z"
+      },
+      {
+        "repo": "openmrs/openmrs-esm-patient-chart",
+        "number": 3969,
+        "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
+        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-05T09:23:04Z"
       },
       {
         "repo": "openmrs/openmrs-esm-patient-chart",
@@ -101,15 +119,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-04T15:08:38Z"
-      },
-      {
-        "repo": "openmrs/openmrs-esm-patient-chart",
-        "number": 3969,
-        "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
-        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-04T14:46:08Z"
       },
       {
         "repo": "meshery/schemas",
@@ -150,13 +159,31 @@
     ],
     "all_prs": [
       {
+        "repo": "stdlib-js/stdlib",
+        "number": 17194,
+        "title": "docs: fix Python website link in configuration README",
+        "url": "https://github.com/stdlib-js/stdlib/pull/17194",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-06T04:50:26Z"
+      },
+      {
         "repo": "kubernetes-sigs/headlamp",
         "number": 9060,
         "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
         "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-04T21:00:31Z"
+        "date": "2026-12-06T04:00:52Z"
+      },
+      {
+        "repo": "openmrs/openmrs-esm-patient-chart",
+        "number": 3969,
+        "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
+        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-05T09:23:04Z"
       },
       {
         "repo": "openmrs/openmrs-esm-patient-chart",
@@ -166,15 +193,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-04T15:08:38Z"
-      },
-      {
-        "repo": "openmrs/openmrs-esm-patient-chart",
-        "number": 3969,
-        "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
-        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-04T14:46:08Z"
       },
       {
         "repo": "meshery/schemas",
