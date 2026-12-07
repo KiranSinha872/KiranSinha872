@@ -12,7 +12,7 @@
     "easy": 156,
     "medium": 42,
     "hard": 3,
-    "ranking": "886,059"
+    "ranking": "886,534"
   },
   "codechef": {
     "handle": "bamun_sowgo",
@@ -24,9 +24,9 @@
   },
   "github_prs": {
     "username": "KiranSinha872",
-    "total_raised": 26,
+    "total_raised": 28,
     "merged_count": 6,
-    "open_count": 8,
+    "open_count": 10,
     "merged_prs": [
       {
         "repo": "meshery/meshery.io",
@@ -85,13 +85,22 @@
     ],
     "open_prs": [
       {
-        "repo": "stdlib-js/stdlib",
-        "number": 17194,
-        "title": "docs: fix Python website link in configuration README",
-        "url": "https://github.com/stdlib-js/stdlib/pull/17194",
+        "repo": "meshery/meshery",
+        "number": 25147,
+        "title": "[Docs] Fix Playwright Docker browser connection instructions",
+        "url": "https://github.com/meshery/meshery/pull/25147",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-06T04:50:26Z"
+        "date": "2026-12-07T05:20:45Z"
+      },
+      {
+        "repo": "meshery/schemas",
+        "number": 1406,
+        "title": "docs(content_item): drop \"can only tighten\" from rulesOfEngagement descriptions",
+        "url": "https://github.com/meshery/schemas/pull/1406",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-06T16:44:39Z"
       },
       {
         "repo": "kubernetes-sigs/headlamp",
@@ -100,7 +109,25 @@
         "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-06T04:00:52Z"
+        "date": "2026-12-06T13:07:52Z"
+      },
+      {
+        "repo": "stdlib-js/stdlib",
+        "number": 17199,
+        "title": "docs: link PR title guidelines from contributor FAQ",
+        "url": "https://github.com/stdlib-js/stdlib/pull/17199",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-06T06:12:45Z"
+      },
+      {
+        "repo": "stdlib-js/stdlib",
+        "number": 17194,
+        "title": "docs: fix Python website link in configuration README",
+        "url": "https://github.com/stdlib-js/stdlib/pull/17194",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-06T05:31:46Z"
       },
       {
         "repo": "openmrs/openmrs-esm-patient-chart",
@@ -119,15 +146,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-04T15:08:38Z"
-      },
-      {
-        "repo": "meshery/schemas",
-        "number": 1406,
-        "title": "docs(content_item): drop \"can only tighten\" from rulesOfEngagement descriptions",
-        "url": "https://github.com/meshery/schemas/pull/1406",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-04T13:40:17Z"
       },
       {
         "repo": "jaegertracing/jaeger-ui",
@@ -159,13 +177,22 @@
     ],
     "all_prs": [
       {
-        "repo": "stdlib-js/stdlib",
-        "number": 17194,
-        "title": "docs: fix Python website link in configuration README",
-        "url": "https://github.com/stdlib-js/stdlib/pull/17194",
+        "repo": "meshery/meshery",
+        "number": 25147,
+        "title": "[Docs] Fix Playwright Docker browser connection instructions",
+        "url": "https://github.com/meshery/meshery/pull/25147",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-06T04:50:26Z"
+        "date": "2026-12-07T05:20:45Z"
+      },
+      {
+        "repo": "meshery/schemas",
+        "number": 1406,
+        "title": "docs(content_item): drop \"can only tighten\" from rulesOfEngagement descriptions",
+        "url": "https://github.com/meshery/schemas/pull/1406",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-06T16:44:39Z"
       },
       {
         "repo": "kubernetes-sigs/headlamp",
@@ -174,7 +201,25 @@
         "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-06T04:00:52Z"
+        "date": "2026-12-06T13:07:52Z"
+      },
+      {
+        "repo": "stdlib-js/stdlib",
+        "number": 17199,
+        "title": "docs: link PR title guidelines from contributor FAQ",
+        "url": "https://github.com/stdlib-js/stdlib/pull/17199",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-06T06:12:45Z"
+      },
+      {
+        "repo": "stdlib-js/stdlib",
+        "number": 17194,
+        "title": "docs: fix Python website link in configuration README",
+        "url": "https://github.com/stdlib-js/stdlib/pull/17194",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-06T05:31:46Z"
       },
       {
         "repo": "openmrs/openmrs-esm-patient-chart",
@@ -193,15 +238,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-04T15:08:38Z"
-      },
-      {
-        "repo": "meshery/schemas",
-        "number": 1406,
-        "title": "docs(content_item): drop \"can only tighten\" from rulesOfEngagement descriptions",
-        "url": "https://github.com/meshery/schemas/pull/1406",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-04T13:40:17Z"
       },
       {
         "repo": "jaegertracing/jaeger-ui",
