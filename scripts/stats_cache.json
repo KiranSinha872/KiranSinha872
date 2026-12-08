@@ -24,10 +24,127 @@
   },
   "github_prs": {
     "username": "KiranSinha872",
-    "total_raised": 29,
-    "merged_count": 6,
-    "open_count": 11,
+    "total_raised": 48,
+    "merged_count": 19,
+    "open_count": 15,
     "merged_prs": [
+      {
+        "repo": "zylos-ai/zylos-core",
+        "number": 1849,
+        "title": "fix(claude): retry cold-start version check timeout and share probe (#1839)",
+        "url": "https://github.com/zylos-ai/zylos-core/pull/1849",
+        "state": "merged",
+        "merged_at": "2026-12-08T15:40:40Z",
+        "date": "2026-12-08T15:40:40Z"
+      },
+      {
+        "repo": "pyrite-wiki/pyrite",
+        "number": 2300,
+        "title": "Exercise ADR listing through indexed Markdown files and real CLI config",
+        "url": "https://github.com/pyrite-wiki/pyrite/pull/2300",
+        "state": "merged",
+        "merged_at": "2026-12-08T15:36:15Z",
+        "date": "2026-12-08T15:36:15Z"
+      },
+      {
+        "repo": "darshanlarekal/Kibitz",
+        "number": 45,
+        "title": "Load standalone board position from ?fen= URL (#44)",
+        "url": "https://github.com/darshanlarekal/Kibitz/pull/45",
+        "state": "merged",
+        "merged_at": "2026-12-08T15:26:59Z",
+        "date": "2026-12-08T15:26:59Z"
+      },
+      {
+        "repo": "saksham10arora-dotcom/everything-claude-codex",
+        "number": 59,
+        "title": "test(watch-notes): cover parse_vtt and find_and_parse (#22)",
+        "url": "https://github.com/saksham10arora-dotcom/everything-claude-codex/pull/59",
+        "state": "merged",
+        "merged_at": "2026-12-08T12:39:42Z",
+        "date": "2026-12-08T12:39:42Z"
+      },
+      {
+        "repo": "hannahro15/Musical-Match-Saga",
+        "number": 387,
+        "title": "Fit game board inside remaining viewport height (#374)",
+        "url": "https://github.com/hannahro15/Musical-Match-Saga/pull/387",
+        "state": "merged",
+        "merged_at": "2026-12-08T12:31:48Z",
+        "date": "2026-12-08T12:31:48Z"
+      },
+      {
+        "repo": "HexamindOrganisation/hexgate",
+        "number": 563,
+        "title": "fix(platform-api): redirect google oauth callback to dashboard (#562)",
+        "url": "https://github.com/HexamindOrganisation/hexgate/pull/563",
+        "state": "merged",
+        "merged_at": "2026-12-08T12:15:04Z",
+        "date": "2026-12-08T12:15:04Z"
+      },
+      {
+        "repo": "reillywalter/win-dev-doctor",
+        "number": 308,
+        "title": "feat(checks): add py-packaging check (#81)",
+        "url": "https://github.com/reillywalter/win-dev-doctor/pull/308",
+        "state": "merged",
+        "merged_at": "2026-12-08T12:01:38Z",
+        "date": "2026-12-08T12:01:38Z"
+      },
+      {
+        "repo": "sujalmallick/pqc-migration-skill",
+        "number": 54,
+        "title": "fix(scanner): match gpg --detach-sign, --clearsign, and -s in codesign (#50)",
+        "url": "https://github.com/sujalmallick/pqc-migration-skill/pull/54",
+        "state": "merged",
+        "merged_at": "2026-12-08T11:51:24Z",
+        "date": "2026-12-08T11:51:24Z"
+      },
+      {
+        "repo": "gohanlee/open-dev-toolkit",
+        "number": 41,
+        "title": "Add --compact option to json-format (#2)",
+        "url": "https://github.com/gohanlee/open-dev-toolkit/pull/41",
+        "state": "merged",
+        "merged_at": "2026-12-08T11:33:55Z",
+        "date": "2026-12-08T11:33:55Z"
+      },
+      {
+        "repo": "FEAScript/FEAScript-core",
+        "number": 204,
+        "title": "Verify nodal deflections and rotations under uniform beam loads",
+        "url": "https://github.com/FEAScript/FEAScript-core/pull/204",
+        "state": "merged",
+        "merged_at": "2026-12-08T10:49:10Z",
+        "date": "2026-12-08T10:49:10Z"
+      },
+      {
+        "repo": "TanbirRamim/open-source-radar",
+        "number": 794,
+        "title": "Link beginner issue statistics from the main page footer",
+        "url": "https://github.com/TanbirRamim/open-source-radar/pull/794",
+        "state": "merged",
+        "merged_at": "2026-12-08T10:20:50Z",
+        "date": "2026-12-08T10:20:50Z"
+      },
+      {
+        "repo": "tisankanj/slop-check",
+        "number": 130,
+        "title": "Allow the Action to create PR comments only when findings exist",
+        "url": "https://github.com/tisankanj/slop-check/pull/130",
+        "state": "merged",
+        "merged_at": "2026-12-08T10:17:23Z",
+        "date": "2026-12-08T10:17:23Z"
+      },
+      {
+        "repo": "tisankanj/slop-check",
+        "number": 129,
+        "title": "Preserve Python rethrows that bypass a later exception handler",
+        "url": "https://github.com/tisankanj/slop-check/pull/129",
+        "state": "merged",
+        "merged_at": "2026-12-08T10:15:41Z",
+        "date": "2026-12-08T10:15:41Z"
+      },
       {
         "repo": "meshery/meshery.io",
         "number": 3282,
@@ -85,6 +202,78 @@
     ],
     "open_prs": [
       {
+        "repo": "erkamyaman/unslop-anything",
+        "number": 1062,
+        "title": "Detect v0 placeholders used as primary image sources",
+        "url": "https://github.com/erkamyaman/unslop-anything/pull/1062",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T14:18:22Z"
+      },
+      {
+        "repo": "erkamyaman/unslop-anything",
+        "number": 1065,
+        "title": "fix(detect): respect scripting media guards in hidden-at-rest (#1032)",
+        "url": "https://github.com/erkamyaman/unslop-anything/pull/1065",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T14:10:46Z"
+      },
+      {
+        "repo": "jaegertracing/jaeger-ui",
+        "number": 4875,
+        "title": "Add span-relative log timestamps toggle",
+        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T14:04:56Z"
+      },
+      {
+        "repo": "Joaquincuevas/clarent",
+        "number": 57,
+        "title": "brier: gate base-rate verdict on bootstrap CI (#55)",
+        "url": "https://github.com/Joaquincuevas/clarent/pull/57",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T12:00:22Z"
+      },
+      {
+        "repo": "crisptech/Latheport",
+        "number": 60,
+        "title": "fix(medical): reject non-DICOM files renamed to .dcm (#51)",
+        "url": "https://github.com/crisptech/Latheport/pull/60",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T11:43:24Z"
+      },
+      {
+        "repo": "meshery/meshery",
+        "number": 25147,
+        "title": "[Docs] Fix Playwright Docker browser connection instructions",
+        "url": "https://github.com/meshery/meshery/pull/25147",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T10:29:23Z"
+      },
+      {
+        "repo": "RocketChat/Rocket.Chat",
+        "number": 42295,
+        "title": "fix: validate import file types",
+        "url": "https://github.com/RocketChat/Rocket.Chat/pull/42295",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T09:44:20Z"
+      },
+      {
+        "repo": "openmrs/openmrs-esm-patient-chart",
+        "number": 3969,
+        "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
+        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T09:40:27Z"
+      },
+      {
         "repo": "stdlib-js/stdlib",
         "number": 17194,
         "title": "docs: fix Python website link in configuration README",
@@ -101,24 +290,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-08T09:04:57Z"
-      },
-      {
-        "repo": "meshery/meshery",
-        "number": 25147,
-        "title": "[Docs] Fix Playwright Docker browser connection instructions",
-        "url": "https://github.com/meshery/meshery/pull/25147",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T06:58:51Z"
-      },
-      {
-        "repo": "RocketChat/Rocket.Chat",
-        "number": 42295,
-        "title": "fix: validate import file types",
-        "url": "https://github.com/RocketChat/Rocket.Chat/pull/42295",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-07T22:52:38Z"
       },
       {
         "repo": "openmrs/openmrs-esm-patient-chart",
@@ -148,15 +319,6 @@
         "date": "2026-12-07T15:08:10Z"
       },
       {
-        "repo": "jaegertracing/jaeger-ui",
-        "number": 4875,
-        "title": "Add span-relative log timestamps toggle",
-        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-07T15:03:53Z"
-      },
-      {
         "repo": "meshery/schemas",
         "number": 1406,
         "title": "[Content Item] Document the proposed rulesOfEngagement contract change",
@@ -164,15 +326,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-07T06:27:00Z"
-      },
-      {
-        "repo": "openmrs/openmrs-esm-patient-chart",
-        "number": 3969,
-        "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
-        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-05T09:23:04Z"
       },
       {
         "repo": "vikas0799/hypercode",
@@ -186,6 +339,213 @@
     ],
     "all_prs": [
       {
+        "repo": "zylos-ai/zylos-core",
+        "number": 1849,
+        "title": "fix(claude): retry cold-start version check timeout and share probe (#1839)",
+        "url": "https://github.com/zylos-ai/zylos-core/pull/1849",
+        "state": "merged",
+        "merged_at": "2026-12-08T15:40:40Z",
+        "date": "2026-12-08T15:40:40Z"
+      },
+      {
+        "repo": "pyrite-wiki/pyrite",
+        "number": 2300,
+        "title": "Exercise ADR listing through indexed Markdown files and real CLI config",
+        "url": "https://github.com/pyrite-wiki/pyrite/pull/2300",
+        "state": "merged",
+        "merged_at": "2026-12-08T15:36:15Z",
+        "date": "2026-12-08T15:36:15Z"
+      },
+      {
+        "repo": "darshanlarekal/Kibitz",
+        "number": 45,
+        "title": "Load standalone board position from ?fen= URL (#44)",
+        "url": "https://github.com/darshanlarekal/Kibitz/pull/45",
+        "state": "merged",
+        "merged_at": "2026-12-08T15:26:59Z",
+        "date": "2026-12-08T15:26:59Z"
+      },
+      {
+        "repo": "erkamyaman/unslop-anything",
+        "number": 1062,
+        "title": "Detect v0 placeholders used as primary image sources",
+        "url": "https://github.com/erkamyaman/unslop-anything/pull/1062",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T14:18:22Z"
+      },
+      {
+        "repo": "erkamyaman/unslop-anything",
+        "number": 1065,
+        "title": "fix(detect): respect scripting media guards in hidden-at-rest (#1032)",
+        "url": "https://github.com/erkamyaman/unslop-anything/pull/1065",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T14:10:46Z"
+      },
+      {
+        "repo": "jaegertracing/jaeger-ui",
+        "number": 4875,
+        "title": "Add span-relative log timestamps toggle",
+        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T14:04:56Z"
+      },
+      {
+        "repo": "saksham10arora-dotcom/everything-claude-codex",
+        "number": 59,
+        "title": "test(watch-notes): cover parse_vtt and find_and_parse (#22)",
+        "url": "https://github.com/saksham10arora-dotcom/everything-claude-codex/pull/59",
+        "state": "merged",
+        "merged_at": "2026-12-08T12:39:42Z",
+        "date": "2026-12-08T12:39:42Z"
+      },
+      {
+        "repo": "hannahro15/Musical-Match-Saga",
+        "number": 387,
+        "title": "Fit game board inside remaining viewport height (#374)",
+        "url": "https://github.com/hannahro15/Musical-Match-Saga/pull/387",
+        "state": "merged",
+        "merged_at": "2026-12-08T12:31:48Z",
+        "date": "2026-12-08T12:31:48Z"
+      },
+      {
+        "repo": "shiftplanner-hsfl-team/shiftplanner",
+        "number": 95,
+        "title": "DEF-06: Singularform \u201e1 Position\u201c in plan.html korrigiert (#89)",
+        "url": "https://github.com/shiftplanner-hsfl-team/shiftplanner/pull/95",
+        "state": "closed",
+        "merged_at": "",
+        "date": "2026-12-08T12:25:42Z"
+      },
+      {
+        "repo": "HexamindOrganisation/hexgate",
+        "number": 563,
+        "title": "fix(platform-api): redirect google oauth callback to dashboard (#562)",
+        "url": "https://github.com/HexamindOrganisation/hexgate/pull/563",
+        "state": "merged",
+        "merged_at": "2026-12-08T12:15:04Z",
+        "date": "2026-12-08T12:15:04Z"
+      },
+      {
+        "repo": "reillywalter/win-dev-doctor",
+        "number": 308,
+        "title": "feat(checks): add py-packaging check (#81)",
+        "url": "https://github.com/reillywalter/win-dev-doctor/pull/308",
+        "state": "merged",
+        "merged_at": "2026-12-08T12:01:38Z",
+        "date": "2026-12-08T12:01:38Z"
+      },
+      {
+        "repo": "Joaquincuevas/clarent",
+        "number": 57,
+        "title": "brier: gate base-rate verdict on bootstrap CI (#55)",
+        "url": "https://github.com/Joaquincuevas/clarent/pull/57",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T12:00:22Z"
+      },
+      {
+        "repo": "zlxlabs/wecom-notifier",
+        "number": 55,
+        "title": "fix(moderation): prevent block preview from splicing new sensitive words (#53)",
+        "url": "https://github.com/zlxlabs/wecom-notifier/pull/55",
+        "state": "closed",
+        "merged_at": "",
+        "date": "2026-12-08T11:59:02Z"
+      },
+      {
+        "repo": "sujalmallick/pqc-migration-skill",
+        "number": 54,
+        "title": "fix(scanner): match gpg --detach-sign, --clearsign, and -s in codesign (#50)",
+        "url": "https://github.com/sujalmallick/pqc-migration-skill/pull/54",
+        "state": "merged",
+        "merged_at": "2026-12-08T11:51:24Z",
+        "date": "2026-12-08T11:51:24Z"
+      },
+      {
+        "repo": "crisptech/Latheport",
+        "number": 60,
+        "title": "fix(medical): reject non-DICOM files renamed to .dcm (#51)",
+        "url": "https://github.com/crisptech/Latheport/pull/60",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T11:43:24Z"
+      },
+      {
+        "repo": "gohanlee/open-dev-toolkit",
+        "number": 41,
+        "title": "Add --compact option to json-format (#2)",
+        "url": "https://github.com/gohanlee/open-dev-toolkit/pull/41",
+        "state": "merged",
+        "merged_at": "2026-12-08T11:33:55Z",
+        "date": "2026-12-08T11:33:55Z"
+      },
+      {
+        "repo": "FEAScript/FEAScript-core",
+        "number": 204,
+        "title": "Verify nodal deflections and rotations under uniform beam loads",
+        "url": "https://github.com/FEAScript/FEAScript-core/pull/204",
+        "state": "merged",
+        "merged_at": "2026-12-08T10:49:10Z",
+        "date": "2026-12-08T10:49:10Z"
+      },
+      {
+        "repo": "meshery/meshery",
+        "number": 25147,
+        "title": "[Docs] Fix Playwright Docker browser connection instructions",
+        "url": "https://github.com/meshery/meshery/pull/25147",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T10:29:23Z"
+      },
+      {
+        "repo": "TanbirRamim/open-source-radar",
+        "number": 794,
+        "title": "Link beginner issue statistics from the main page footer",
+        "url": "https://github.com/TanbirRamim/open-source-radar/pull/794",
+        "state": "merged",
+        "merged_at": "2026-12-08T10:20:50Z",
+        "date": "2026-12-08T10:20:50Z"
+      },
+      {
+        "repo": "tisankanj/slop-check",
+        "number": 130,
+        "title": "Allow the Action to create PR comments only when findings exist",
+        "url": "https://github.com/tisankanj/slop-check/pull/130",
+        "state": "merged",
+        "merged_at": "2026-12-08T10:17:23Z",
+        "date": "2026-12-08T10:17:23Z"
+      },
+      {
+        "repo": "tisankanj/slop-check",
+        "number": 129,
+        "title": "Preserve Python rethrows that bypass a later exception handler",
+        "url": "https://github.com/tisankanj/slop-check/pull/129",
+        "state": "merged",
+        "merged_at": "2026-12-08T10:15:41Z",
+        "date": "2026-12-08T10:15:41Z"
+      },
+      {
+        "repo": "RocketChat/Rocket.Chat",
+        "number": 42295,
+        "title": "fix: validate import file types",
+        "url": "https://github.com/RocketChat/Rocket.Chat/pull/42295",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T09:44:20Z"
+      },
+      {
+        "repo": "openmrs/openmrs-esm-patient-chart",
+        "number": 3969,
+        "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
+        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T09:40:27Z"
+      },
+      {
         "repo": "stdlib-js/stdlib",
         "number": 17194,
         "title": "docs: fix Python website link in configuration README",
@@ -202,24 +562,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-08T09:04:57Z"
-      },
-      {
-        "repo": "meshery/meshery",
-        "number": 25147,
-        "title": "[Docs] Fix Playwright Docker browser connection instructions",
-        "url": "https://github.com/meshery/meshery/pull/25147",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T06:58:51Z"
-      },
-      {
-        "repo": "RocketChat/Rocket.Chat",
-        "number": 42295,
-        "title": "fix: validate import file types",
-        "url": "https://github.com/RocketChat/Rocket.Chat/pull/42295",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-07T22:52:38Z"
       },
       {
         "repo": "openmrs/openmrs-esm-patient-chart",
@@ -249,15 +591,6 @@
         "date": "2026-12-07T15:08:10Z"
       },
       {
-        "repo": "jaegertracing/jaeger-ui",
-        "number": 4875,
-        "title": "Add span-relative log timestamps toggle",
-        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-07T15:03:53Z"
-      },
-      {
         "repo": "meshery/schemas",
         "number": 1406,
         "title": "[Content Item] Document the proposed rulesOfEngagement contract change",
@@ -265,15 +598,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-07T06:27:00Z"
-      },
-      {
-        "repo": "openmrs/openmrs-esm-patient-chart",
-        "number": 3969,
-        "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
-        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-05T09:23:04Z"
       },
       {
         "repo": "meshery/meshery.io",

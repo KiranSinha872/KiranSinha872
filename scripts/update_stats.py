@@ -525,18 +525,39 @@ def _format_pr_date(iso_ts):
     except ValueError:
         return iso_ts[:10]
 
+def _shields_pr_badge_url(username, qualifier, label, color, logo=None):
+    """Build a shields.io dynamic JSON badge URL backed by GitHub's search/issues API."""
+    q = f"author:{username} type:pr -user:{username}" + (f" {qualifier}" if qualifier else "")
+    api_url = f"https://api.github.com/search/issues?q={urllib.parse.quote(q)}&per_page=1"
+    params = [
+        ("url", api_url),
+        ("query", "$.total_count"),
+        ("label", label),
+        ("color", color),
+        ("style", "flat-square"),
+        ("cacheSeconds", "60"),
+    ]
+    if logo:
+        params.extend([("logo", logo), ("logoColor", "white")])
+    return f"https://img.shields.io/badge/dynamic/json?{urllib.parse.urlencode(params)}"
+
 def format_prs_markdown(pr_stats, max_readme_merged=6):
-    """Render clickable summary badges and recently merged PRs for README.md."""
+    """Render live-updating clickable summary badges and recently merged PRs for README.md."""
+    username = pr_stats.get("username", "KiranSinha872")
     raised = pr_stats.get("total_raised", 0)
     merged = pr_stats.get("merged_count", 0)
     opened = pr_stats.get("open_count", 0)
     merged_prs = pr_stats.get("merged_prs", [])
 
+    raised_badge = _shields_pr_badge_url(username, "", "PRs Raised", "2563eb")
+    merged_badge = _shields_pr_badge_url(username, "is:merged", "Merged", "6e40c9", logo="git")
+    open_badge = _shields_pr_badge_url(username, "is:open", "Open", "16a34a")
+
     lines = [
         "<p>",
-        f'  <a href="{PAGES_BASE_URL}/"><img src="https://img.shields.io/badge/PRs%20Raised-{raised}-2563eb?style=flat-square" alt="PRs Raised: {raised}"></a>',
-        f'  <a href="{PAGES_BASE_URL}/merged.html"><img src="https://img.shields.io/badge/Merged-{merged}-6e40c9?style=flat-square&logo=git&logoColor=white" alt="Merged: {merged}"></a>',
-        f'  <a href="{PAGES_BASE_URL}/open.html"><img src="https://img.shields.io/badge/Open-{opened}-16a34a?style=flat-square" alt="Open: {opened}"></a>',
+        f'  <a href="{PAGES_BASE_URL}/"><img src="{raised_badge}" alt="PRs Raised: {raised}"></a>',
+        f'  <a href="{PAGES_BASE_URL}/merged.html"><img src="{merged_badge}" alt="Merged: {merged}"></a>',
+        f'  <a href="{PAGES_BASE_URL}/open.html"><img src="{open_badge}" alt="Open: {opened}"></a>',
         "</p>",
         "",
         "**Recently merged PRs**",
@@ -667,11 +688,56 @@ def _render_pr_page(page_title, active_tab, prs, pr_stats, updated_str):
     <nav class="tabs">
       {nav_html}
     </nav>
-    <main class="list">
+    <main class="list" id="pr-list">
       {rows_html}
     </main>
-    <footer>Auto-updated from GitHub · Last synced {html.escape(updated_str)}</footer>
+    <footer id="live-status">Cached snapshot from {html.escape(updated_str)} · Syncing live from GitHub...</footer>
   </div>
+  <script>
+  (function () {{
+    const user = {json.dumps(pr_stats.get("username", "KiranSinha872"))};
+    const active = {json.dumps(active_tab)};
+    const baseQ = `author:${{user}} type:pr -user:${{user}}`;
+    const tabEls = document.querySelectorAll('.tabs .tab');
+    const listEl = document.getElementById('pr-list');
+    const statusEl = document.getElementById('live-status');
+    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}}[c]));
+    const fmtDate = (iso) => iso ? new Date(iso).toLocaleDateString('en-GB', {{day:'numeric', month:'short', year:'numeric'}}) : '';
+    const search = (q, n) => fetch(`https://api.github.com/search/issues?q=${{encodeURIComponent(q)}}&sort=updated&order=desc&per_page=${{n}}`, {{headers:{{'Accept':'application/vnd.github+json'}}}}).then(r => r.ok ? r.json() : Promise.reject(r.status));
+    const listQ = active === 'merged' ? `${{baseQ}} is:merged` : active === 'open' ? `${{baseQ}} is:open` : baseQ;
+    Promise.all([
+      search(baseQ, active === 'raised' ? 100 : 1),
+      search(`${{baseQ}} is:merged`, active === 'merged' ? 100 : 1),
+      search(`${{baseQ}} is:open`, active === 'open' ? 100 : 1),
+    ]).then(([allD, mergedD, openD]) => {{
+      if (tabEls[0]) tabEls[0].textContent = `All PRs Raised (${{allD.total_count}})`;
+      if (tabEls[1]) tabEls[1].textContent = `Merged PRs (${{mergedD.total_count}})`;
+      if (tabEls[2]) tabEls[2].textContent = `Open PRs (${{openD.total_count}})`;
+      const activeData = active === 'merged' ? mergedD : active === 'open' ? openD : allD;
+      const items = (activeData.items || []).map((it) => {{
+        const ma = it.pull_request && it.pull_request.merged_at;
+        const state = ma ? 'merged' : (it.state === 'open' ? 'open' : 'closed');
+        const date = ma || it.updated_at || it.created_at || '';
+        return {{ repo: it.repository_url.split('repos/').pop(), number: it.number, title: it.title, url: it.html_url, state, date }};
+      }});
+      if (active === 'merged') items.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+      listEl.innerHTML = items.length ? items.map((pr) => `
+        <div class="item">
+          <div class="item-main">
+            <a class="repo" href="${{esc(pr.url)}}" target="_blank" rel="noopener">${{esc(pr.repo)}}#${{pr.number}}</a>
+            <a class="title" href="${{esc(pr.url)}}" target="_blank" rel="noopener">${{esc(pr.title)}}</a>
+          </div>
+          <div class="meta">
+            <span>${{esc(fmtDate(pr.date))}}</span>
+            <span class="badge badge-${{pr.state}}">${{pr.state}}</span>
+          </div>
+        </div>`).join('') : '<p style="color:var(--muted)">No pull requests in this category.</p>';
+      statusEl.textContent = `Live from GitHub API · Updated ${{new Date().toLocaleTimeString()}}`;
+    }}).catch(() => {{
+      statusEl.textContent = `Cached snapshot from {html.escape(updated_str)} (GitHub API rate limit reached; showing latest cached data)`;
+    }});
+  }})();
+  </script>
 </body>
 </html>
 """
@@ -719,10 +785,11 @@ def update_readme_prs(pr_stats, readme_path=README_FILE):
     return False
 
 def main():
+    prs_only = "--prs-only" in sys.argv[1:]
     print("=" * 60)
-    print(" Competitive Programming & GitHub PR Stats Updater ")
+    print(" GitHub PR Stats Updater " if prs_only else " Competitive Programming & GitHub PR Stats Updater ")
     print("=" * 60)
-    
+
     cached = load_cache()
     current_stats = {
         "codeforces": cached.get("codeforces", DEFAULT_STATS["codeforces"]),
@@ -731,38 +798,39 @@ def main():
         "github_prs": cached.get("github_prs", DEFAULT_STATS["github_prs"]),
     }
 
-    # 1. Fetch Codeforces
-    print("\n[1/4] Fetching Codeforces stats (handle: sinhakiran8723)...")
-    try:
-        cf_stats = fetch_codeforces("sinhakiran8723")
-        current_stats["codeforces"] = cf_stats
-        print(f"      ✓ Success: Rating={cf_stats['rating']}, Max={cf_stats['maxRating']}, Rank={cf_stats['rank']}, Contests={cf_stats['contests']}")
-    except Exception as e:
-        print(f"      ✗ Warning: Failed ({e}). Using last known stats.")
-        print(f"        Fallback: {current_stats['codeforces']}")
+    if not prs_only:
+        # 1. Fetch Codeforces
+        print("\n[1/4] Fetching Codeforces stats (handle: sinhakiran8723)...")
+        try:
+            cf_stats = fetch_codeforces("sinhakiran8723")
+            current_stats["codeforces"] = cf_stats
+            print(f"      ✓ Success: Rating={cf_stats['rating']}, Max={cf_stats['maxRating']}, Rank={cf_stats['rank']}, Contests={cf_stats['contests']}")
+        except Exception as e:
+            print(f"      ✗ Warning: Failed ({e}). Using last known stats.")
+            print(f"        Fallback: {current_stats['codeforces']}")
 
-    # 2. Fetch LeetCode
-    print("\n[2/4] Fetching LeetCode stats (handle: KiranSinha)...")
-    try:
-        lc_stats = fetch_leetcode("KiranSinha")
-        current_stats["leetcode"] = lc_stats
-        print(f"      ✓ Success: Total={lc_stats['total']} (Easy={lc_stats['easy']}, Med={lc_stats['medium']}, Hard={lc_stats['hard']}), Rank={lc_stats['ranking']}")
-    except Exception as e:
-        print(f"      ✗ Warning: Failed ({e}). Using last known stats.")
-        print(f"        Fallback: {current_stats['leetcode']}")
+        # 2. Fetch LeetCode
+        print("\n[2/4] Fetching LeetCode stats (handle: KiranSinha)...")
+        try:
+            lc_stats = fetch_leetcode("KiranSinha")
+            current_stats["leetcode"] = lc_stats
+            print(f"      ✓ Success: Total={lc_stats['total']} (Easy={lc_stats['easy']}, Med={lc_stats['medium']}, Hard={lc_stats['hard']}), Rank={lc_stats['ranking']}")
+        except Exception as e:
+            print(f"      ✗ Warning: Failed ({e}). Using last known stats.")
+            print(f"        Fallback: {current_stats['leetcode']}")
 
-    # 3. Fetch CodeChef
-    print("\n[3/4] Fetching CodeChef stats (handle: bamun_sowgo)...")
-    try:
-        cc_stats = fetch_codechef("bamun_sowgo")
-        current_stats["codechef"] = cc_stats
-        print(f"      ✓ Success: Rating={cc_stats['rating']}, Highest={cc_stats['highest']}, Stars={cc_stats['stars']}, Global={cc_stats['global_rank']}, Country={cc_stats['country_rank']}")
-    except Exception as e:
-        print(f"      ✗ Warning: Failed ({e}). Using last known stats.")
-        print(f"        Fallback: {current_stats['codechef']}")
+        # 3. Fetch CodeChef
+        print("\n[3/4] Fetching CodeChef stats (handle: bamun_sowgo)...")
+        try:
+            cc_stats = fetch_codechef("bamun_sowgo")
+            current_stats["codechef"] = cc_stats
+            print(f"      ✓ Success: Rating={cc_stats['rating']}, Highest={cc_stats['highest']}, Stars={cc_stats['stars']}, Global={cc_stats['global_rank']}, Country={cc_stats['country_rank']}")
+        except Exception as e:
+            print(f"      ✗ Warning: Failed ({e}). Using last known stats.")
+            print(f"        Fallback: {current_stats['codechef']}")
 
     # 4. Fetch GitHub Open Source PRs
-    print("\n[4/4] Fetching GitHub PR stats (user: KiranSinha872)...")
+    print("\nFetching GitHub PR stats (user: KiranSinha872)...")
     try:
         pr_stats = fetch_github_prs("KiranSinha872")
         current_stats["github_prs"] = pr_stats
@@ -773,36 +841,38 @@ def main():
     # Save to cache
     save_cache(current_stats)
 
-    # Generate assets/competitive.svg
-    print("\n[5/6] Regenerating assets/competitive.svg...")
-    os.makedirs(os.path.dirname(SVG_FILE), exist_ok=True)
-    svg_code = generate_svg(
-        current_stats["codeforces"],
-        current_stats["leetcode"],
-        current_stats["codechef"]
-    )
-    with open(SVG_FILE, "w", encoding="utf-8") as f:
-        f.write(svg_code)
-    print(f"      ✓ Wrote {SVG_FILE}")
+    if not prs_only:
+        # Generate assets/competitive.svg
+        print("\nRegenerating assets/competitive.svg...")
+        os.makedirs(os.path.dirname(SVG_FILE), exist_ok=True)
+        svg_code = generate_svg(
+            current_stats["codeforces"],
+            current_stats["leetcode"],
+            current_stats["codechef"]
+        )
+        with open(SVG_FILE, "w", encoding="utf-8") as f:
+            f.write(svg_code)
+        print(f"      ✓ Wrote {SVG_FILE}")
 
     # Update README.md Open Source PRs section
-    print("\n[6/7] Updating README.md Open Source PRs section...")
+    print("\nUpdating README.md Open Source PRs section...")
     if update_readme_prs(current_stats["github_prs"]):
         print(f"      ✓ Updated {README_FILE}")
     else:
         print("      • README.md already up to date (or markers missing).")
 
     # Generate GitHub Pages HTML files in docs/
-    print("\n[7/7] Generating GitHub Pages PR views in docs/...")
+    print("\nGenerating GitHub Pages PR views in docs/...")
     generate_pr_pages(current_stats["github_prs"])
     print(f"      ✓ Wrote {DOCS_DIR}/{{index,merged,open}}.html")
 
     print("\n" + "=" * 60)
     print(" SUMMARY OF FETCHED STATS ")
     print("=" * 60)
-    print(f"• Codeforces : Rating {current_stats['codeforces']['rating']} (Max {current_stats['codeforces']['maxRating']}) | {current_stats['codeforces']['rank']} | {current_stats['codeforces']['contests']} contests")
-    print(f"• LeetCode   : {current_stats['leetcode']['total']} Solved (Easy {current_stats['leetcode']['easy']} | Med {current_stats['leetcode']['medium']} | Hard {current_stats['leetcode']['hard']}) | Rank #{current_stats['leetcode']['ranking']}")
-    print(f"• CodeChef   : Rating {current_stats['codechef']['rating']} (Max {current_stats['codechef']['highest']}) | {current_stats['codechef']['stars']} | Global #{current_stats['codechef']['global_rank']} | India #{current_stats['codechef']['country_rank']}")
+    if not prs_only:
+        print(f"• Codeforces : Rating {current_stats['codeforces']['rating']} (Max {current_stats['codeforces']['maxRating']}) | {current_stats['codeforces']['rank']} | {current_stats['codeforces']['contests']} contests")
+        print(f"• LeetCode   : {current_stats['leetcode']['total']} Solved (Easy {current_stats['leetcode']['easy']} | Med {current_stats['leetcode']['medium']} | Hard {current_stats['leetcode']['hard']}) | Rank #{current_stats['leetcode']['ranking']}")
+        print(f"• CodeChef   : Rating {current_stats['codechef']['rating']} (Max {current_stats['codechef']['highest']}) | {current_stats['codechef']['stars']} | Global #{current_stats['codechef']['global_rank']} | India #{current_stats['codechef']['country_rank']}")
     print(f"• GitHub PRs : {current_stats['github_prs']['total_raised']} Raised | {current_stats['github_prs']['merged_count']} Merged | {current_stats['github_prs']['open_count']} Open")
     print("=" * 60)
 

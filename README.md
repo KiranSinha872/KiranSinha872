@@ -124,19 +124,21 @@ Currently seeking a **Software Development or Web Development internship** to ap
 
 <!-- OPEN_SOURCE_PRS_START -->
 <p>
-  <a href="https://kiransinha872.github.io/KiranSinha872/"><img src="https://img.shields.io/badge/PRs%20Raised-29-2563eb?style=flat-square" alt="PRs Raised: 29"></a>
-  <a href="https://kiransinha872.github.io/KiranSinha872/merged.html"><img src="https://img.shields.io/badge/Merged-6-6e40c9?style=flat-square&logo=git&logoColor=white" alt="Merged: 6"></a>
-  <a href="https://kiransinha872.github.io/KiranSinha872/open.html"><img src="https://img.shields.io/badge/Open-11-16a34a?style=flat-square" alt="Open: 11"></a>
+  <a href="https://kiransinha872.github.io/KiranSinha872/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253AKiranSinha872%2520type%253Apr%2520-user%253AKiranSinha872%26per_page%3D1&query=%24.total_count&label=PRs+Raised&color=2563eb&style=flat-square&cacheSeconds=60" alt="PRs Raised: 48"></a>
+  <a href="https://kiransinha872.github.io/KiranSinha872/merged.html"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253AKiranSinha872%2520type%253Apr%2520-user%253AKiranSinha872%2520is%253Amerged%26per_page%3D1&query=%24.total_count&label=Merged&color=6e40c9&style=flat-square&cacheSeconds=60&logo=git&logoColor=white" alt="Merged: 19"></a>
+  <a href="https://kiransinha872.github.io/KiranSinha872/open.html"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253AKiranSinha872%2520type%253Apr%2520-user%253AKiranSinha872%2520is%253Aopen%26per_page%3D1&query=%24.total_count&label=Open&color=16a34a&style=flat-square&cacheSeconds=60" alt="Open: 15"></a>
 </p>
 
 **Recently merged PRs**
 
-- [**meshery/meshery.io#3282**](https://github.com/meshery/meshery.io/pull/3282) — [Site] Fix broken handbook link in bug report template (#3280) *(26 Nov 2026)*
-- [**anshurajbisoyi98-ctrl/hospitalmanagemntproject#30**](https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/30) — feat: borrowing and return interface (#13) by KiranSinha872 *(11 Oct 2026)*
-- [**anshurajbisoyi98-ctrl/hospitalmanagemntproject#25**](https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/25) — feat: librarian book-management forms (#11) by KiranSinha872 *(11 Oct 2026)*
-- [**anshurajbisoyi98-ctrl/hospitalmanagemntproject#23**](https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/23) — feat: book catalog and detail pages (#7) by KiranSinha872 *(11 Oct 2026)*
-- [**anshurajbisoyi98-ctrl/hospitalmanagemntproject#18**](https://github.com/anshurajbisoyi98-ctrl/hospitalmanagemntproject/pull/18) — feat: registration, login and session interface (#5) by KiranSinha872 *(11 Oct 2026)*
-- [**freeCodeCamp/freeCodeCamp#70560**](https://github.com/freeCodeCamp/freeCodeCamp/pull/70560) — fix(curriculum): improve wording in Caesar Cipher step 23 *(2 Oct 2026)*
+- [**zylos-ai/zylos-core#1849**](https://github.com/zylos-ai/zylos-core/pull/1849) — fix(claude): retry cold-start version check timeout and share probe (#1839) *(8 Dec 2026)*
+- [**pyrite-wiki/pyrite#2300**](https://github.com/pyrite-wiki/pyrite/pull/2300) — Exercise ADR listing through indexed Markdown files and real CLI config *(8 Dec 2026)*
+- [**darshanlarekal/Kibitz#45**](https://github.com/darshanlarekal/Kibitz/pull/45) — Load standalone board position from ?fen= URL (#44) *(8 Dec 2026)*
+- [**saksham10arora-dotcom/everything-claude-codex#59**](https://github.com/saksham10arora-dotcom/everything-claude-codex/pull/59) — test(watch-notes): cover parse_vtt and find_and_parse (#22) *(8 Dec 2026)*
+- [**hannahro15/Musical-Match-Saga#387**](https://github.com/hannahro15/Musical-Match-Saga/pull/387) — Fit game board inside remaining viewport height (#374) *(8 Dec 2026)*
+- [**HexamindOrganisation/hexgate#563**](https://github.com/HexamindOrganisation/hexgate/pull/563) — fix(platform-api): redirect google oauth callback to dashboard (#562) *(8 Dec 2026)*
+
+_See all [19 merged PRs](https://kiransinha872.github.io/KiranSinha872/merged.html)._
 <!-- OPEN_SOURCE_PRS_END -->
 
 <p align="center">

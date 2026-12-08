@@ -1,0 +1,39 @@
+name: Update GitHub PR Stats
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-prs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch live PR stats and update README + Pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/update_stats.py --prs-only
+
+      - name: Commit and push if PR stats changed
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add scripts/stats_cache.json README.md docs/
+          if git diff --staged --quiet; then
+            echo "No changes in PR stats. Skipping commit."
+          else
+            git commit -m "chore(prs): update live GitHub PR stats [skip ci]"
+            git push
+          fi
