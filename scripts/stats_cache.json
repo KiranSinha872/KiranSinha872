@@ -12,21 +12,21 @@
     "easy": 156,
     "medium": 42,
     "hard": 3,
-    "ranking": "886,534"
+    "ranking": "886,980"
   },
   "codechef": {
     "handle": "bamun_sowgo",
     "rating": "1236",
     "highest": "1236",
     "stars": "1\u2605",
-    "global_rank": "80,843",
-    "country_rank": "77,756"
+    "global_rank": "78,424",
+    "country_rank": "75,385"
   },
   "github_prs": {
     "username": "KiranSinha872",
-    "total_raised": 28,
+    "total_raised": 29,
     "merged_count": 6,
-    "open_count": 10,
+    "open_count": 11,
     "merged_prs": [
       {
         "repo": "meshery/meshery.io",
@@ -85,31 +85,13 @@
     ],
     "open_prs": [
       {
-        "repo": "meshery/meshery",
-        "number": 25147,
-        "title": "[Docs] Fix Playwright Docker browser connection instructions",
-        "url": "https://github.com/meshery/meshery/pull/25147",
+        "repo": "stdlib-js/stdlib",
+        "number": 17194,
+        "title": "docs: fix Python website link in configuration README",
+        "url": "https://github.com/stdlib-js/stdlib/pull/17194",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-07T05:20:45Z"
-      },
-      {
-        "repo": "meshery/schemas",
-        "number": 1406,
-        "title": "docs(content_item): drop \"can only tighten\" from rulesOfEngagement descriptions",
-        "url": "https://github.com/meshery/schemas/pull/1406",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-06T16:44:39Z"
-      },
-      {
-        "repo": "kubernetes-sigs/headlamp",
-        "number": 9060,
-        "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-06T13:07:52Z"
+        "date": "2026-12-08T09:04:58Z"
       },
       {
         "repo": "stdlib-js/stdlib",
@@ -118,16 +100,70 @@
         "url": "https://github.com/stdlib-js/stdlib/pull/17199",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-06T06:12:45Z"
+        "date": "2026-12-08T09:04:57Z"
       },
       {
-        "repo": "stdlib-js/stdlib",
-        "number": 17194,
-        "title": "docs: fix Python website link in configuration README",
-        "url": "https://github.com/stdlib-js/stdlib/pull/17194",
+        "repo": "meshery/meshery",
+        "number": 25147,
+        "title": "[Docs] Fix Playwright Docker browser connection instructions",
+        "url": "https://github.com/meshery/meshery/pull/25147",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-06T05:31:46Z"
+        "date": "2026-12-08T06:58:51Z"
+      },
+      {
+        "repo": "RocketChat/Rocket.Chat",
+        "number": 42295,
+        "title": "fix: validate import file types",
+        "url": "https://github.com/RocketChat/Rocket.Chat/pull/42295",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-07T22:52:38Z"
+      },
+      {
+        "repo": "openmrs/openmrs-esm-patient-chart",
+        "number": 3970,
+        "title": "(fix) O3-5905: Guard coded observation coding array access in generic obs tables",
+        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3970",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-07T17:16:05Z"
+      },
+      {
+        "repo": "openfga/go-sdk",
+        "number": 426,
+        "title": "chore(docs): add error handling example",
+        "url": "https://github.com/openfga/go-sdk/pull/426",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-07T17:10:21Z"
+      },
+      {
+        "repo": "kubernetes-sigs/headlamp",
+        "number": 9060,
+        "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-07T15:08:10Z"
+      },
+      {
+        "repo": "jaegertracing/jaeger-ui",
+        "number": 4875,
+        "title": "Add span-relative log timestamps toggle",
+        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-07T15:03:53Z"
+      },
+      {
+        "repo": "meshery/schemas",
+        "number": 1406,
+        "title": "[Content Item] Document the proposed rulesOfEngagement contract change",
+        "url": "https://github.com/meshery/schemas/pull/1406",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-07T06:27:00Z"
       },
       {
         "repo": "openmrs/openmrs-esm-patient-chart",
@@ -137,33 +173,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-05T09:23:04Z"
-      },
-      {
-        "repo": "openmrs/openmrs-esm-patient-chart",
-        "number": 3970,
-        "title": "(fix) O3-5905: Guard coded observation coding array access in generic obs tables",
-        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3970",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-04T15:08:38Z"
-      },
-      {
-        "repo": "jaegertracing/jaeger-ui",
-        "number": 4875,
-        "title": "Add span-relative log timestamps toggle",
-        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-04T13:39:24Z"
-      },
-      {
-        "repo": "RocketChat/Rocket.Chat",
-        "number": 42295,
-        "title": "fix: validate import file types",
-        "url": "https://github.com/RocketChat/Rocket.Chat/pull/42295",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-02T10:40:04Z"
       },
       {
         "repo": "vikas0799/hypercode",
@@ -177,31 +186,13 @@
     ],
     "all_prs": [
       {
-        "repo": "meshery/meshery",
-        "number": 25147,
-        "title": "[Docs] Fix Playwright Docker browser connection instructions",
-        "url": "https://github.com/meshery/meshery/pull/25147",
+        "repo": "stdlib-js/stdlib",
+        "number": 17194,
+        "title": "docs: fix Python website link in configuration README",
+        "url": "https://github.com/stdlib-js/stdlib/pull/17194",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-07T05:20:45Z"
-      },
-      {
-        "repo": "meshery/schemas",
-        "number": 1406,
-        "title": "docs(content_item): drop \"can only tighten\" from rulesOfEngagement descriptions",
-        "url": "https://github.com/meshery/schemas/pull/1406",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-06T16:44:39Z"
-      },
-      {
-        "repo": "kubernetes-sigs/headlamp",
-        "number": 9060,
-        "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-06T13:07:52Z"
+        "date": "2026-12-08T09:04:58Z"
       },
       {
         "repo": "stdlib-js/stdlib",
@@ -210,16 +201,70 @@
         "url": "https://github.com/stdlib-js/stdlib/pull/17199",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-06T06:12:45Z"
+        "date": "2026-12-08T09:04:57Z"
       },
       {
-        "repo": "stdlib-js/stdlib",
-        "number": 17194,
-        "title": "docs: fix Python website link in configuration README",
-        "url": "https://github.com/stdlib-js/stdlib/pull/17194",
+        "repo": "meshery/meshery",
+        "number": 25147,
+        "title": "[Docs] Fix Playwright Docker browser connection instructions",
+        "url": "https://github.com/meshery/meshery/pull/25147",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-06T05:31:46Z"
+        "date": "2026-12-08T06:58:51Z"
+      },
+      {
+        "repo": "RocketChat/Rocket.Chat",
+        "number": 42295,
+        "title": "fix: validate import file types",
+        "url": "https://github.com/RocketChat/Rocket.Chat/pull/42295",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-07T22:52:38Z"
+      },
+      {
+        "repo": "openmrs/openmrs-esm-patient-chart",
+        "number": 3970,
+        "title": "(fix) O3-5905: Guard coded observation coding array access in generic obs tables",
+        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3970",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-07T17:16:05Z"
+      },
+      {
+        "repo": "openfga/go-sdk",
+        "number": 426,
+        "title": "chore(docs): add error handling example",
+        "url": "https://github.com/openfga/go-sdk/pull/426",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-07T17:10:21Z"
+      },
+      {
+        "repo": "kubernetes-sigs/headlamp",
+        "number": 9060,
+        "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-07T15:08:10Z"
+      },
+      {
+        "repo": "jaegertracing/jaeger-ui",
+        "number": 4875,
+        "title": "Add span-relative log timestamps toggle",
+        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-07T15:03:53Z"
+      },
+      {
+        "repo": "meshery/schemas",
+        "number": 1406,
+        "title": "[Content Item] Document the proposed rulesOfEngagement contract change",
+        "url": "https://github.com/meshery/schemas/pull/1406",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-07T06:27:00Z"
       },
       {
         "repo": "openmrs/openmrs-esm-patient-chart",
@@ -229,33 +274,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-05T09:23:04Z"
-      },
-      {
-        "repo": "openmrs/openmrs-esm-patient-chart",
-        "number": 3970,
-        "title": "(fix) O3-5905: Guard coded observation coding array access in generic obs tables",
-        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3970",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-04T15:08:38Z"
-      },
-      {
-        "repo": "jaegertracing/jaeger-ui",
-        "number": 4875,
-        "title": "Add span-relative log timestamps toggle",
-        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-04T13:39:24Z"
-      },
-      {
-        "repo": "RocketChat/Rocket.Chat",
-        "number": 42295,
-        "title": "fix: validate import file types",
-        "url": "https://github.com/RocketChat/Rocket.Chat/pull/42295",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-02T10:40:04Z"
       },
       {
         "repo": "meshery/meshery.io",
