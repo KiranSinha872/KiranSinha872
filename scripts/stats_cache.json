@@ -24,9 +24,10 @@
   },
   "github_prs": {
     "username": "KiranSinha872",
-    "total_raised": 51,
-    "merged_count": 22,
+    "total_raised": 58,
+    "merged_count": 29,
     "open_count": 13,
+    "closed_unmerged_count": 16,
     "merged_prs": [
       {
         "repo": "erkamyaman/unslop-anything",
@@ -173,6 +174,33 @@
         "date": "2026-12-08T10:15:41Z"
       },
       {
+        "repo": "KiranSinha872/OmeGo",
+        "number": 1,
+        "title": "Fix missing Vercel realtime endpoint for video matchmaking",
+        "url": "https://github.com/KiranSinha872/OmeGo/pull/1",
+        "state": "merged",
+        "merged_at": "2026-12-07T18:12:54Z",
+        "date": "2026-12-07T18:12:54Z"
+      },
+      {
+        "repo": "KiranSinha872/GENAI",
+        "number": 1,
+        "title": "Add 3Dec_ embedding pipeline",
+        "url": "https://github.com/KiranSinha872/GENAI/pull/1",
+        "state": "merged",
+        "merged_at": "2026-12-03T11:04:20Z",
+        "date": "2026-12-03T11:04:20Z"
+      },
+      {
+        "repo": "KiranSinha872/kiransinha-portfolio",
+        "number": 1,
+        "title": "Redesign v2",
+        "url": "https://github.com/KiranSinha872/kiransinha-portfolio/pull/1",
+        "state": "merged",
+        "merged_at": "2026-11-28T12:27:03Z",
+        "date": "2026-11-28T12:27:03Z"
+      },
+      {
         "repo": "meshery/meshery.io",
         "number": 3282,
         "title": "[Site] Fix broken handbook link in bug report template (#3280)",
@@ -180,6 +208,42 @@
         "state": "merged",
         "merged_at": "2026-11-26T10:07:08Z",
         "date": "2026-11-26T10:07:08Z"
+      },
+      {
+        "repo": "KiranSinha872/filterminds",
+        "number": 2,
+        "title": "feat(voice): phase 3 search evidence API & phase 5 webhook handler",
+        "url": "https://github.com/KiranSinha872/filterminds/pull/2",
+        "state": "merged",
+        "merged_at": "2026-10-28T19:30:59Z",
+        "date": "2026-10-28T19:30:59Z"
+      },
+      {
+        "repo": "KiranSinha872/filterminds",
+        "number": 1,
+        "title": "feat(voice): backend scaffold and episode evidence seed script (Phase 1 & 2)",
+        "url": "https://github.com/KiranSinha872/filterminds/pull/1",
+        "state": "merged",
+        "merged_at": "2026-10-28T18:43:12Z",
+        "date": "2026-10-28T18:43:12Z"
+      },
+      {
+        "repo": "KiranSinha872/SnakeGame_JavaScript",
+        "number": 1,
+        "title": "docs: add README with gameplay overview and controls",
+        "url": "https://github.com/KiranSinha872/SnakeGame_JavaScript/pull/1",
+        "state": "merged",
+        "merged_at": "2026-10-13T06:23:14Z",
+        "date": "2026-10-13T06:23:14Z"
+      },
+      {
+        "repo": "KiranSinha872/QR-code-generator",
+        "number": 2,
+        "title": "docs: add README with project overview and usage guide",
+        "url": "https://github.com/KiranSinha872/QR-code-generator/pull/2",
+        "state": "merged",
+        "merged_at": "2026-10-13T06:21:56Z",
+        "date": "2026-10-13T06:21:56Z"
       },
       {
         "repo": "anshurajbisoyi98-ctrl/hospitalmanagemntproject",
@@ -609,6 +673,15 @@
         "date": "2026-12-08T09:04:57Z"
       },
       {
+        "repo": "KiranSinha872/OmeGo",
+        "number": 1,
+        "title": "Fix missing Vercel realtime endpoint for video matchmaking",
+        "url": "https://github.com/KiranSinha872/OmeGo/pull/1",
+        "state": "merged",
+        "merged_at": "2026-12-07T18:12:54Z",
+        "date": "2026-12-07T18:12:54Z"
+      },
+      {
         "repo": "openmrs/openmrs-esm-patient-chart",
         "number": 3970,
         "title": "(fix) O3-5905: Guard coded observation coding array access in generic obs tables",
@@ -636,6 +709,24 @@
         "date": "2026-12-07T06:27:00Z"
       },
       {
+        "repo": "KiranSinha872/GENAI",
+        "number": 1,
+        "title": "Add 3Dec_ embedding pipeline",
+        "url": "https://github.com/KiranSinha872/GENAI/pull/1",
+        "state": "merged",
+        "merged_at": "2026-12-03T11:04:20Z",
+        "date": "2026-12-03T11:04:20Z"
+      },
+      {
+        "repo": "KiranSinha872/kiransinha-portfolio",
+        "number": 1,
+        "title": "Redesign v2",
+        "url": "https://github.com/KiranSinha872/kiransinha-portfolio/pull/1",
+        "state": "merged",
+        "merged_at": "2026-11-28T12:27:03Z",
+        "date": "2026-11-28T12:27:03Z"
+      },
+      {
         "repo": "meshery/meshery.io",
         "number": 3282,
         "title": "[Site] Fix broken handbook link in bug report template (#3280)",
@@ -643,6 +734,42 @@
         "state": "merged",
         "merged_at": "2026-11-26T10:07:08Z",
         "date": "2026-11-26T10:07:08Z"
+      },
+      {
+        "repo": "KiranSinha872/filterminds",
+        "number": 2,
+        "title": "feat(voice): phase 3 search evidence API & phase 5 webhook handler",
+        "url": "https://github.com/KiranSinha872/filterminds/pull/2",
+        "state": "merged",
+        "merged_at": "2026-10-28T19:30:59Z",
+        "date": "2026-10-28T19:30:59Z"
+      },
+      {
+        "repo": "KiranSinha872/filterminds",
+        "number": 1,
+        "title": "feat(voice): backend scaffold and episode evidence seed script (Phase 1 & 2)",
+        "url": "https://github.com/KiranSinha872/filterminds/pull/1",
+        "state": "merged",
+        "merged_at": "2026-10-28T18:43:12Z",
+        "date": "2026-10-28T18:43:12Z"
+      },
+      {
+        "repo": "KiranSinha872/SnakeGame_JavaScript",
+        "number": 1,
+        "title": "docs: add README with gameplay overview and controls",
+        "url": "https://github.com/KiranSinha872/SnakeGame_JavaScript/pull/1",
+        "state": "merged",
+        "merged_at": "2026-10-13T06:23:14Z",
+        "date": "2026-10-13T06:23:14Z"
+      },
+      {
+        "repo": "KiranSinha872/QR-code-generator",
+        "number": 2,
+        "title": "docs: add README with project overview and usage guide",
+        "url": "https://github.com/KiranSinha872/QR-code-generator/pull/2",
+        "state": "merged",
+        "merged_at": "2026-10-13T06:21:56Z",
+        "date": "2026-10-13T06:21:56Z"
       },
       {
         "repo": "anshurajbisoyi98-ctrl/hospitalmanagemntproject",

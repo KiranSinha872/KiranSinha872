@@ -462,9 +462,12 @@ def generate_svg(cf, lc, cc):
 """
     return svg_content
 
-def _github_search_issues(query, per_page=1):
+def _github_search_issues(query, per_page=1, page=1):
     """Query GitHub's search/issues API, using GITHUB_TOKEN if set."""
-    url = f"https://api.github.com/search/issues?q={urllib.parse.quote(query)}&sort=updated&order=desc&per_page={per_page}"
+    url = (
+        f"https://api.github.com/search/issues?q={urllib.parse.quote(query)}"
+        f"&sort=updated&order=desc&per_page={per_page}&page={page}"
+    )
     headers = {
         "User-Agent": "KiranSinha872-Profile-Updater",
         "Accept": "application/vnd.github+json",
@@ -475,6 +478,30 @@ def _github_search_issues(query, per_page=1):
     req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=15) as resp:
         return json.loads(resp.read().decode("utf-8"))
+
+def _github_search_all(query):
+    """Fetch total_count and deduplicated items across pages (up to GitHub's 1000-result cap)."""
+    first = _github_search_issues(query, per_page=100, page=1)
+    total = first.get("total_count", 0)
+    seen = set()
+    items = []
+    for item in first.get("items", []):
+        uid = item.get("html_url")
+        if uid not in seen:
+            seen.add(uid)
+            items.append(item)
+    pages = min((total + 99) // 100, 10)
+    for page in range(2, pages + 1):
+        data = _github_search_issues(query, per_page=100, page=page)
+        batch = data.get("items", [])
+        if not batch:
+            break
+        for item in batch:
+            uid = item.get("html_url")
+            if uid not in seen:
+                seen.add(uid)
+                items.append(item)
+    return total, items
 
 def _normalize_pr_item(item):
     repo = item["repository_url"].split("repos/")[-1]
@@ -492,15 +519,15 @@ def _normalize_pr_item(item):
     }
 
 def fetch_github_prs(username="KiranSinha872"):
-    """Fetch external PR counts and lists (all raised, merged, open)."""
-    base_query = f"author:{username} type:pr -user:{username}"
-    total_data = _github_search_issues(base_query, per_page=100)
-    open_data = _github_search_issues(f"{base_query} is:open", per_page=100)
-    merged_data = _github_search_issues(f"{base_query} is:merged", per_page=100)
+    """Fetch account-wide PR counts and lists (all raised, merged, open, closed unmerged)."""
+    base_query = f"author:{username} is:pr"
+    total_count, total_items = _github_search_all(base_query)
+    open_count, open_items = _github_search_all(f"{base_query} is:open")
+    merged_count, merged_items = _github_search_all(f"{base_query} is:merged")
 
-    all_prs = [_normalize_pr_item(i) for i in total_data.get("items", [])]
-    open_prs = [_normalize_pr_item(i) for i in open_data.get("items", [])]
-    merged_prs = [_normalize_pr_item(i) for i in merged_data.get("items", [])]
+    all_prs = [_normalize_pr_item(i) for i in total_items]
+    open_prs = [_normalize_pr_item(i) for i in open_items]
+    merged_prs = [_normalize_pr_item(i) for i in merged_items]
 
     all_prs.sort(key=lambda pr: pr.get("date", ""), reverse=True)
     open_prs.sort(key=lambda pr: pr.get("date", ""), reverse=True)
@@ -508,9 +535,10 @@ def fetch_github_prs(username="KiranSinha872"):
 
     return {
         "username": username,
-        "total_raised": total_data.get("total_count", len(all_prs)),
-        "merged_count": merged_data.get("total_count", len(merged_prs)),
-        "open_count": open_data.get("total_count", len(open_prs)),
+        "total_raised": total_count,
+        "merged_count": merged_count,
+        "open_count": open_count,
+        "closed_unmerged_count": max(0, total_count - merged_count - open_count),
         "merged_prs": merged_prs,
         "open_prs": open_prs,
         "all_prs": all_prs,
@@ -527,7 +555,7 @@ def _format_pr_date(iso_ts):
 
 def _shields_pr_badge_url(username, qualifier, label, color, logo=None):
     """Build a shields.io dynamic JSON badge URL backed by GitHub's search/issues API."""
-    q = f"author:{username} type:pr -user:{username}" + (f" {qualifier}" if qualifier else "")
+    q = f"author:{username} is:pr" + (f" {qualifier}" if qualifier else "")
     api_url = f"https://api.github.com/search/issues?q={urllib.parse.quote(q)}&per_page=1"
     params = [
         ("url", api_url),
@@ -697,7 +725,7 @@ def _render_pr_page(page_title, active_tab, prs, pr_stats, updated_str):
   (function () {{
     const user = {json.dumps(pr_stats.get("username", "KiranSinha872"))};
     const active = {json.dumps(active_tab)};
-    const baseQ = `author:${{user}} type:pr -user:${{user}}`;
+    const baseQ = `author:${{user}} is:pr`;
     const tabEls = document.querySelectorAll('.tabs .tab');
     const listEl = document.getElementById('pr-list');
     const statusEl = document.getElementById('live-status');
