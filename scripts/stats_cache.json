@@ -12,7 +12,7 @@
     "easy": 156,
     "medium": 42,
     "hard": 3,
-    "ranking": "886,980"
+    "ranking": "887,425"
   },
   "codechef": {
     "handle": "bamun_sowgo",
@@ -25,9 +25,27 @@
   "github_prs": {
     "username": "KiranSinha872",
     "total_raised": 51,
-    "merged_count": 20,
-    "open_count": 15,
+    "merged_count": 22,
+    "open_count": 13,
     "merged_prs": [
+      {
+        "repo": "erkamyaman/unslop-anything",
+        "number": 1062,
+        "title": "Detect v0 placeholders used as primary image sources",
+        "url": "https://github.com/erkamyaman/unslop-anything/pull/1062",
+        "state": "merged",
+        "merged_at": "2026-12-09T06:36:03Z",
+        "date": "2026-12-09T06:36:03Z"
+      },
+      {
+        "repo": "erkamyaman/unslop-anything",
+        "number": 1065,
+        "title": "fix(detect): respect scripting media guards in hidden-at-rest (#1032)",
+        "url": "https://github.com/erkamyaman/unslop-anything/pull/1065",
+        "state": "merged",
+        "merged_at": "2026-12-09T05:57:48Z",
+        "date": "2026-12-09T05:57:48Z"
+      },
       {
         "repo": "Joaquincuevas/clarent",
         "number": 57,
@@ -211,13 +229,31 @@
     ],
     "open_prs": [
       {
-        "repo": "crisptech/Latheport",
-        "number": 60,
-        "title": "fix(medical): reject non-DICOM files renamed to .dcm (#51)",
-        "url": "https://github.com/crisptech/Latheport/pull/60",
+        "repo": "kubernetes-sigs/headlamp",
+        "number": 9060,
+        "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-08T21:48:35Z"
+        "date": "2026-12-09T08:31:00Z"
+      },
+      {
+        "repo": "stdlib-js/stdlib",
+        "number": 17194,
+        "title": "docs: fix Python website link in configuration README",
+        "url": "https://github.com/stdlib-js/stdlib/pull/17194",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-09T08:23:58Z"
+      },
+      {
+        "repo": "jaegertracing/jaeger-ui",
+        "number": 4875,
+        "title": "Add span-relative log timestamps toggle",
+        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-09T08:22:28Z"
       },
       {
         "repo": "meshery/meshery",
@@ -226,7 +262,16 @@
         "url": "https://github.com/meshery/meshery/pull/25147",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-08T20:56:05Z"
+        "date": "2026-12-09T08:17:30Z"
+      },
+      {
+        "repo": "crisptech/Latheport",
+        "number": 60,
+        "title": "fix(medical): reject non-DICOM files renamed to .dcm (#51)",
+        "url": "https://github.com/crisptech/Latheport/pull/60",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T21:48:35Z"
       },
       {
         "repo": "openmrs/openmrs-esm-patient-chart",
@@ -247,33 +292,6 @@
         "date": "2026-12-08T17:28:44Z"
       },
       {
-        "repo": "erkamyaman/unslop-anything",
-        "number": 1062,
-        "title": "Detect v0 placeholders used as primary image sources",
-        "url": "https://github.com/erkamyaman/unslop-anything/pull/1062",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T14:18:22Z"
-      },
-      {
-        "repo": "erkamyaman/unslop-anything",
-        "number": 1065,
-        "title": "fix(detect): respect scripting media guards in hidden-at-rest (#1032)",
-        "url": "https://github.com/erkamyaman/unslop-anything/pull/1065",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T14:10:46Z"
-      },
-      {
-        "repo": "jaegertracing/jaeger-ui",
-        "number": 4875,
-        "title": "Add span-relative log timestamps toggle",
-        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T14:04:56Z"
-      },
-      {
         "repo": "RocketChat/Rocket.Chat",
         "number": 42295,
         "title": "fix: validate import file types",
@@ -281,15 +299,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-08T09:44:20Z"
-      },
-      {
-        "repo": "stdlib-js/stdlib",
-        "number": 17194,
-        "title": "docs: fix Python website link in configuration README",
-        "url": "https://github.com/stdlib-js/stdlib/pull/17194",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T09:04:58Z"
       },
       {
         "repo": "stdlib-js/stdlib",
@@ -319,15 +328,6 @@
         "date": "2026-12-07T17:10:21Z"
       },
       {
-        "repo": "kubernetes-sigs/headlamp",
-        "number": 9060,
-        "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-07T15:08:10Z"
-      },
-      {
         "repo": "meshery/schemas",
         "number": 1406,
         "title": "[Content Item] Document the proposed rulesOfEngagement contract change",
@@ -348,6 +348,60 @@
     ],
     "all_prs": [
       {
+        "repo": "kubernetes-sigs/headlamp",
+        "number": 9060,
+        "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-09T08:31:00Z"
+      },
+      {
+        "repo": "stdlib-js/stdlib",
+        "number": 17194,
+        "title": "docs: fix Python website link in configuration README",
+        "url": "https://github.com/stdlib-js/stdlib/pull/17194",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-09T08:23:58Z"
+      },
+      {
+        "repo": "jaegertracing/jaeger-ui",
+        "number": 4875,
+        "title": "Add span-relative log timestamps toggle",
+        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-09T08:22:28Z"
+      },
+      {
+        "repo": "meshery/meshery",
+        "number": 25147,
+        "title": "[Docs] Fix Playwright Docker browser connection instructions",
+        "url": "https://github.com/meshery/meshery/pull/25147",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-09T08:17:30Z"
+      },
+      {
+        "repo": "erkamyaman/unslop-anything",
+        "number": 1062,
+        "title": "Detect v0 placeholders used as primary image sources",
+        "url": "https://github.com/erkamyaman/unslop-anything/pull/1062",
+        "state": "merged",
+        "merged_at": "2026-12-09T06:36:03Z",
+        "date": "2026-12-09T06:36:03Z"
+      },
+      {
+        "repo": "erkamyaman/unslop-anything",
+        "number": 1065,
+        "title": "fix(detect): respect scripting media guards in hidden-at-rest (#1032)",
+        "url": "https://github.com/erkamyaman/unslop-anything/pull/1065",
+        "state": "merged",
+        "merged_at": "2026-12-09T05:57:48Z",
+        "date": "2026-12-09T05:57:48Z"
+      },
+      {
         "repo": "Joaquincuevas/clarent",
         "number": 57,
         "title": "brier: gate base-rate verdict on bootstrap CI (#55)",
@@ -364,15 +418,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-08T21:48:35Z"
-      },
-      {
-        "repo": "meshery/meshery",
-        "number": 25147,
-        "title": "[Docs] Fix Playwright Docker browser connection instructions",
-        "url": "https://github.com/meshery/meshery/pull/25147",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T20:56:05Z"
       },
       {
         "repo": "openmrs/openmrs-esm-patient-chart",
@@ -436,33 +481,6 @@
         "state": "merged",
         "merged_at": "2026-12-08T15:26:59Z",
         "date": "2026-12-08T15:26:59Z"
-      },
-      {
-        "repo": "erkamyaman/unslop-anything",
-        "number": 1062,
-        "title": "Detect v0 placeholders used as primary image sources",
-        "url": "https://github.com/erkamyaman/unslop-anything/pull/1062",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T14:18:22Z"
-      },
-      {
-        "repo": "erkamyaman/unslop-anything",
-        "number": 1065,
-        "title": "fix(detect): respect scripting media guards in hidden-at-rest (#1032)",
-        "url": "https://github.com/erkamyaman/unslop-anything/pull/1065",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T14:10:46Z"
-      },
-      {
-        "repo": "jaegertracing/jaeger-ui",
-        "number": 4875,
-        "title": "Add span-relative log timestamps toggle",
-        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T14:04:56Z"
       },
       {
         "repo": "saksham10arora-dotcom/everything-claude-codex",
@@ -583,15 +601,6 @@
       },
       {
         "repo": "stdlib-js/stdlib",
-        "number": 17194,
-        "title": "docs: fix Python website link in configuration README",
-        "url": "https://github.com/stdlib-js/stdlib/pull/17194",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T09:04:58Z"
-      },
-      {
-        "repo": "stdlib-js/stdlib",
         "number": 17199,
         "title": "docs: link PR title guidelines from contributor FAQ",
         "url": "https://github.com/stdlib-js/stdlib/pull/17199",
@@ -616,15 +625,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-07T17:10:21Z"
-      },
-      {
-        "repo": "kubernetes-sigs/headlamp",
-        "number": 9060,
-        "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-07T15:08:10Z"
       },
       {
         "repo": "meshery/schemas",
