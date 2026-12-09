@@ -124,8 +124,8 @@ Currently seeking a **Software Development or Web Development internship** to ap
 
 <!-- OPEN_SOURCE_PRS_START -->
 <p>
-  <a href="https://kiransinha872.github.io/KiranSinha872/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253AKiranSinha872%2520is%253Apr%26per_page%3D1&query=%24.total_count&label=PRs+Raised&color=2563eb&style=flat-square&cacheSeconds=60" alt="PRs Raised: 58"></a>
-  <a href="https://kiransinha872.github.io/KiranSinha872/merged.html"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253AKiranSinha872%2520is%253Apr%2520is%253Amerged%26per_page%3D1&query=%24.total_count&label=Merged&color=6e40c9&style=flat-square&cacheSeconds=60&logo=git&logoColor=white" alt="Merged: 29"></a>
+  <a href="https://kiransinha872.github.io/KiranSinha872/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253AKiranSinha872%2520is%253Apr%26per_page%3D1&query=%24.total_count&label=PRs+Raised&color=2563eb&style=flat-square&cacheSeconds=60" alt="PRs Raised: 56"></a>
+  <a href="https://kiransinha872.github.io/KiranSinha872/merged.html"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253AKiranSinha872%2520is%253Apr%2520is%253Amerged%26per_page%3D1&query=%24.total_count&label=Merged&color=6e40c9&style=flat-square&cacheSeconds=60&logo=git&logoColor=white" alt="Merged: 27"></a>
   <a href="https://kiransinha872.github.io/KiranSinha872/open.html"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253AKiranSinha872%2520is%253Apr%2520is%253Aopen%26per_page%3D1&query=%24.total_count&label=Open&color=16a34a&style=flat-square&cacheSeconds=60" alt="Open: 13"></a>
 </p>
 
@@ -138,7 +138,7 @@ Currently seeking a **Software Development or Web Development internship** to ap
 - [**pyrite-wiki/pyrite#2300**](https://github.com/pyrite-wiki/pyrite/pull/2300) — Exercise ADR listing through indexed Markdown files and real CLI config *(8 Dec 2026)*
 - [**darshanlarekal/Kibitz#45**](https://github.com/darshanlarekal/Kibitz/pull/45) — Load standalone board position from ?fen= URL (#44) *(8 Dec 2026)*
 
-_See all [29 merged PRs](https://kiransinha872.github.io/KiranSinha872/merged.html)._
+_See all [27 merged PRs](https://kiransinha872.github.io/KiranSinha872/merged.html)._
 <!-- OPEN_SOURCE_PRS_END -->
 
 <p align="center">

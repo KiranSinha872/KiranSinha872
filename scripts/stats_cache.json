@@ -24,8 +24,8 @@
   },
   "github_prs": {
     "username": "KiranSinha872",
-    "total_raised": 58,
-    "merged_count": 29,
+    "total_raised": 56,
+    "merged_count": 27,
     "open_count": 13,
     "closed_unmerged_count": 16,
     "merged_prs": [
@@ -210,24 +210,6 @@
         "date": "2026-11-26T10:07:08Z"
       },
       {
-        "repo": "KiranSinha872/filterminds",
-        "number": 2,
-        "title": "feat(voice): phase 3 search evidence API & phase 5 webhook handler",
-        "url": "https://github.com/KiranSinha872/filterminds/pull/2",
-        "state": "merged",
-        "merged_at": "2026-10-28T19:30:59Z",
-        "date": "2026-10-28T19:30:59Z"
-      },
-      {
-        "repo": "KiranSinha872/filterminds",
-        "number": 1,
-        "title": "feat(voice): backend scaffold and episode evidence seed script (Phase 1 & 2)",
-        "url": "https://github.com/KiranSinha872/filterminds/pull/1",
-        "state": "merged",
-        "merged_at": "2026-10-28T18:43:12Z",
-        "date": "2026-10-28T18:43:12Z"
-      },
-      {
         "repo": "KiranSinha872/SnakeGame_JavaScript",
         "number": 1,
         "title": "docs: add README with gameplay overview and controls",
@@ -293,6 +275,15 @@
     ],
     "open_prs": [
       {
+        "repo": "meshery/meshery",
+        "number": 25147,
+        "title": "[Docs] Fix Playwright Docker browser connection instructions",
+        "url": "https://github.com/meshery/meshery/pull/25147",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-09T09:52:25Z"
+      },
+      {
         "repo": "kubernetes-sigs/headlamp",
         "number": 9060,
         "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
@@ -318,15 +309,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-09T08:22:28Z"
-      },
-      {
-        "repo": "meshery/meshery",
-        "number": 25147,
-        "title": "[Docs] Fix Playwright Docker browser connection instructions",
-        "url": "https://github.com/meshery/meshery/pull/25147",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-09T08:17:30Z"
       },
       {
         "repo": "crisptech/Latheport",
@@ -412,6 +394,15 @@
     ],
     "all_prs": [
       {
+        "repo": "meshery/meshery",
+        "number": 25147,
+        "title": "[Docs] Fix Playwright Docker browser connection instructions",
+        "url": "https://github.com/meshery/meshery/pull/25147",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-09T09:52:25Z"
+      },
+      {
         "repo": "kubernetes-sigs/headlamp",
         "number": 9060,
         "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
@@ -437,15 +428,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-09T08:22:28Z"
-      },
-      {
-        "repo": "meshery/meshery",
-        "number": 25147,
-        "title": "[Docs] Fix Playwright Docker browser connection instructions",
-        "url": "https://github.com/meshery/meshery/pull/25147",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-09T08:17:30Z"
       },
       {
         "repo": "erkamyaman/unslop-anything",
@@ -734,24 +716,6 @@
         "state": "merged",
         "merged_at": "2026-11-26T10:07:08Z",
         "date": "2026-11-26T10:07:08Z"
-      },
-      {
-        "repo": "KiranSinha872/filterminds",
-        "number": 2,
-        "title": "feat(voice): phase 3 search evidence API & phase 5 webhook handler",
-        "url": "https://github.com/KiranSinha872/filterminds/pull/2",
-        "state": "merged",
-        "merged_at": "2026-10-28T19:30:59Z",
-        "date": "2026-10-28T19:30:59Z"
-      },
-      {
-        "repo": "KiranSinha872/filterminds",
-        "number": 1,
-        "title": "feat(voice): backend scaffold and episode evidence seed script (Phase 1 & 2)",
-        "url": "https://github.com/KiranSinha872/filterminds/pull/1",
-        "state": "merged",
-        "merged_at": "2026-10-28T18:43:12Z",
-        "date": "2026-10-28T18:43:12Z"
       },
       {
         "repo": "KiranSinha872/SnakeGame_JavaScript",
