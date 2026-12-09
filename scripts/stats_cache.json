@@ -24,10 +24,19 @@
   },
   "github_prs": {
     "username": "KiranSinha872",
-    "total_raised": 48,
-    "merged_count": 19,
+    "total_raised": 51,
+    "merged_count": 20,
     "open_count": 15,
     "merged_prs": [
+      {
+        "repo": "Joaquincuevas/clarent",
+        "number": 57,
+        "title": "brier: gate base-rate verdict on bootstrap CI (#55)",
+        "url": "https://github.com/Joaquincuevas/clarent/pull/57",
+        "state": "merged",
+        "merged_at": "2026-12-08T23:21:03Z",
+        "date": "2026-12-08T23:21:03Z"
+      },
       {
         "repo": "zylos-ai/zylos-core",
         "number": 1849,
@@ -202,6 +211,42 @@
     ],
     "open_prs": [
       {
+        "repo": "crisptech/Latheport",
+        "number": 60,
+        "title": "fix(medical): reject non-DICOM files renamed to .dcm (#51)",
+        "url": "https://github.com/crisptech/Latheport/pull/60",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T21:48:35Z"
+      },
+      {
+        "repo": "meshery/meshery",
+        "number": 25147,
+        "title": "[Docs] Fix Playwright Docker browser connection instructions",
+        "url": "https://github.com/meshery/meshery/pull/25147",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T20:56:05Z"
+      },
+      {
+        "repo": "openmrs/openmrs-esm-patient-chart",
+        "number": 3969,
+        "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
+        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T19:20:24Z"
+      },
+      {
+        "repo": "fossasia/eventyay",
+        "number": 8115,
+        "title": "fix(presale): constrain invoice textarea resizing",
+        "url": "https://github.com/fossasia/eventyay/pull/8115",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T17:28:44Z"
+      },
+      {
         "repo": "erkamyaman/unslop-anything",
         "number": 1062,
         "title": "Detect v0 placeholders used as primary image sources",
@@ -229,33 +274,6 @@
         "date": "2026-12-08T14:04:56Z"
       },
       {
-        "repo": "Joaquincuevas/clarent",
-        "number": 57,
-        "title": "brier: gate base-rate verdict on bootstrap CI (#55)",
-        "url": "https://github.com/Joaquincuevas/clarent/pull/57",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T12:00:22Z"
-      },
-      {
-        "repo": "crisptech/Latheport",
-        "number": 60,
-        "title": "fix(medical): reject non-DICOM files renamed to .dcm (#51)",
-        "url": "https://github.com/crisptech/Latheport/pull/60",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T11:43:24Z"
-      },
-      {
-        "repo": "meshery/meshery",
-        "number": 25147,
-        "title": "[Docs] Fix Playwright Docker browser connection instructions",
-        "url": "https://github.com/meshery/meshery/pull/25147",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T10:29:23Z"
-      },
-      {
         "repo": "RocketChat/Rocket.Chat",
         "number": 42295,
         "title": "fix: validate import file types",
@@ -263,15 +281,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-08T09:44:20Z"
-      },
-      {
-        "repo": "openmrs/openmrs-esm-patient-chart",
-        "number": 3969,
-        "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
-        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T09:40:27Z"
       },
       {
         "repo": "stdlib-js/stdlib",
@@ -338,6 +347,69 @@
       }
     ],
     "all_prs": [
+      {
+        "repo": "Joaquincuevas/clarent",
+        "number": 57,
+        "title": "brier: gate base-rate verdict on bootstrap CI (#55)",
+        "url": "https://github.com/Joaquincuevas/clarent/pull/57",
+        "state": "merged",
+        "merged_at": "2026-12-08T23:21:03Z",
+        "date": "2026-12-08T23:21:03Z"
+      },
+      {
+        "repo": "crisptech/Latheport",
+        "number": 60,
+        "title": "fix(medical): reject non-DICOM files renamed to .dcm (#51)",
+        "url": "https://github.com/crisptech/Latheport/pull/60",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T21:48:35Z"
+      },
+      {
+        "repo": "meshery/meshery",
+        "number": 25147,
+        "title": "[Docs] Fix Playwright Docker browser connection instructions",
+        "url": "https://github.com/meshery/meshery/pull/25147",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T20:56:05Z"
+      },
+      {
+        "repo": "openmrs/openmrs-esm-patient-chart",
+        "number": 3969,
+        "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
+        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T19:20:24Z"
+      },
+      {
+        "repo": "fossasia/eventyay",
+        "number": 8120,
+        "title": "docs: replace missing make run target with runserver",
+        "url": "https://github.com/fossasia/eventyay/pull/8120",
+        "state": "closed",
+        "merged_at": "",
+        "date": "2026-12-08T19:07:08Z"
+      },
+      {
+        "repo": "fossasia/eventyay",
+        "number": 8119,
+        "title": "fix(common): fix operator precedence in isVisible",
+        "url": "https://github.com/fossasia/eventyay/pull/8119",
+        "state": "closed",
+        "merged_at": "",
+        "date": "2026-12-08T19:00:45Z"
+      },
+      {
+        "repo": "fossasia/eventyay",
+        "number": 8115,
+        "title": "fix(presale): constrain invoice textarea resizing",
+        "url": "https://github.com/fossasia/eventyay/pull/8115",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-08T17:28:44Z"
+      },
       {
         "repo": "zylos-ai/zylos-core",
         "number": 1849,
@@ -438,15 +510,6 @@
         "date": "2026-12-08T12:01:38Z"
       },
       {
-        "repo": "Joaquincuevas/clarent",
-        "number": 57,
-        "title": "brier: gate base-rate verdict on bootstrap CI (#55)",
-        "url": "https://github.com/Joaquincuevas/clarent/pull/57",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T12:00:22Z"
-      },
-      {
         "repo": "zlxlabs/wecom-notifier",
         "number": 55,
         "title": "fix(moderation): prevent block preview from splicing new sensitive words (#53)",
@@ -465,15 +528,6 @@
         "date": "2026-12-08T11:51:24Z"
       },
       {
-        "repo": "crisptech/Latheport",
-        "number": 60,
-        "title": "fix(medical): reject non-DICOM files renamed to .dcm (#51)",
-        "url": "https://github.com/crisptech/Latheport/pull/60",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T11:43:24Z"
-      },
-      {
         "repo": "gohanlee/open-dev-toolkit",
         "number": 41,
         "title": "Add --compact option to json-format (#2)",
@@ -490,15 +544,6 @@
         "state": "merged",
         "merged_at": "2026-12-08T10:49:10Z",
         "date": "2026-12-08T10:49:10Z"
-      },
-      {
-        "repo": "meshery/meshery",
-        "number": 25147,
-        "title": "[Docs] Fix Playwright Docker browser connection instructions",
-        "url": "https://github.com/meshery/meshery/pull/25147",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T10:29:23Z"
       },
       {
         "repo": "TanbirRamim/open-source-radar",
@@ -535,15 +580,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-08T09:44:20Z"
-      },
-      {
-        "repo": "openmrs/openmrs-esm-patient-chart",
-        "number": 3969,
-        "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
-        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T09:40:27Z"
       },
       {
         "repo": "stdlib-js/stdlib",
