@@ -275,6 +275,15 @@
     ],
     "open_prs": [
       {
+        "repo": "fossasia/eventyay",
+        "number": 8115,
+        "title": "fix(presale): constrain invoice textarea resizing",
+        "url": "https://github.com/fossasia/eventyay/pull/8115",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-09T19:34:38Z"
+      },
+      {
         "repo": "meshery/meshery",
         "number": 25147,
         "title": "[Docs] Fix Playwright Docker browser connection instructions",
@@ -327,15 +336,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-08T19:20:24Z"
-      },
-      {
-        "repo": "fossasia/eventyay",
-        "number": 8115,
-        "title": "fix(presale): constrain invoice textarea resizing",
-        "url": "https://github.com/fossasia/eventyay/pull/8115",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T17:28:44Z"
       },
       {
         "repo": "RocketChat/Rocket.Chat",
@@ -393,6 +393,15 @@
       }
     ],
     "all_prs": [
+      {
+        "repo": "fossasia/eventyay",
+        "number": 8115,
+        "title": "fix(presale): constrain invoice textarea resizing",
+        "url": "https://github.com/fossasia/eventyay/pull/8115",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-09T19:34:38Z"
+      },
       {
         "repo": "meshery/meshery",
         "number": 25147,
@@ -491,15 +500,6 @@
         "state": "closed",
         "merged_at": "",
         "date": "2026-12-08T19:00:45Z"
-      },
-      {
-        "repo": "fossasia/eventyay",
-        "number": 8115,
-        "title": "fix(presale): constrain invoice textarea resizing",
-        "url": "https://github.com/fossasia/eventyay/pull/8115",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T17:28:44Z"
       },
       {
         "repo": "zylos-ai/zylos-core",
