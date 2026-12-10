@@ -12,23 +12,32 @@
     "easy": 156,
     "medium": 42,
     "hard": 3,
-    "ranking": "887,425"
+    "ranking": "888,356"
   },
   "codechef": {
     "handle": "bamun_sowgo",
     "rating": "1236",
     "highest": "1236",
     "stars": "1\u2605",
-    "global_rank": "78,424",
-    "country_rank": "75,385"
+    "global_rank": "79,473",
+    "country_rank": "76,412"
   },
   "github_prs": {
     "username": "KiranSinha872",
     "total_raised": 56,
-    "merged_count": 27,
-    "open_count": 13,
+    "merged_count": 28,
+    "open_count": 12,
     "closed_unmerged_count": 16,
     "merged_prs": [
+      {
+        "repo": "fossasia/eventyay",
+        "number": 8115,
+        "title": "fix(presale): constrain invoice textarea resizing",
+        "url": "https://github.com/fossasia/eventyay/pull/8115",
+        "state": "merged",
+        "merged_at": "2026-12-10T11:24:28Z",
+        "date": "2026-12-10T11:24:28Z"
+      },
       {
         "repo": "erkamyaman/unslop-anything",
         "number": 1062,
@@ -275,22 +284,31 @@
     ],
     "open_prs": [
       {
-        "repo": "fossasia/eventyay",
-        "number": 8115,
-        "title": "fix(presale): constrain invoice textarea resizing",
-        "url": "https://github.com/fossasia/eventyay/pull/8115",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-09T19:34:38Z"
-      },
-      {
         "repo": "meshery/meshery",
         "number": 25147,
         "title": "[Docs] Fix Playwright Docker browser connection instructions",
         "url": "https://github.com/meshery/meshery/pull/25147",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-09T09:52:25Z"
+        "date": "2026-12-10T08:40:58Z"
+      },
+      {
+        "repo": "crisptech/Latheport",
+        "number": 60,
+        "title": "fix(medical): reject non-DICOM files renamed to .dcm (#51)",
+        "url": "https://github.com/crisptech/Latheport/pull/60",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-10T06:39:54Z"
+      },
+      {
+        "repo": "jaegertracing/jaeger-ui",
+        "number": 4875,
+        "title": "Add span-relative log timestamps toggle",
+        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-10T06:36:41Z"
       },
       {
         "repo": "kubernetes-sigs/headlamp",
@@ -309,24 +327,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-09T08:23:58Z"
-      },
-      {
-        "repo": "jaegertracing/jaeger-ui",
-        "number": 4875,
-        "title": "Add span-relative log timestamps toggle",
-        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-09T08:22:28Z"
-      },
-      {
-        "repo": "crisptech/Latheport",
-        "number": 60,
-        "title": "fix(medical): reject non-DICOM files renamed to .dcm (#51)",
-        "url": "https://github.com/crisptech/Latheport/pull/60",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T21:48:35Z"
       },
       {
         "repo": "openmrs/openmrs-esm-patient-chart",
@@ -398,9 +398,9 @@
         "number": 8115,
         "title": "fix(presale): constrain invoice textarea resizing",
         "url": "https://github.com/fossasia/eventyay/pull/8115",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-09T19:34:38Z"
+        "state": "merged",
+        "merged_at": "2026-12-10T11:24:28Z",
+        "date": "2026-12-10T11:24:28Z"
       },
       {
         "repo": "meshery/meshery",
@@ -409,7 +409,25 @@
         "url": "https://github.com/meshery/meshery/pull/25147",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-09T09:52:25Z"
+        "date": "2026-12-10T08:40:58Z"
+      },
+      {
+        "repo": "crisptech/Latheport",
+        "number": 60,
+        "title": "fix(medical): reject non-DICOM files renamed to .dcm (#51)",
+        "url": "https://github.com/crisptech/Latheport/pull/60",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-10T06:39:54Z"
+      },
+      {
+        "repo": "jaegertracing/jaeger-ui",
+        "number": 4875,
+        "title": "Add span-relative log timestamps toggle",
+        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-10T06:36:41Z"
       },
       {
         "repo": "kubernetes-sigs/headlamp",
@@ -428,15 +446,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-09T08:23:58Z"
-      },
-      {
-        "repo": "jaegertracing/jaeger-ui",
-        "number": 4875,
-        "title": "Add span-relative log timestamps toggle",
-        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-09T08:22:28Z"
       },
       {
         "repo": "erkamyaman/unslop-anything",
@@ -464,15 +473,6 @@
         "state": "merged",
         "merged_at": "2026-12-08T23:21:03Z",
         "date": "2026-12-08T23:21:03Z"
-      },
-      {
-        "repo": "crisptech/Latheport",
-        "number": 60,
-        "title": "fix(medical): reject non-DICOM files renamed to .dcm (#51)",
-        "url": "https://github.com/crisptech/Latheport/pull/60",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T21:48:35Z"
       },
       {
         "repo": "openmrs/openmrs-esm-patient-chart",
