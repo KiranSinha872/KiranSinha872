@@ -11,60 +11,372 @@
     "CS Fundamentals"
   ],
   "technologies": [
-    {"name": "C++", "category": "Programming Languages", "url": "https://isocpp.org/", "icon": "assets/logos/cpp.svg", "preserved": true},
-    {"name": "Python", "category": "Programming Languages", "url": "https://python.org", "icon": "assets/logos/python.svg", "preserved": true},
-    {"name": "JavaScript", "category": "Programming Languages", "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript", "icon": "assets/logos/javascript.svg", "preserved": true},
-    {"name": "TypeScript", "category": "Programming Languages", "url": "https://www.typescriptlang.org", "icon": "assets/logos/typescript.svg", "evidence": ["kiransinha-portfolio (tsconfig.json, src/**/*.tsx)"]},
-
-    {"name": "HTML5", "category": "Frontend Development", "url": "https://developer.mozilla.org/en-US/docs/Web/HTML", "icon": "assets/logos/html.svg", "preserved": true},
-    {"name": "CSS3", "category": "Frontend Development", "url": "https://developer.mozilla.org/en-US/docs/Web/CSS", "icon": "assets/logos/css.svg", "preserved": true},
-    {"name": "Tailwind CSS", "category": "Frontend Development", "url": "https://tailwindcss.com", "icon": "assets/logos/tailwind.svg", "preserved": true},
-    {"name": "React", "category": "Frontend Development", "url": "https://react.dev", "icon": "assets/logos/react.svg", "preserved": true},
-    {"name": "Next.js", "category": "Frontend Development", "url": "https://nextjs.org", "icon_light": "assets/logos/nextjs-light.svg", "icon_dark": "assets/logos/nextjs-dark.svg", "preserved": true},
-    {"name": "EJS", "category": "Frontend Development", "url": "https://ejs.co", "icon": "assets/logos/ejs.svg", "evidence": ["college-management-system", "HostelAndMessManagementSystem", "society_management"]},
-    {"name": "React Router", "category": "Frontend Development", "url": "https://reactrouter.com", "icon": "assets/logos/reactrouter.svg", "evidence": ["Assign-6-MERN-Fee-Collection-Receipt-Management (frontend/src/App.jsx)"]},
-    {"name": "Framer Motion", "category": "Frontend Development", "url": "https://www.framer.com/motion/", "icon": "assets/logos/framer.svg", "evidence": ["kiransinha-portfolio (src/components/hero/InteractivePortrait.tsx)"]},
-
-    {"name": "Node.js", "category": "Backend Development", "url": "https://nodejs.org", "icon": "assets/logos/nodejs.svg", "preserved": true},
-    {"name": "Express.js", "category": "Backend Development", "url": "https://expressjs.com", "icon_light": "assets/logos/express-light.svg", "icon_dark": "assets/logos/express-dark.svg", "preserved": true},
-    {"name": "FastAPI", "category": "Backend Development", "url": "https://fastapi.tiangolo.com", "icon": "assets/logos/fastapi.svg", "preserved": true},
-    {"name": "JWT", "category": "Backend Development", "url": "https://jwt.io", "icon_light": "assets/logos/jwt-light.svg", "icon_dark": "assets/logos/jwt-dark.svg", "evidence": ["Assign-6-MERN-Fee-Collection-Receipt-Management (backend/Controllers/authController.js)"]},
-    {"name": "Pydantic", "category": "Backend Development", "url": "https://docs.pydantic.dev", "icon": "assets/logos/pydantic.svg", "evidence": ["AskPDF (rag_chain.py)"]},
-
-    {"name": "PostgreSQL", "category": "Databases & Storage", "url": "https://www.postgresql.org", "icon": "assets/logos/postgresql.svg", "preserved": true},
-    {"name": "Supabase", "category": "Databases & Storage", "url": "https://supabase.com", "icon": "assets/logos/supabase.svg", "preserved": true},
-    {"name": "MongoDB", "category": "Databases & Storage", "url": "https://www.mongodb.com", "icon": "assets/logos/mongodb.svg", "preserved": true},
-    {"name": "Mongoose", "category": "Databases & Storage", "url": "https://mongoosejs.com", "icon": "assets/logos/mongoose.svg", "evidence": ["college-management-system (config/db.js)"]},
-    {"name": "SQLite", "category": "Databases & Storage", "url": "https://www.sqlite.org", "icon": "assets/logos/sqlite.svg", "preserved": true},
-
-    {"name": "Socket.IO", "category": "APIs & Real-Time", "url": "https://socket.io", "icon_light": "assets/logos/socketio-light.svg", "icon_dark": "assets/logos/socketio-dark.svg", "preserved": true},
-    {"name": "WebRTC", "category": "APIs & Real-Time", "url": "https://webrtc.org", "icon_light": "assets/logos/webrtc-light.svg", "icon_dark": "assets/logos/webrtc-dark.svg", "preserved": true},
-
-    {"name": "LangChain", "category": "AI & Generative AI", "url": "https://python.langchain.com", "icon": "assets/logos/langchain.svg", "preserved": true},
-    {"name": "ChromaDB", "category": "AI & Generative AI", "url": "https://www.trychroma.com", "icon": "assets/logos/chromadb.svg", "preserved": true},
-    {"name": "Pandas", "category": "AI & Generative AI", "url": "https://pandas.pydata.org", "icon_light": "assets/logos/pandas-light.svg", "icon_dark": "assets/logos/pandas-dark.svg", "evidence": ["GENAI (3Dec_/excelExtraction.py)"]},
-    {"name": "Jupyter", "category": "AI & Generative AI", "url": "https://jupyter.org", "icon": "assets/logos/jupyter.svg", "evidence": ["data_science_june (.ipynb)"]},
-    {"name": "RAG", "category": "AI & Generative AI", "chip": true, "preserved": true},
-    {"name": "LLMs", "category": "AI & Generative AI", "chip": true, "preserved": true},
-    {"name": "Prompt Engineering", "category": "AI & Generative AI", "chip": true, "preserved": true},
-    {"name": "ChatGPT", "category": "AI & Generative AI", "chip": true, "preserved": true},
-    {"name": "Claude", "category": "AI & Generative AI", "chip": true, "preserved": true},
-    {"name": "Gemini", "category": "AI & Generative AI", "chip": true, "preserved": true},
-
-    {"name": "Git", "category": "Developer Tools", "url": "https://git-scm.com", "icon": "assets/logos/git.svg", "preserved": true},
-    {"name": "GitHub", "category": "Developer Tools", "url": "https://github.com/KiranSinha872", "icon_light": "assets/logos/github-light.svg", "icon_dark": "assets/logos/github-dark.svg", "preserved": true},
-    {"name": "Postman", "category": "Developer Tools", "url": "https://www.postman.com", "icon": "assets/logos/postman.svg", "preserved": true},
-    {"name": "VS Code", "category": "Developer Tools", "url": "https://code.visualstudio.com", "icon": "assets/logos/vscode.svg", "preserved": true},
-    {"name": "Vite", "category": "Developer Tools", "url": "https://vite.dev", "icon": "assets/logos/vite.svg", "evidence": ["Assign-6-MERN-Fee-Collection-Receipt-Management", "EcommerceFullStack", "Assignment5-Pokedex"]},
-    {"name": "ESLint", "category": "Developer Tools", "url": "https://eslint.org", "icon": "assets/logos/eslint.svg", "evidence": ["kiransinha-portfolio", "Assign-6-MERN-Fee-Collection-Receipt-Management"]},
-
-    {"name": "Vercel", "category": "Cloud & Deployment", "url": "https://vercel.com", "icon_light": "assets/logos/vercel-light.svg", "icon_dark": "assets/logos/vercel-dark.svg", "evidence": ["kiransinha-portfolio (vercel.json)", "college-management-system (vercel.json)"]},
-    {"name": "GitHub Actions", "category": "Cloud & Deployment", "url": "https://github.com/features/actions", "icon": "assets/logos/githubactions.svg", "evidence": ["KiranSinha872 (.github/workflows/update-stats.yml)"]},
-
-    {"name": "SDLC", "category": "CS Fundamentals", "chip": true, "preserved": true},
-    {"name": "DBMS", "category": "CS Fundamentals", "chip": true, "preserved": true},
-    {"name": "OOP", "category": "CS Fundamentals", "chip": true, "preserved": true},
-    {"name": "Computer Networks", "category": "CS Fundamentals", "chip": true, "preserved": true},
-    {"name": "System Design", "category": "CS Fundamentals", "chip": true, "preserved": true}
+    {
+      "name": "C++",
+      "category": "Programming Languages",
+      "url": "https://isocpp.org/",
+      "icon": "assets/logos/cpp.svg",
+      "preserved": true
+    },
+    {
+      "name": "Python",
+      "category": "Programming Languages",
+      "url": "https://python.org",
+      "icon": "assets/logos/python.svg",
+      "preserved": true
+    },
+    {
+      "name": "JavaScript",
+      "category": "Programming Languages",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+      "icon": "assets/logos/javascript.svg",
+      "preserved": true
+    },
+    {
+      "name": "TypeScript",
+      "category": "Programming Languages",
+      "url": "https://www.typescriptlang.org",
+      "icon": "assets/logos/typescript.svg",
+      "evidence": [
+        "kiransinha-portfolio (tsconfig.json, src/**/*.tsx)"
+      ]
+    },
+    {
+      "name": "HTML5",
+      "category": "Frontend Development",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+      "icon": "assets/logos/html.svg",
+      "preserved": true
+    },
+    {
+      "name": "CSS3",
+      "category": "Frontend Development",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+      "icon": "assets/logos/css.svg",
+      "preserved": true
+    },
+    {
+      "name": "Tailwind CSS",
+      "category": "Frontend Development",
+      "url": "https://tailwindcss.com",
+      "icon": "assets/logos/tailwind.svg",
+      "preserved": true
+    },
+    {
+      "name": "React",
+      "category": "Frontend Development",
+      "url": "https://react.dev",
+      "icon": "assets/logos/react.svg",
+      "preserved": true
+    },
+    {
+      "name": "Next.js",
+      "category": "Frontend Development",
+      "url": "https://nextjs.org",
+      "icon_light": "assets/logos/nextjs-light.svg",
+      "icon_dark": "assets/logos/nextjs-dark.svg",
+      "preserved": true
+    },
+    {
+      "name": "EJS",
+      "category": "Frontend Development",
+      "url": "https://ejs.co",
+      "icon": "assets/logos/ejs.svg",
+      "evidence": [
+        "college-management-system",
+        "HostelAndMessManagementSystem",
+        "society_management"
+      ]
+    },
+    {
+      "name": "React Router",
+      "category": "Frontend Development",
+      "url": "https://reactrouter.com",
+      "icon": "assets/logos/reactrouter.svg",
+      "evidence": [
+        "Assign-6-MERN-Fee-Collection-Receipt-Management (frontend/src/App.jsx)"
+      ]
+    },
+    {
+      "name": "Framer Motion",
+      "category": "Frontend Development",
+      "url": "https://www.framer.com/motion/",
+      "icon": "assets/logos/framer.svg",
+      "evidence": [
+        "kiransinha-portfolio (src/components/hero/InteractivePortrait.tsx)"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "category": "Backend Development",
+      "url": "https://nodejs.org",
+      "icon": "assets/logos/nodejs.svg",
+      "preserved": true
+    },
+    {
+      "name": "Express.js",
+      "category": "Backend Development",
+      "url": "https://expressjs.com",
+      "icon_light": "assets/logos/express-light.svg",
+      "icon_dark": "assets/logos/express-dark.svg",
+      "preserved": true
+    },
+    {
+      "name": "FastAPI",
+      "category": "Backend Development",
+      "url": "https://fastapi.tiangolo.com",
+      "icon": "assets/logos/fastapi.svg",
+      "preserved": true
+    },
+    {
+      "name": "JWT",
+      "category": "Backend Development",
+      "url": "https://jwt.io",
+      "icon_light": "assets/logos/jwt-light.svg",
+      "icon_dark": "assets/logos/jwt-dark.svg",
+      "evidence": [
+        "Assign-6-MERN-Fee-Collection-Receipt-Management (backend/Controllers/authController.js)"
+      ]
+    },
+    {
+      "name": "Pydantic",
+      "category": "Backend Development",
+      "url": "https://docs.pydantic.dev",
+      "icon": "assets/logos/pydantic.svg",
+      "evidence": [
+        "AskPDF (rag_chain.py)"
+      ]
+    },
+    {
+      "name": "PostgreSQL",
+      "category": "Databases & Storage",
+      "url": "https://www.postgresql.org",
+      "icon": "assets/logos/postgresql.svg",
+      "preserved": true
+    },
+    {
+      "name": "Supabase",
+      "category": "Databases & Storage",
+      "url": "https://supabase.com",
+      "icon": "assets/logos/supabase.svg",
+      "preserved": true
+    },
+    {
+      "name": "MongoDB",
+      "category": "Databases & Storage",
+      "url": "https://www.mongodb.com",
+      "icon": "assets/logos/mongodb.svg",
+      "preserved": true
+    },
+    {
+      "name": "Mongoose",
+      "category": "Databases & Storage",
+      "url": "https://mongoosejs.com",
+      "icon": "assets/logos/mongoose.svg",
+      "evidence": [
+        "college-management-system (config/db.js)"
+      ]
+    },
+    {
+      "name": "SQLite",
+      "category": "Databases & Storage",
+      "url": "https://www.sqlite.org",
+      "icon": "assets/logos/sqlite.svg",
+      "preserved": true
+    },
+    {
+      "name": "Socket.IO",
+      "category": "APIs & Real-Time",
+      "url": "https://socket.io",
+      "icon_light": "assets/logos/socketio-light.svg",
+      "icon_dark": "assets/logos/socketio-dark.svg",
+      "preserved": true
+    },
+    {
+      "name": "WebRTC",
+      "category": "APIs & Real-Time",
+      "url": "https://webrtc.org",
+      "icon_light": "assets/logos/webrtc-light.svg",
+      "icon_dark": "assets/logos/webrtc-dark.svg",
+      "preserved": true
+    },
+    {
+      "name": "LangChain",
+      "category": "AI & Generative AI",
+      "url": "https://python.langchain.com",
+      "icon": "assets/logos/langchain.svg",
+      "preserved": true
+    },
+    {
+      "name": "ChromaDB",
+      "category": "AI & Generative AI",
+      "url": "https://www.trychroma.com",
+      "icon": "assets/logos/chromadb.svg",
+      "preserved": true
+    },
+    {
+      "name": "Pandas",
+      "category": "AI & Generative AI",
+      "url": "https://pandas.pydata.org",
+      "icon_light": "assets/logos/pandas-light.svg",
+      "icon_dark": "assets/logos/pandas-dark.svg",
+      "evidence": [
+        "GENAI (3Dec_/excelExtraction.py)"
+      ]
+    },
+    {
+      "name": "Jupyter",
+      "category": "AI & Generative AI",
+      "url": "https://jupyter.org",
+      "icon": "assets/logos/jupyter.svg",
+      "evidence": [
+        "data_science_june (.ipynb)"
+      ]
+    },
+    {
+      "name": "RAG",
+      "category": "AI & Generative AI",
+      "chip": true,
+      "preserved": true
+    },
+    {
+      "name": "LLMs",
+      "category": "AI & Generative AI",
+      "chip": true,
+      "preserved": true
+    },
+    {
+      "name": "Prompt Engineering",
+      "category": "AI & Generative AI",
+      "chip": true,
+      "preserved": true
+    },
+    {
+      "name": "ChatGPT",
+      "category": "AI & Generative AI",
+      "chip": true,
+      "preserved": true
+    },
+    {
+      "name": "Claude",
+      "category": "AI & Generative AI",
+      "chip": true,
+      "preserved": true
+    },
+    {
+      "name": "Gemini",
+      "category": "AI & Generative AI",
+      "chip": true,
+      "preserved": true
+    },
+    {
+      "name": "Git",
+      "category": "Developer Tools",
+      "url": "https://git-scm.com",
+      "icon": "assets/logos/git.svg",
+      "preserved": true
+    },
+    {
+      "name": "GitHub",
+      "category": "Developer Tools",
+      "url": "https://github.com/KiranSinha872",
+      "icon_light": "assets/logos/github-light.svg",
+      "icon_dark": "assets/logos/github-dark.svg",
+      "preserved": true
+    },
+    {
+      "name": "Postman",
+      "category": "Developer Tools",
+      "url": "https://www.postman.com",
+      "icon": "assets/logos/postman.svg",
+      "preserved": true
+    },
+    {
+      "name": "VS Code",
+      "category": "Developer Tools",
+      "url": "https://code.visualstudio.com",
+      "icon": "assets/logos/vscode.svg",
+      "preserved": true
+    },
+    {
+      "name": "Vite",
+      "category": "Developer Tools",
+      "url": "https://vite.dev",
+      "icon": "assets/logos/vite.svg",
+      "evidence": [
+        "Assign-6-MERN-Fee-Collection-Receipt-Management",
+        "EcommerceFullStack",
+        "Assignment5-Pokedex"
+      ]
+    },
+    {
+      "name": "ESLint",
+      "category": "Developer Tools",
+      "url": "https://eslint.org",
+      "icon": "assets/logos/eslint.svg",
+      "evidence": [
+        "kiransinha-portfolio",
+        "Assign-6-MERN-Fee-Collection-Receipt-Management"
+      ]
+    },
+    {
+      "name": "Vercel",
+      "category": "Cloud & Deployment",
+      "url": "https://vercel.com",
+      "icon_light": "assets/logos/vercel-light.svg",
+      "icon_dark": "assets/logos/vercel-dark.svg",
+      "evidence": [
+        "kiransinha-portfolio (vercel.json)",
+        "college-management-system (vercel.json)"
+      ]
+    },
+    {
+      "name": "GitHub Actions",
+      "category": "Cloud & Deployment",
+      "url": "https://github.com/features/actions",
+      "icon": "assets/logos/githubactions.svg",
+      "evidence": [
+        "KiranSinha872 (.github/workflows/update-stats.yml)"
+      ]
+    },
+    {
+      "name": "SDLC",
+      "category": "CS Fundamentals",
+      "chip": true,
+      "preserved": true
+    },
+    {
+      "name": "DBMS",
+      "category": "CS Fundamentals",
+      "chip": true,
+      "preserved": true
+    },
+    {
+      "name": "OOP",
+      "category": "CS Fundamentals",
+      "chip": true,
+      "preserved": true
+    },
+    {
+      "name": "Computer Networks",
+      "category": "CS Fundamentals",
+      "chip": true,
+      "preserved": true
+    },
+    {
+      "name": "System Design",
+      "category": "CS Fundamentals",
+      "chip": true,
+      "preserved": true
+    },
+    {
+      "name": "Scikit-learn",
+      "category": "AI & Generative AI",
+      "url": "https://scikit-learn.org",
+      "icon": "assets/logos/scikitlearn.svg",
+      "evidence": [
+        "bhagvadgita (rag_chatbot.py)"
+      ]
+    }
   ]
 }

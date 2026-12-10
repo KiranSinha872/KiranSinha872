@@ -315,6 +315,12 @@ _See all [28 merged PRs](https://kiransinha872.github.io/KiranSinha872/merged.ht
             <sub><b>Jupyter</b></sub>
           </td>
         </tr>
+        <tr>
+          <td align="center" valign="top" width="84">
+            <a href="https://scikit-learn.org" title="Scikit-learn"><img src="assets/logos/scikitlearn.svg" width="36" height="36" alt="Scikit-learn"></a><br>
+            <sub><b>Scikit-learn</b></sub>
+          </td>
+        </tr>
       </table>
       <p align="center"><code>RAG</code>&nbsp; <code>LLMs</code>&nbsp; <code>Prompt Engineering</code>&nbsp; <code>ChatGPT</code>&nbsp; <code>Claude</code>&nbsp; <code>Gemini</code></p>
     </td>
