@@ -125,20 +125,20 @@ Currently seeking a **Software Development or Web Development internship** to ap
 <!-- OPEN_SOURCE_PRS_START -->
 <p>
   <a href="https://kiransinha872.github.io/KiranSinha872/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253AKiranSinha872%2520is%253Apr%26per_page%3D1&query=%24.total_count&label=PRs+Raised&color=2563eb&style=flat-square&cacheSeconds=60" alt="PRs Raised: 56"></a>
-  <a href="https://kiransinha872.github.io/KiranSinha872/merged.html"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253AKiranSinha872%2520is%253Apr%2520is%253Amerged%26per_page%3D1&query=%24.total_count&label=Merged&color=6e40c9&style=flat-square&cacheSeconds=60&logo=git&logoColor=white" alt="Merged: 28"></a>
-  <a href="https://kiransinha872.github.io/KiranSinha872/open.html"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253AKiranSinha872%2520is%253Apr%2520is%253Aopen%26per_page%3D1&query=%24.total_count&label=Open&color=16a34a&style=flat-square&cacheSeconds=60" alt="Open: 12"></a>
+  <a href="https://kiransinha872.github.io/KiranSinha872/merged.html"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253AKiranSinha872%2520is%253Apr%2520is%253Amerged%26per_page%3D1&query=%24.total_count&label=Merged&color=6e40c9&style=flat-square&cacheSeconds=60&logo=git&logoColor=white" alt="Merged: 29"></a>
+  <a href="https://kiransinha872.github.io/KiranSinha872/open.html"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253AKiranSinha872%2520is%253Apr%2520is%253Aopen%26per_page%3D1&query=%24.total_count&label=Open&color=16a34a&style=flat-square&cacheSeconds=60" alt="Open: 11"></a>
 </p>
 
 **Recently merged PRs**
 
+- [**crisptech/Latheport#60**](https://github.com/crisptech/Latheport/pull/60) — fix(medical): reject non-DICOM files renamed to .dcm (#51) *(11 Dec 2026)*
 - [**fossasia/eventyay#8115**](https://github.com/fossasia/eventyay/pull/8115) — fix(presale): constrain invoice textarea resizing *(10 Dec 2026)*
 - [**erkamyaman/unslop-anything#1062**](https://github.com/erkamyaman/unslop-anything/pull/1062) — Detect v0 placeholders used as primary image sources *(9 Dec 2026)*
 - [**erkamyaman/unslop-anything#1065**](https://github.com/erkamyaman/unslop-anything/pull/1065) — fix(detect): respect scripting media guards in hidden-at-rest (#1032) *(9 Dec 2026)*
 - [**Joaquincuevas/clarent#57**](https://github.com/Joaquincuevas/clarent/pull/57) — brier: gate base-rate verdict on bootstrap CI (#55) *(8 Dec 2026)*
 - [**zylos-ai/zylos-core#1849**](https://github.com/zylos-ai/zylos-core/pull/1849) — fix(claude): retry cold-start version check timeout and share probe (#1839) *(8 Dec 2026)*
-- [**pyrite-wiki/pyrite#2300**](https://github.com/pyrite-wiki/pyrite/pull/2300) — Exercise ADR listing through indexed Markdown files and real CLI config *(8 Dec 2026)*
 
-_See all [28 merged PRs](https://kiransinha872.github.io/KiranSinha872/merged.html)._
+_See all [29 merged PRs](https://kiransinha872.github.io/KiranSinha872/merged.html)._
 <!-- OPEN_SOURCE_PRS_END -->
 
 <p align="center">

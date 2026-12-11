@@ -25,10 +25,19 @@
   "github_prs": {
     "username": "KiranSinha872",
     "total_raised": 56,
-    "merged_count": 28,
-    "open_count": 12,
+    "merged_count": 29,
+    "open_count": 11,
     "closed_unmerged_count": 16,
     "merged_prs": [
+      {
+        "repo": "crisptech/Latheport",
+        "number": 60,
+        "title": "fix(medical): reject non-DICOM files renamed to .dcm (#51)",
+        "url": "https://github.com/crisptech/Latheport/pull/60",
+        "state": "merged",
+        "merged_at": "2026-12-11T00:36:19Z",
+        "date": "2026-12-11T00:36:19Z"
+      },
       {
         "repo": "fossasia/eventyay",
         "number": 8115,
@@ -293,15 +302,6 @@
         "date": "2026-12-10T08:40:58Z"
       },
       {
-        "repo": "crisptech/Latheport",
-        "number": 60,
-        "title": "fix(medical): reject non-DICOM files renamed to .dcm (#51)",
-        "url": "https://github.com/crisptech/Latheport/pull/60",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-10T06:39:54Z"
-      },
-      {
         "repo": "jaegertracing/jaeger-ui",
         "number": 4875,
         "title": "Add span-relative log timestamps toggle",
@@ -394,6 +394,15 @@
     ],
     "all_prs": [
       {
+        "repo": "crisptech/Latheport",
+        "number": 60,
+        "title": "fix(medical): reject non-DICOM files renamed to .dcm (#51)",
+        "url": "https://github.com/crisptech/Latheport/pull/60",
+        "state": "merged",
+        "merged_at": "2026-12-11T00:36:19Z",
+        "date": "2026-12-11T00:36:19Z"
+      },
+      {
         "repo": "fossasia/eventyay",
         "number": 8115,
         "title": "fix(presale): constrain invoice textarea resizing",
@@ -410,15 +419,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-10T08:40:58Z"
-      },
-      {
-        "repo": "crisptech/Latheport",
-        "number": 60,
-        "title": "fix(medical): reject non-DICOM files renamed to .dcm (#51)",
-        "url": "https://github.com/crisptech/Latheport/pull/60",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-10T06:39:54Z"
       },
       {
         "repo": "jaegertracing/jaeger-ui",
