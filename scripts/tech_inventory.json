@@ -377,6 +377,16 @@
       "evidence": [
         "bhagvadgita (rag_chatbot.py)"
       ]
+    },
+    {
+      "name": "NumPy",
+      "category": "AI & Generative AI",
+      "url": "https://numpy.org",
+      "icon_light": "assets/logos/numpy-light.svg",
+      "icon_dark": "assets/logos/numpy-dark.svg",
+      "evidence": [
+        "rag-assignment (rag/answer.py)"
+      ]
     }
   ]
 }

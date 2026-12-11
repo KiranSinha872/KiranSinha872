@@ -320,6 +320,10 @@ _See all [29 merged PRs](https://kiransinha872.github.io/KiranSinha872/merged.ht
             <a href="https://scikit-learn.org" title="Scikit-learn"><img src="assets/logos/scikitlearn.svg" width="36" height="36" alt="Scikit-learn"></a><br>
             <sub><b>Scikit-learn</b></sub>
           </td>
+          <td align="center" valign="top" width="84">
+            <a href="https://numpy.org" title="NumPy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/numpy-light.svg"><img src="assets/logos/numpy-dark.svg" width="36" height="36" alt="NumPy"></picture></a><br>
+            <sub><b>NumPy</b></sub>
+          </td>
         </tr>
       </table>
       <p align="center"><code>RAG</code>&nbsp; <code>LLMs</code>&nbsp; <code>Prompt Engineering</code>&nbsp; <code>ChatGPT</code>&nbsp; <code>Claude</code>&nbsp; <code>Gemini</code></p>
