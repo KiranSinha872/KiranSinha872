@@ -26,8 +26,8 @@
     "username": "KiranSinha872",
     "total_raised": 56,
     "merged_count": 29,
-    "open_count": 11,
-    "closed_unmerged_count": 16,
+    "open_count": 10,
+    "closed_unmerged_count": 17,
     "merged_prs": [
       {
         "repo": "crisptech/Latheport",
@@ -311,15 +311,6 @@
         "date": "2026-12-10T06:36:41Z"
       },
       {
-        "repo": "kubernetes-sigs/headlamp",
-        "number": 9060,
-        "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-09T08:31:00Z"
-      },
-      {
         "repo": "stdlib-js/stdlib",
         "number": 17194,
         "title": "docs: fix Python website link in configuration README",
@@ -394,6 +385,15 @@
     ],
     "all_prs": [
       {
+        "repo": "kubernetes-sigs/headlamp",
+        "number": 9060,
+        "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
+        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
+        "state": "closed",
+        "merged_at": "",
+        "date": "2026-12-11T18:37:05Z"
+      },
+      {
         "repo": "crisptech/Latheport",
         "number": 60,
         "title": "fix(medical): reject non-DICOM files renamed to .dcm (#51)",
@@ -428,15 +428,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-10T06:36:41Z"
-      },
-      {
-        "repo": "kubernetes-sigs/headlamp",
-        "number": 9060,
-        "title": "frontend: helpers: Preserve tuple-array HeadersInit in addBackstageAuthHeaders",
-        "url": "https://github.com/kubernetes-sigs/headlamp/pull/9060",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-09T08:31:00Z"
       },
       {
         "repo": "stdlib-js/stdlib",
