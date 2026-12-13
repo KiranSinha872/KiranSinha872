@@ -26,8 +26,8 @@
     "username": "KiranSinha872",
     "total_raised": 56,
     "merged_count": 29,
-    "open_count": 10,
-    "closed_unmerged_count": 17,
+    "open_count": 9,
+    "closed_unmerged_count": 18,
     "merged_prs": [
       {
         "repo": "crisptech/Latheport",
@@ -365,15 +365,6 @@
         "date": "2026-12-07T17:10:21Z"
       },
       {
-        "repo": "meshery/schemas",
-        "number": 1406,
-        "title": "[Content Item] Document the proposed rulesOfEngagement contract change",
-        "url": "https://github.com/meshery/schemas/pull/1406",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-07T06:27:00Z"
-      },
-      {
         "repo": "vikas0799/hypercode",
         "number": 44,
         "title": "Branch2kiran",
@@ -384,6 +375,15 @@
       }
     ],
     "all_prs": [
+      {
+        "repo": "meshery/schemas",
+        "number": 1406,
+        "title": "[Content Item] Document the proposed rulesOfEngagement contract change",
+        "url": "https://github.com/meshery/schemas/pull/1406",
+        "state": "closed",
+        "merged_at": "",
+        "date": "2026-12-13T07:21:32Z"
+      },
       {
         "repo": "kubernetes-sigs/headlamp",
         "number": 9060,
@@ -671,15 +671,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-07T17:10:21Z"
-      },
-      {
-        "repo": "meshery/schemas",
-        "number": 1406,
-        "title": "[Content Item] Document the proposed rulesOfEngagement contract change",
-        "url": "https://github.com/meshery/schemas/pull/1406",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-07T06:27:00Z"
       },
       {
         "repo": "KiranSinha872/GENAI",
