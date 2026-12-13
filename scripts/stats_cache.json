@@ -12,7 +12,7 @@
     "easy": 156,
     "medium": 42,
     "hard": 3,
-    "ranking": "889,240"
+    "ranking": "889,711"
   },
   "codechef": {
     "handle": "bamun_sowgo",
@@ -299,7 +299,7 @@
         "url": "https://github.com/meshery/meshery/pull/25147",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-10T08:40:58Z"
+        "date": "2026-12-13T10:53:58Z"
       },
       {
         "repo": "jaegertracing/jaeger-ui",
@@ -308,7 +308,7 @@
         "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
         "state": "open",
         "merged_at": "",
-        "date": "2026-12-10T06:36:41Z"
+        "date": "2026-12-13T08:31:36Z"
       },
       {
         "repo": "stdlib-js/stdlib",
@@ -376,6 +376,24 @@
     ],
     "all_prs": [
       {
+        "repo": "meshery/meshery",
+        "number": 25147,
+        "title": "[Docs] Fix Playwright Docker browser connection instructions",
+        "url": "https://github.com/meshery/meshery/pull/25147",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-13T10:53:58Z"
+      },
+      {
+        "repo": "jaegertracing/jaeger-ui",
+        "number": 4875,
+        "title": "Add span-relative log timestamps toggle",
+        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-13T08:31:36Z"
+      },
+      {
         "repo": "meshery/schemas",
         "number": 1406,
         "title": "[Content Item] Document the proposed rulesOfEngagement contract change",
@@ -410,24 +428,6 @@
         "state": "merged",
         "merged_at": "2026-12-10T11:24:28Z",
         "date": "2026-12-10T11:24:28Z"
-      },
-      {
-        "repo": "meshery/meshery",
-        "number": 25147,
-        "title": "[Docs] Fix Playwright Docker browser connection instructions",
-        "url": "https://github.com/meshery/meshery/pull/25147",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-10T08:40:58Z"
-      },
-      {
-        "repo": "jaegertracing/jaeger-ui",
-        "number": 4875,
-        "title": "Add span-relative log timestamps toggle",
-        "url": "https://github.com/jaegertracing/jaeger-ui/pull/4875",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-10T06:36:41Z"
       },
       {
         "repo": "stdlib-js/stdlib",
