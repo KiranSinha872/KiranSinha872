@@ -19,7 +19,7 @@ B.Tech AI &amp; ML student with hands-on experience building production-grade fu
 I work across the entire stack — React and Next.js frontends, Node.js / FastAPI backends, PostgreSQL and MongoDB databases, and RAG systems with LangChain and ChromaDB.
 Currently seeking a **Software Development or Web Development internship** to apply and grow these skills in a professional environment.
 
-&nbsp;&nbsp;🌐 &nbsp;**Portfolio:** [kiransinha-portfolio.vercel.app](https://kiransinha-portfolio.vercel.app)
+&nbsp;&nbsp;🌐 &nbsp;**Portfolio:** [kiransinha.tech](https://kiransinha.tech)
 
 <p align="center">
   <picture>
