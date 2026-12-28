@@ -293,6 +293,15 @@
     ],
     "open_prs": [
       {
+        "repo": "openmrs/openmrs-esm-patient-chart",
+        "number": 3969,
+        "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
+        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-28T11:04:01Z"
+      },
+      {
         "repo": "jaegertracing/jaeger-ui",
         "number": 4875,
         "title": "Add span-relative log timestamps toggle",
@@ -318,15 +327,6 @@
         "state": "open",
         "merged_at": "",
         "date": "2026-12-09T08:23:58Z"
-      },
-      {
-        "repo": "openmrs/openmrs-esm-patient-chart",
-        "number": 3969,
-        "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
-        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T19:20:24Z"
       },
       {
         "repo": "RocketChat/Rocket.Chat",
@@ -375,6 +375,15 @@
       }
     ],
     "all_prs": [
+      {
+        "repo": "openmrs/openmrs-esm-patient-chart",
+        "number": 3969,
+        "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
+        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
+        "state": "open",
+        "merged_at": "",
+        "date": "2026-12-28T11:04:01Z"
+      },
       {
         "repo": "jaegertracing/jaeger-ui",
         "number": 4875,
@@ -464,15 +473,6 @@
         "state": "merged",
         "merged_at": "2026-12-08T23:21:03Z",
         "date": "2026-12-08T23:21:03Z"
-      },
-      {
-        "repo": "openmrs/openmrs-esm-patient-chart",
-        "number": 3969,
-        "title": "(fix) O3-6118: Hide allergies write actions for users without Add or Edit Allergies privileges",
-        "url": "https://github.com/openmrs/openmrs-esm-patient-chart/pull/3969",
-        "state": "open",
-        "merged_at": "",
-        "date": "2026-12-08T19:20:24Z"
       },
       {
         "repo": "fossasia/eventyay",
